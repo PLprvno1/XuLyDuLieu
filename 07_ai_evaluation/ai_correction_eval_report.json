@@ -1,0 +1,202 @@
+{
+  "tool": "07_ai_correction_evaluation",
+  "version": "1.0.0",
+  "generated_at_utc": "2026-11-17T09:45:22.422205+00:00",
+  "input": {
+    "path": "F:\\XuLy\\06_human_review\\ai_human_review.csv",
+    "sha256": "4c003eea562e6aaf534ba1a2bc8e57c7814ee64f2d9aac7b550da49fa699c2f9",
+    "rows": 120
+  },
+  "scope": "human review of an AI text-correction pilot; not a population estimate or sentiment classification evaluation",
+  "status_counts_all_rows": {
+    "ok": 115,
+    "skipped_long_input": 5
+  },
+  "changed_rows": 59,
+  "unchanged_or_unprocessed_rows": 61,
+  "reviewed_changed_rows": 59,
+  "decisions_on_changed": {
+    "approve": 40,
+    "reject": 15,
+    "hold": 4,
+    "unreviewed": 0
+  },
+  "meaning_preservation_assessments_on_changed": {
+    "no": 17,
+    "yes": 42
+  },
+  "polarity_preservation_assessments_on_changed": {
+    "no": 7,
+    "yes": 52
+  },
+  "rates": {
+    "approval_among_changed_pct": 67.8,
+    "reject_among_changed_pct": 25.42,
+    "hold_among_changed_pct": 6.78,
+    "approval_among_approve_or_reject_pct": 72.73,
+    "review_coverage_of_changed_pct": 100.0,
+    "meaning_no_among_changed_pct": 28.81,
+    "polarity_no_among_changed_pct": 11.86
+  },
+  "rejected_or_held_count": 19,
+  "approved_risk_flagged_rows_for_recheck": 21,
+  "reason_counts": {
+    "human_rejected_meaning_no": 15,
+    "human_rejected_polarity_no": 6,
+    "human_held_meaning_no": 2,
+    "human_held_polarity_no": 1
+  },
+  "decisions_by_priority": [
+    {
+      "audit_priority": "high",
+      "changed_rows": 10,
+      "approve": 6,
+      "reject": 3,
+      "hold": 1,
+      "unreviewed": 0,
+      "approval_of_changed_pct": 60.0,
+      "reject_of_changed_pct": 30.0
+    },
+    {
+      "audit_priority": "medium",
+      "changed_rows": 27,
+      "approve": 16,
+      "reject": 10,
+      "hold": 1,
+      "unreviewed": 0,
+      "approval_of_changed_pct": 59.26,
+      "reject_of_changed_pct": 37.04
+    },
+    {
+      "audit_priority": "low",
+      "changed_rows": 22,
+      "approve": 18,
+      "reject": 2,
+      "hold": 2,
+      "unreviewed": 0,
+      "approval_of_changed_pct": 81.82,
+      "reject_of_changed_pct": 9.09
+    }
+  ],
+  "decisions_by_flag": [
+    {
+      "audit_flag": "ambiguous_abbreviation_changed",
+      "changed_rows_with_flag": 23,
+      "approve": 12,
+      "reject": 11,
+      "hold": 0,
+      "unreviewed": 0,
+      "reject_of_flagged_pct": 47.83
+    },
+    {
+      "audit_flag": "brand_or_product_changed",
+      "changed_rows_with_flag": 3,
+      "approve": 1,
+      "reject": 2,
+      "hold": 0,
+      "unreviewed": 0,
+      "reject_of_flagged_pct": 66.67
+    },
+    {
+      "audit_flag": "emoji_changed",
+      "changed_rows_with_flag": 10,
+      "approve": 8,
+      "reject": 2,
+      "hold": 0,
+      "unreviewed": 0,
+      "reject_of_flagged_pct": 20.0
+    },
+    {
+      "audit_flag": "emphasis_changed",
+      "changed_rows_with_flag": 4,
+      "approve": 1,
+      "reject": 1,
+      "hold": 2,
+      "unreviewed": 0,
+      "reject_of_flagged_pct": 25.0
+    },
+    {
+      "audit_flag": "large_length_change",
+      "changed_rows_with_flag": 1,
+      "approve": 0,
+      "reject": 1,
+      "hold": 0,
+      "unreviewed": 0,
+      "reject_of_flagged_pct": 100.0
+    },
+    {
+      "audit_flag": "many_edits",
+      "changed_rows_with_flag": 2,
+      "approve": 1,
+      "reject": 1,
+      "hold": 0,
+      "unreviewed": 0,
+      "reject_of_flagged_pct": 50.0
+    },
+    {
+      "audit_flag": "negation_changed",
+      "changed_rows_with_flag": 3,
+      "approve": 3,
+      "reject": 0,
+      "hold": 0,
+      "unreviewed": 0,
+      "reject_of_flagged_pct": 0.0
+    },
+    {
+      "audit_flag": "sentiment_vocabulary_changed",
+      "changed_rows_with_flag": 5,
+      "approve": 3,
+      "reject": 1,
+      "hold": 1,
+      "unreviewed": 0,
+      "reject_of_flagged_pct": 20.0
+    },
+    {
+      "audit_flag": "tool04_risk_flag",
+      "changed_rows_with_flag": 9,
+      "approve": 6,
+      "reject": 2,
+      "hold": 1,
+      "unreviewed": 0,
+      "reject_of_flagged_pct": 22.22
+    }
+  ],
+  "warning_counts_by_severity": {
+    "review": 29
+  },
+  "warning_counts_by_code": {
+    "approve_risk_flag": 21,
+    "approved_expression_loss": 7,
+    "hold_without_note": 1
+  },
+  "tool06_summary_check": {
+    "checked": true,
+    "path": "F:\\XuLy\\06_human_review\\human_review_report.json",
+    "mismatches": []
+  },
+  "methodology_notes": [
+    "Approval is a human acceptability decision, NOT model accuracy, WER, or an estimate on all 21,605 reviews.",
+    "The pilot sample (120 rows) was selected upstream and intentionally included 60 reviews changed by teencode; it should not be assumed to represent the whole corpus.",
+    "Flag counts overlap because one proposal may have multiple heuristic flags; flag categories are NOT gold error classes.",
+    "Hold is unresolved; exclude it from approve/(approve+reject) denominator and report separately.",
+    "Only one annotator is currently available; no inter-annotator agreement or Cohen's kappa can be computed.",
+    "No automatic batch application of AI corrections and no sentiment labels created."
+  ],
+  "references": [
+    {
+      "citation": "Palomino, M. A., & Aider, F. (2022). Evaluating the Effectiveness of Text Pre-Processing in Sentiment Analysis. Applied Sciences, 12(17), 8765.",
+      "url": "https://doi.org/10.3390/app12178765",
+      "purpose": "Tham khảo thiết kế so sánh/ablation tiền xử lý."
+    },
+    {
+      "citation": "Agrawal, S., & Carpuat, M. (2024). Do Text Simplification Systems Preserve Meaning? A Human Evaluation via Reading Comprehension. TACL, 12, 432–448.",
+      "url": "https://aclanthology.org/2024.tacl-1.24/",
+      "purpose": "Tham khảo đánh giá bảo toàn nội dung bằng con người (khác tác vụ sửa lỗi)."
+    },
+    {
+      "citation": "Cohen, J. (1960). A Coefficient of Agreement for Nominal Scales. Educational and Psychological Measurement, 20(1), 37–46.",
+      "url": "https://doi.org/10.1177/001316446002000104",
+      "purpose": "Độ nhất quán giữa hai người gán nhãn độc lập, chỉ khi có dữ liệu người thứ hai."
+    }
+  ]
+}

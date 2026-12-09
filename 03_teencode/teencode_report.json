@@ -1,0 +1,53 @@
+{
+  "tool_version": "3.0.0",
+  "generated_utc": "2026-11-16T09:46:01.518652+00:00",
+  "input_file": "F:\\XuLy\\02_cleaning\\clean_basic.csv",
+  "input_sha256": "9c18a9296cd021a41c48e757f1ea2688938fb2d70183c154c2b79f4c3bc1e32f",
+  "dictionary_file": "F:\\XuLy\\03_teencode\\teencode_approvals.csv",
+  "dictionary_sha256": "945a4a76dc341ca29f93687e18397815fbd55d1b6700928b35e0a71dab53c308",
+  "context_approval_file": "F:\\XuLy\\03_teencode\\context_approvals.csv",
+  "context_approval_sha256": "e51573774ca8207ab205ee43ffd39985e049678f49ffc151cfb0aaaf03577f2b",
+  "input_rows": 21605,
+  "output_rows": 21605,
+  "changed_rows": 1932,
+  "changed_rate_percent": 8.942,
+  "replacement_occurrences": 3262,
+  "applied_by_approval_type": {
+    "dictionary_human_approved": 3262
+  },
+  "total_dictionary_tokens": 44,
+  "dictionary_approved_safe_tokens": [
+    "cũg",
+    "dthương",
+    "hnay",
+    "khôg",
+    "ko",
+    "mih",
+    "mik",
+    "mng",
+    "mìnk",
+    "ngta",
+    "thik",
+    "thjc",
+    "thjk",
+    "zui",
+    "đag",
+    "đc",
+    "đthoại"
+  ],
+  "context_approved_occurrences": 0,
+  "context_candidate_occurrences": 4257,
+  "candidate_teencode_rows": 5417,
+  "pilot_rows": 120,
+  "pilot_changed_rows": 60,
+  "qa_pending_outside_clean_basic": "Tool 03 chỉ đọc clean_basic.csv (thường không chứa 118 review chưa duyệt)",
+  "no_auto_approval": true,
+  "original_columns_unchanged": true,
+  "notes": [
+    "suggested_safe không đồng nghĩa đã được phê duyệt",
+    "needs_context chỉ sửa từng vị trí có quyết định approve và hash khớp",
+    "blocked tuyệt đối không sửa",
+    "Không gán nhãn cảm xúc; không xóa dữ liệu trùng hoặc review ngắn",
+    "Mẫu pilot được chọn có chủ đích, không đại diện toàn bộ tập dữ liệu"
+  ]
+}

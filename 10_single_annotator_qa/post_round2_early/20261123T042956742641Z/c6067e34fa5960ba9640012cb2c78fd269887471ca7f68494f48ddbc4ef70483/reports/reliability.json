@@ -1,0 +1,333 @@
+{
+  "status": "round2_complete",
+  "design": "intra_annotator",
+  "annotator": "A",
+  "guideline_version": "1.1",
+  "round1_sha256": "a91f4865683963689943a5b905ada1a765ff9c8d06d02d601cd96c2d88e30263",
+  "round2_sha256": "c6067e34fa5960ba9640012cb2c78fd269887471ca7f68494f48ddbc4ef70483",
+  "round2_template_sha256": "0186120deaf4cbbc026b364dba6d7f05353b25d395bc6abde1333ab814c0b86e",
+  "subsets": {
+    "random_40": {
+      "decisions": {
+        "n": 40,
+        "agreement_count": 38,
+        "percent_agreement": 95.0,
+        "cohens_kappa": 0.9084668192219679,
+        "confusion_matrix_round1_by_round2": {
+          "Positive": {
+            "Positive": 17,
+            "Neutral": 0,
+            "Negative": 0,
+            "uncertain": 0,
+            "exclude": 0
+          },
+          "Neutral": {
+            "Positive": 0,
+            "Neutral": 2,
+            "Negative": 0,
+            "uncertain": 0,
+            "exclude": 0
+          },
+          "Negative": {
+            "Positive": 2,
+            "Neutral": 0,
+            "Negative": 19,
+            "uncertain": 0,
+            "exclude": 0
+          },
+          "uncertain": {
+            "Positive": 0,
+            "Neutral": 0,
+            "Negative": 0,
+            "uncertain": 0,
+            "exclude": 0
+          },
+          "exclude": {
+            "Positive": 0,
+            "Neutral": 0,
+            "Negative": 0,
+            "uncertain": 0,
+            "exclude": 0
+          }
+        },
+        "per_label": {
+          "Positive": {
+            "round1": 17,
+            "round2": 19,
+            "matched": 17,
+            "agreement_given_round1": 1.0,
+            "symmetric_agreement": 0.9444444444444444
+          },
+          "Neutral": {
+            "round1": 2,
+            "round2": 2,
+            "matched": 2,
+            "agreement_given_round1": 1.0,
+            "symmetric_agreement": 1.0
+          },
+          "Negative": {
+            "round1": 21,
+            "round2": 19,
+            "matched": 19,
+            "agreement_given_round1": 0.9047619047619048,
+            "symmetric_agreement": 0.95
+          },
+          "uncertain": {
+            "round1": 0,
+            "round2": 0,
+            "matched": 0,
+            "agreement_given_round1": null,
+            "symmetric_agreement": null
+          },
+          "exclude": {
+            "round1": 0,
+            "round2": 0,
+            "matched": 0,
+            "agreement_given_round1": null,
+            "symmetric_agreement": null
+          }
+        },
+        "neutral_sparse": true
+      },
+      "polarity_when_both_labeled": {
+        "n": 40,
+        "agreement_count": 38,
+        "percent_agreement": 95.0,
+        "cohens_kappa": 0.9084668192219679,
+        "confusion_matrix_round1_by_round2": {
+          "Positive": {
+            "Positive": 17,
+            "Neutral": 0,
+            "Negative": 0
+          },
+          "Neutral": {
+            "Positive": 0,
+            "Neutral": 2,
+            "Negative": 0
+          },
+          "Negative": {
+            "Positive": 2,
+            "Neutral": 0,
+            "Negative": 19
+          }
+        },
+        "per_label": {
+          "Positive": {
+            "round1": 17,
+            "round2": 19,
+            "matched": 17,
+            "agreement_given_round1": 1.0,
+            "symmetric_agreement": 0.9444444444444444
+          },
+          "Neutral": {
+            "round1": 2,
+            "round2": 2,
+            "matched": 2,
+            "agreement_given_round1": 1.0,
+            "symmetric_agreement": 1.0
+          },
+          "Negative": {
+            "round1": 21,
+            "round2": 19,
+            "matched": 19,
+            "agreement_given_round1": 0.9047619047619048,
+            "symmetric_agreement": 0.95
+          }
+        },
+        "neutral_sparse": true
+      },
+      "label_changes": [
+        {
+          "round1": "Negative",
+          "round2": "Positive",
+          "count": 2,
+          "share_of_changes": 1.0
+        }
+      ],
+      "confidence_changes": {
+        "changed": 5,
+        "comparable": 40,
+        "rate": 0.125
+      },
+      "mixed_changes": {
+        "changed": 7,
+        "comparable": 40,
+        "rate": 0.175,
+        "missing_either_round": 0
+      }
+    },
+    "all_50": {
+      "decisions": {
+        "n": 50,
+        "agreement_count": 47,
+        "percent_agreement": 94.0,
+        "cohens_kappa": 0.8918529199711608,
+        "confusion_matrix_round1_by_round2": {
+          "Positive": {
+            "Positive": 21,
+            "Neutral": 0,
+            "Negative": 0,
+            "uncertain": 0,
+            "exclude": 0
+          },
+          "Neutral": {
+            "Positive": 0,
+            "Neutral": 2,
+            "Negative": 0,
+            "uncertain": 1,
+            "exclude": 0
+          },
+          "Negative": {
+            "Positive": 2,
+            "Neutral": 0,
+            "Negative": 24,
+            "uncertain": 0,
+            "exclude": 0
+          },
+          "uncertain": {
+            "Positive": 0,
+            "Neutral": 0,
+            "Negative": 0,
+            "uncertain": 0,
+            "exclude": 0
+          },
+          "exclude": {
+            "Positive": 0,
+            "Neutral": 0,
+            "Negative": 0,
+            "uncertain": 0,
+            "exclude": 0
+          }
+        },
+        "per_label": {
+          "Positive": {
+            "round1": 21,
+            "round2": 23,
+            "matched": 21,
+            "agreement_given_round1": 1.0,
+            "symmetric_agreement": 0.9545454545454546
+          },
+          "Neutral": {
+            "round1": 3,
+            "round2": 2,
+            "matched": 2,
+            "agreement_given_round1": 0.6666666666666666,
+            "symmetric_agreement": 0.8
+          },
+          "Negative": {
+            "round1": 26,
+            "round2": 24,
+            "matched": 24,
+            "agreement_given_round1": 0.9230769230769231,
+            "symmetric_agreement": 0.96
+          },
+          "uncertain": {
+            "round1": 0,
+            "round2": 1,
+            "matched": 0,
+            "agreement_given_round1": null,
+            "symmetric_agreement": 0.0
+          },
+          "exclude": {
+            "round1": 0,
+            "round2": 0,
+            "matched": 0,
+            "agreement_given_round1": null,
+            "symmetric_agreement": null
+          }
+        },
+        "neutral_sparse": true
+      },
+      "polarity_when_both_labeled": {
+        "n": 49,
+        "agreement_count": 47,
+        "percent_agreement": 95.91836734693878,
+        "cohens_kappa": 0.924031007751938,
+        "confusion_matrix_round1_by_round2": {
+          "Positive": {
+            "Positive": 21,
+            "Neutral": 0,
+            "Negative": 0
+          },
+          "Neutral": {
+            "Positive": 0,
+            "Neutral": 2,
+            "Negative": 0
+          },
+          "Negative": {
+            "Positive": 2,
+            "Neutral": 0,
+            "Negative": 24
+          }
+        },
+        "per_label": {
+          "Positive": {
+            "round1": 21,
+            "round2": 23,
+            "matched": 21,
+            "agreement_given_round1": 1.0,
+            "symmetric_agreement": 0.9545454545454546
+          },
+          "Neutral": {
+            "round1": 2,
+            "round2": 2,
+            "matched": 2,
+            "agreement_given_round1": 1.0,
+            "symmetric_agreement": 1.0
+          },
+          "Negative": {
+            "round1": 26,
+            "round2": 24,
+            "matched": 24,
+            "agreement_given_round1": 0.9230769230769231,
+            "symmetric_agreement": 0.96
+          }
+        },
+        "neutral_sparse": true
+      },
+      "label_changes": [
+        {
+          "round1": "Negative",
+          "round2": "Positive",
+          "count": 2,
+          "share_of_changes": 0.6666666666666666
+        },
+        {
+          "round1": "Neutral",
+          "round2": "uncertain",
+          "count": 1,
+          "share_of_changes": 0.3333333333333333
+        }
+      ],
+      "confidence_changes": {
+        "changed": 13,
+        "comparable": 50,
+        "rate": 0.26
+      },
+      "mixed_changes": {
+        "changed": 10,
+        "comparable": 50,
+        "rate": 0.2,
+        "missing_either_round": 0
+      }
+    }
+  },
+  "queue_rows": 120,
+  "qa_flag_counts": {
+    "neutral_review": 5,
+    "high_confidence_nuance": 43,
+    "mixed_true_evidence_unclear": 14,
+    "mixed_false_both_signals": 5,
+    "possible_irony": 1,
+    "negation": 93,
+    "weak_evaluation": 25,
+    "basic_difference": 0,
+    "teencode_difference": 22
+  },
+  "interval_type": "same_day",
+  "round1_checkpoint_utc": "2026-11-23T03:45:46.390591+00:00",
+  "round2_started_at_utc": "2026-11-23T04:18:42.789930+00:00",
+  "round2_completed_at_utc": "2026-11-23T04:29:56.742641+00:00",
+  "round1_to_round2_start_seconds": 1976.399339,
+  "round1_to_round2_completion_seconds": 2650.35205
+}

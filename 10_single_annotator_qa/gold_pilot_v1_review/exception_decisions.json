@@ -1,0 +1,114 @@
+{
+  "gold_pilot_version": "1",
+  "baseline_sha256": "7209aecf5f0e41b6a6be0b9e446e62d440a313317fb5daa045316b2696365ecf",
+  "events": [
+    {
+      "annotation_id": "ann_b4ddc15c835a5293e1a2c389",
+      "final_status": "labeled",
+      "final_sentiment_label": "Positive",
+      "final_mixed_sentiment": "false",
+      "final_confidence": "high",
+      "reason": "ban đầu là chọn nhầm",
+      "decided_at_utc": "2026-11-23T07:19:41.294126+00:00",
+      "revision": 1,
+      "decision_source": "human_exception_review",
+      "review_status": "human_reviewed"
+    },
+    {
+      "annotation_id": "ann_5c347ff1d811ee7229a11791",
+      "final_status": "labeled",
+      "final_sentiment_label": "Neutral",
+      "final_mixed_sentiment": "false",
+      "final_confidence": "high",
+      "reason": "hợp lí",
+      "decided_at_utc": "2026-11-23T07:19:51.390157+00:00",
+      "revision": 2,
+      "decision_source": "human_exception_review",
+      "review_status": "human_reviewed"
+    },
+    {
+      "annotation_id": "ann_23e926abd138fe9782f0ad8d",
+      "final_status": "labeled",
+      "final_sentiment_label": "Positive",
+      "final_mixed_sentiment": "true",
+      "final_confidence": "medium",
+      "reason": "hợp lí",
+      "decided_at_utc": "2026-11-23T07:20:08.835270+00:00",
+      "revision": 3,
+      "decision_source": "human_exception_review",
+      "review_status": "human_reviewed"
+    },
+    {
+      "annotation_id": "ann_a4b2c47895bdf6ce657468a5",
+      "final_status": "labeled",
+      "final_sentiment_label": "Positive",
+      "final_mixed_sentiment": "false",
+      "final_confidence": "high",
+      "reason": "hợp lí",
+      "decided_at_utc": "2026-11-23T07:20:18.783126+00:00",
+      "revision": 4,
+      "decision_source": "human_exception_review",
+      "review_status": "human_reviewed"
+    },
+    {
+      "annotation_id": "ann_a4b2c47895bdf6ce657468a5",
+      "final_status": "labeled",
+      "final_sentiment_label": "Positive",
+      "final_mixed_sentiment": "false",
+      "final_confidence": "high",
+      "reason": "hợp lí",
+      "decided_at_utc": "2026-11-23T07:20:21.172095+00:00",
+      "revision": 5,
+      "decision_source": "human_exception_review",
+      "review_status": "human_reviewed"
+    },
+    {
+      "annotation_id": "ann_b4ddc15c835a5293e1a2c389",
+      "final_status": "labeled",
+      "final_sentiment_label": "Positive",
+      "final_mixed_sentiment": "false",
+      "final_confidence": "high",
+      "reason": "không gian chỉ nơi chốn chứ không phải là từ \"không\"",
+      "decided_at_utc": "2026-11-23T08:30:33.137641+00:00",
+      "revision": 6,
+      "decision_source": "human_exception_review",
+      "review_status": "human_reviewed"
+    },
+    {
+      "annotation_id": "ann_23e926abd138fe9782f0ad8d",
+      "final_status": "labeled",
+      "final_sentiment_label": "Positive",
+      "final_mixed_sentiment": "false",
+      "final_confidence": "medium",
+      "reason": "chỉ có 1 chiều",
+      "decided_at_utc": "2026-11-23T08:30:49.899369+00:00",
+      "revision": 7,
+      "decision_source": "human_exception_review",
+      "review_status": "human_reviewed"
+    },
+    {
+      "annotation_id": "ann_a4b2c47895bdf6ce657468a5",
+      "final_status": "labeled",
+      "final_sentiment_label": "Positive",
+      "final_mixed_sentiment": "true",
+      "final_confidence": "high",
+      "reason": "tuy là có chê nhưng vẫn nhận xét chất lượng tốt",
+      "decided_at_utc": "2026-11-23T08:31:21.612524+00:00",
+      "revision": 8,
+      "decision_source": "human_exception_review",
+      "review_status": "human_reviewed"
+    },
+    {
+      "annotation_id": "ann_5c347ff1d811ee7229a11791",
+      "final_status": "labeled",
+      "final_sentiment_label": "Neutral",
+      "final_mixed_sentiment": "false",
+      "final_confidence": "high",
+      "reason": "không có yếu tố cảm xúc",
+      "decided_at_utc": "2026-11-23T08:31:33.297982+00:00",
+      "revision": 9,
+      "decision_source": "human_exception_review",
+      "review_status": "human_reviewed"
+    }
+  ]
+}

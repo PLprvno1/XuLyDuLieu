@@ -1,0 +1,44 @@
+[
+  {
+    "clean_comment_basic": "Nhân viên siu dễ thươngggg",
+    "clean_comment_teencode": "Nhân viên siu dễ thươngggg",
+    "mixed_sentiment": false,
+    "raw_comment": "Nhân viên siu dễ thươngggg",
+    "sentiment": "Positive"
+  },
+  {
+    "clean_comment_basic": "Dịch vụ tốt, không gian thoáng mát, sạch sẽ Gần đây menu đã được thêm nhiều món mới",
+    "clean_comment_teencode": "Dịch vụ tốt, không gian thoáng mát, sạch sẽ Gần đây menu đã được thêm nhiều món mới",
+    "mixed_sentiment": false,
+    "raw_comment": "Dịch vụ tốt, không gian thoáng mát, sạch sẽ Gần đây menu đã được thêm nhiều món mới",
+    "sentiment": "Positive"
+  },
+  {
+    "clean_comment_basic": "Nước như ở bao chi nhánh khác",
+    "clean_comment_teencode": "Nước như ở bao chi nhánh khác",
+    "mixed_sentiment": false,
+    "raw_comment": "Nước như ở bao chi nhánh khác",
+    "sentiment": "Neutral"
+  },
+  {
+    "clean_comment_basic": "Mong có thêm bánh mì chả lụa",
+    "clean_comment_teencode": "Mong có thêm bánh mì chả lụa",
+    "mixed_sentiment": false,
+    "raw_comment": "Mong có thêm bánh mì chả lụa",
+    "sentiment": "Neutral"
+  },
+  {
+    "clean_comment_basic": "Bỏ 55k mua ly size L và nhận đc toàn đá, chi nhánh này chắc lời to lắm vì toàn ăn bớt ko à",
+    "clean_comment_teencode": "Bỏ 55k mua ly size L và nhận được toàn đá, chi nhánh này chắc lời to lắm vì toàn ăn bớt không à",
+    "mixed_sentiment": false,
+    "raw_comment": "Bỏ 55k mua ly size L và nhận đc toàn đá, chi nhánh này chắc lời to lắm vì toàn ăn bớt ko à",
+    "sentiment": "Negative"
+  },
+  {
+    "clean_comment_basic": "Mua 2 ly phindi hạnh nhân hào hứng về tới nhà và bùmmm 1 ly quên k cho đường 🥲",
+    "clean_comment_teencode": "Mua 2 ly phindi hạnh nhân hào hứng về tới nhà và bùmmm 1 ly quên k cho đường 🥲",
+    "mixed_sentiment": false,
+    "raw_comment": "Mua 2 ly phindi hạnh nhân hào hứng về tới nhà và bùmmm 1 ly quên k cho đường 🥲",
+    "sentiment": "Negative"
+  }
+]

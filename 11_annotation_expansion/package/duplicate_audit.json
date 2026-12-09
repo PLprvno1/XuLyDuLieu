@@ -1,0 +1,26 @@
+{
+  "source_rows": 21605,
+  "tool08_near_links_verified": 461,
+  "tool08_component_count": 20033,
+  "gold_ids": 200,
+  "selected_rows": 300,
+  "selected_unique_ids": 300,
+  "selected_unique_components": 300,
+  "overlap_gold_id": 0,
+  "overlap_gold_component": 0,
+  "overlap_gold_normalized_text": 0,
+  "duplicate_normalized_text_between_selected": 0,
+  "max_selected_per_component": 1,
+  "eligible_rows": 21028,
+  "eligible_groups": 19714,
+  "excluded_rows": {
+    "gold_identity_group_or_text": 254,
+    "prior_ai_pilot_group": 323
+  },
+  "distinct_places_by_group": {
+    "A": 125,
+    "B": 81,
+    "C": 47
+  },
+  "distinct_places": 195
+}

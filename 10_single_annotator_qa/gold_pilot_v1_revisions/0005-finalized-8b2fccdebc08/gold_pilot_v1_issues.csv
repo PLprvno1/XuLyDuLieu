@@ -1,0 +1,6 @@
+﻿annotation_id,issue,review_status,final_status,final_sentiment_label,final_mixed_sentiment,final_confidence,reason,decision_source,revision,decided_at_utc,supervised_eligible
+ann_5c347ff1d811ee7229a11791,Xem xét Exclude thay cho Neutral.,human_reviewed,labeled,Neutral,false,high,hợp lí,human_exception_review,2,2026-11-23T07:19:51.390157+00:00,true
+ann_b4ddc15c835a5293e1a2c389,Xem lại cờ mixed true và bằng chứng cho hai chiều.,human_reviewed,labeled,Positive,false,high,ban đầu là chọn nhầm,human_exception_review,1,2026-11-23T07:19:41.294126+00:00,true
+ann_23e926abd138fe9782f0ad8d,Xem lại cờ mixed true và bằng chứng cho hai chiều.,human_reviewed,labeled,Positive,true,medium,hợp lí,human_exception_review,3,2026-11-23T07:20:08.835270+00:00,true
+ann_a4b2c47895bdf6ce657468a5,Xem lại cờ mixed false và bằng chứng cho hai chiều.,human_reviewed,labeled,Positive,false,high,hợp lí,human_exception_review,5,2026-11-23T07:20:21.172095+00:00,true
+ann_41e76600a7a6b243f57737b1,Giữ Uncertain đã phân xử. Loại khỏi dữ liệu supervised.,not_required,uncertain,,true,low,2 chiều quá cân bằng không biết ý của khách hàng là gì,adjudication,,,false

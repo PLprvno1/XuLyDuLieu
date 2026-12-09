@@ -1,0 +1,10 @@
+{
+  "seed": 20261123,
+  "benchmark_rows": 36,
+  "batch_sizes": [1, 2, 4, 8, 16],
+  "compact_limits": [256, 128, 96],
+  "original_output_limit": 256,
+  "warmup": "one unmeasured review before each configuration",
+  "early_stop": "stop ascending batch sweep on first CUDA OOM after completing the run with smaller batches",
+  "dependencies": ["torch==2.8.0", "torchvision==0.23.0", "torchaudio==2.8.0", "transformers==4.56.2", "accelerate==1.10.1", "bitsandbytes==0.47.0", "huggingface_hub==0.34.4", "tqdm==4.67.1", "safetensors==0.6.2", "tokenizers==0.22.0", "sentencepiece==0.2.1"]
+}

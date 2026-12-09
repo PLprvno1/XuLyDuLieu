@@ -1,0 +1,181 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Highlands Coffee blind annotation row v1.1",
+  "description": "A CSV row represented as a JSON object with string-valued fields.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "annotation_id",
+    "raw_comment",
+    "clean_comment_basic",
+    "clean_comment_teencode",
+    "annotation_status",
+    "sentiment_label",
+    "annotation_confidence",
+    "mixed_sentiment",
+    "uncertainty_reason",
+    "annotation_note",
+    "annotator_id",
+    "annotation_guideline_version"
+  ],
+  "properties": {
+    "annotation_id": {
+      "type": "string",
+      "pattern": "^ann_[a-f0-9]{24}$",
+      "readOnly": true
+    },
+    "raw_comment": {
+      "type": "string",
+      "readOnly": true
+    },
+    "clean_comment_basic": {
+      "type": "string",
+      "readOnly": true
+    },
+    "clean_comment_teencode": {
+      "type": "string",
+      "readOnly": true
+    },
+    "annotation_status": {
+      "enum": [
+        "",
+        "labeled",
+        "uncertain",
+        "exclude"
+      ]
+    },
+    "sentiment_label": {
+      "enum": [
+        "",
+        "Positive",
+        "Neutral",
+        "Negative"
+      ]
+    },
+    "annotation_confidence": {
+      "enum": [
+        "",
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    "mixed_sentiment": {
+      "enum": [
+        "",
+        "true",
+        "false"
+      ]
+    },
+    "uncertainty_reason": {
+      "type": "string"
+    },
+    "annotation_note": {
+      "type": "string"
+    },
+    "annotator_id": {
+      "enum": [
+        "A",
+        "B"
+      ],
+      "readOnly": true
+    },
+    "annotation_guideline_version": {
+      "const": "1.1",
+      "readOnly": true
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "annotation_status": {
+            "const": "labeled"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "sentiment_label": {
+            "enum": [
+              "Positive",
+              "Neutral",
+              "Negative"
+            ]
+          },
+          "annotation_confidence": {
+            "enum": [
+              "high",
+              "medium",
+              "low"
+            ]
+          },
+          "mixed_sentiment": {
+            "enum": [
+              "true",
+              "false"
+            ]
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "sentiment_label": {
+            "const": ""
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "annotation_status": {
+            "enum": [
+              "uncertain",
+              "exclude"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "uncertainty_reason": {
+            "pattern": "\\S"
+          },
+          "annotation_confidence": {
+            "enum": [
+              "high",
+              "medium",
+              "low"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "annotation_status": {
+            "const": ""
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "annotation_confidence": {
+            "const": ""
+          },
+          "mixed_sentiment": {
+            "const": ""
+          },
+          "uncertainty_reason": {
+            "const": ""
+          },
+          "annotation_note": {
+            "const": ""
+          }
+        }
+      }
+    }
+  ]
+}

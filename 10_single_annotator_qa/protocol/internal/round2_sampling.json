@@ -1,0 +1,214 @@
+{
+  "seed": 20261123,
+  "random_count": 40,
+  "enriched_count": 10,
+  "method": "Rank IDs by SHA256('seed|stream|id'); separate random, challenge and display streams.",
+  "enrichment_priority": [
+    "low confidence",
+    "mixed true",
+    "medium confidence",
+    "hard text"
+  ],
+  "display_order": [
+    {
+      "annotation_id": "ann_8133bd1979131025a5b2bb61",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_1a840f59acd5efbee46d9371",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_b4ddc15c835a5293e1a2c389",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_1215d2d78df54e2d57cb538e",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_ad44669c10546c69c12d4145",
+      "sample_type": "enriched"
+    },
+    {
+      "annotation_id": "ann_0952f9e7c50f350b681f8822",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_5ea7b0e5822bdabe3b4aa240",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_96aa2113d9d71572d68c74c6",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_b5147400a29d5dc34b65c2ff",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_7e1045896c9786488bd44632",
+      "sample_type": "enriched"
+    },
+    {
+      "annotation_id": "ann_c11ff567dbe8eab8ecc8388b",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_5c347ff1d811ee7229a11791",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_edde3507ffffc6c45bd1ca60",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_d67c8564e0a143774453ec47",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_06c121e9a8621d4242758ec8",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_6699c555ccfec8f1f89a2032",
+      "sample_type": "enriched"
+    },
+    {
+      "annotation_id": "ann_41e76600a7a6b243f57737b1",
+      "sample_type": "enriched"
+    },
+    {
+      "annotation_id": "ann_7cfd687e9e33a484f67703bd",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_2cd742dfce3637ced85e7db5",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_9c60dff84fa3e5c7d643f5bc",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_3491c0688f409ce4eae4ce1e",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_4b86cc0b9191ac8ac7b646ed",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_a6864570cb30fd19627ef3e5",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_1ae932ae319b222571e6c96e",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_26b6dbe4b6e4987d967b9a22",
+      "sample_type": "enriched"
+    },
+    {
+      "annotation_id": "ann_deb0f0ae28ecfb441d2e5d6b",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_032ce440703534209c1e0e91",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_05beb0de75f8fb52f2c9808f",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_6c580543b1577afc39127989",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_a2bd914e7efef124acd68724",
+      "sample_type": "enriched"
+    },
+    {
+      "annotation_id": "ann_8bb73bf802c3f3e97f31bc05",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_f66b0d87506fe3fdc6d3517b",
+      "sample_type": "enriched"
+    },
+    {
+      "annotation_id": "ann_b0ceb5acb890d36565f5f803",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_592246d12dafb5815164ab9f",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_c082c49bb09f45ede3c071e1",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_82b013070e5c304ce5745dd4",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_735621cd88624eebef25e112",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_aaea06f5de334c4082e1389b",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_a4b2c47895bdf6ce657468a5",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_47fb5795315ab11c365adb4d",
+      "sample_type": "enriched"
+    },
+    {
+      "annotation_id": "ann_d4d1073dc123eef7819880d6",
+      "sample_type": "enriched"
+    },
+    {
+      "annotation_id": "ann_ec8bd3deeb70b7b4f960fb9f",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_fd389abac098eb9fede7a87e",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_29d4946a708e46f32471b59c",
+      "sample_type": "enriched"
+    },
+    {
+      "annotation_id": "ann_c9292400055f00d1ba528209",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_c429a4939980f72e95934f0f",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_3aa52b62fb62b2206b9365bf",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_4e36e6ab9105d3aee783ec9e",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_f4963318075a4b107a83458b",
+      "sample_type": "random"
+    },
+    {
+      "annotation_id": "ann_5394ac52856148218b49d208",
+      "sample_type": "random"
+    }
+  ]
+}

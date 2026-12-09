@@ -1,0 +1,10 @@
+﻿audit_flag,changed_rows_with_flag,approve,reject,hold,unreviewed,reject_of_flagged_pct
+ambiguous_abbreviation_changed,23,12,11,0,0,47.83
+brand_or_product_changed,3,1,2,0,0,66.67
+emoji_changed,10,8,2,0,0,20.0
+emphasis_changed,4,1,1,2,0,25.0
+large_length_change,1,0,1,0,0,100.0
+many_edits,2,1,1,0,0,50.0
+negation_changed,3,3,0,0,0,0.0
+sentiment_vocabulary_changed,5,3,1,1,0,20.0
+tool04_risk_flag,9,6,2,1,0,22.22

@@ -1,0 +1,27 @@
+{
+  "limitations": [
+    "No automated scan can establish legal rights or detect every personal identifier.",
+    "This scan does not reliably detect personal names, indirect identifiers, or context-sensitive sensitive data.",
+    "Researcher must verify source terms, collection notice, institutional requirements, and privacy basis before upload."
+  ],
+  "results": {
+    "email": {
+      "detector": "simple regular expression",
+      "matched_comment_rows": 0
+    },
+    "phone": {
+      "detector": "simple regular expression",
+      "matched_comment_rows": 0
+    },
+    "url": {
+      "detector": "simple regular expression",
+      "matched_comment_rows": 0
+    }
+  },
+  "scanned_comment_rows": 306,
+  "scanned_variants_per_comment": [
+    "raw_comment",
+    "clean_comment_basic",
+    "clean_comment_teencode"
+  ]
+}

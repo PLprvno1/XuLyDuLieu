@@ -1,0 +1,211 @@
+﻿annotation_id,sample_type,round1_outcome,round2_outcome,outcome_changed,confidence_changed,mixed_changed,qa_flags,qa_evidence
+ann_92b3a18889bffa1c25214097,not_sampled,Negative,,,,,negation|teencode_difference,"negation · ko
+teencode_difference · Thay đổi dấu hiệu: negation"
+ann_5079ca25887bdb16ceb65709,not_sampled,Negative,,,,,high_confidence_nuance|negation|weak_evaluation,"high_confidence_nuance · k, không, bình thường, ok
+negation · k, không
+weak_evaluation · bình thường, ok"
+ann_5c347ff1d811ee7229a11791,random,Neutral,Neutral,false,false,false,neutral_review,neutral_review · Lớp Neutral ít mẫu trong Round 1
+ann_ecc4716c1286c19de008cd18,not_sampled,Negative,,,,,high_confidence_nuance|mixed_false_both_signals|negation,"high_confidence_nuance · ngon, không ngon, k, không, đâu có
+mixed_false_both_signals · ngon, không ngon, k, không, đâu có
+negation · k, không, đâu có"
+ann_23e926abd138fe9782f0ad8d,not_sampled,Positive,,,,,mixed_true_evidence_unclear,mixed_true_evidence_unclear · Chưa khớp từ khóa
+ann_7df313d6ed868041a94d2693,not_sampled,Negative,,,,,high_confidence_nuance|negation|weak_evaluation|teencode_difference,"high_confidence_nuance · ồn, tệ, nhưng, chả, ko, đâu có, ok
+negation · chả, ko, đâu có
+weak_evaluation · ok
+teencode_difference · Thay đổi dấu hiệu: negation"
+ann_310967b3e57c69a680b8eac6,not_sampled,Negative,,,,,high_confidence_nuance|negation,"high_confidence_nuance · nhưng, không
+negation · không"
+ann_f66b0d87506fe3fdc6d3517b,enriched,Positive,Positive,false,true,false,negation,negation · chưa
+ann_fffc15ac60441af1cb8e83f2,not_sampled,Negative,,,,,high_confidence_nuance|negation,"high_confidence_nuance · yên tĩnh, ồn, nhưng, không
+negation · không"
+ann_ad44669c10546c69c12d4145,enriched,Positive,Positive,false,true,false,,
+ann_26b6dbe4b6e4987d967b9a22,enriched,Negative,Negative,false,true,false,,
+ann_a4b2c47895bdf6ce657468a5,random,Positive,Positive,false,false,false,high_confidence_nuance|mixed_false_both_signals|negation,"high_confidence_nuance · ngon, thân thiện, ồn, không
+mixed_false_both_signals · ngon, thân thiện, ồn, không
+negation · không"
+ann_f3c7c180f9bb2c3ab0373f17,not_sampled,Positive,,,,,high_confidence_nuance,"high_confidence_nuance · đẹp, thân thiện, ngon, nhưng, bù lại"
+ann_ec8bd3deeb70b7b4f960fb9f,random,Negative,Negative,false,false,false,high_confidence_nuance|possible_irony,"high_confidence_nuance · 🤡
+possible_irony · 🤡"
+ann_eecc0449859c1e411a8b8f42,not_sampled,Negative,,,,,high_confidence_nuance|negation,"high_confidence_nuance · nhưng, không
+negation · không"
+ann_f4257ae39dad233b11cd2872,not_sampled,Positive,,,,,high_confidence_nuance|weak_evaluation,"high_confidence_nuance · ok
+weak_evaluation · ok"
+ann_3491c0688f409ce4eae4ce1e,random,Positive,Positive,false,true,true,high_confidence_nuance|weak_evaluation,"high_confidence_nuance · ồn, ok
+weak_evaluation · ok"
+ann_1a840f59acd5efbee46d9371,random,Negative,Negative,false,false,false,negation|teencode_difference,"negation · ko
+teencode_difference · Thay đổi dấu hiệu: negation"
+ann_db4dcab6943be7190449b5f1,not_sampled,Positive,,,,,negation,negation · không
+ann_e290081ee25d69df76da736d,not_sampled,Positive,,,,,high_confidence_nuance|negation,"high_confidence_nuance · tốt, nhưng, không
+negation · không"
+ann_b6cfae6c17bf05f1dba401f9,not_sampled,Negative,,,,,negation,negation · chưa
+ann_c082c49bb09f45ede3c071e1,random,Negative,Negative,false,false,false,negation,negation · k
+ann_d0d2cefa29abb3aaf36b997f,not_sampled,Positive,,,,,negation,negation · không
+ann_c11ff567dbe8eab8ecc8388b,random,Negative,Negative,false,true,false,negation|teencode_difference,"negation · ko
+teencode_difference · Thay đổi dấu hiệu: negation"
+ann_0b992d3e21875bbcd1b5b097,not_sampled,Positive,,,,,negation|teencode_difference,"negation · ko
+teencode_difference · Thay đổi dấu hiệu: negation"
+ann_30e718ffca252990bd91e405,not_sampled,Positive,,,,,high_confidence_nuance|mixed_false_both_signals|negation,"high_confidence_nuance · sạch sẽ, đẹp, nhiệt tình, chờ lâu, không
+mixed_false_both_signals · sạch sẽ, đẹp, nhiệt tình, chờ lâu, không
+negation · không"
+ann_53b9c577a30dd79ef09ec035,not_sampled,Neutral,,,,,neutral_review,neutral_review · Lớp Neutral ít mẫu trong Round 1
+ann_735621cd88624eebef25e112,random,Negative,Negative,false,false,true,high_confidence_nuance|weak_evaluation,"high_confidence_nuance · tệ, ok
+weak_evaluation · ok"
+ann_a2bd914e7efef124acd68724,enriched,Positive,Positive,false,true,false,negation,negation · không
+ann_29d4946a708e46f32471b59c,enriched,Negative,Negative,false,true,false,mixed_true_evidence_unclear|negation,"mixed_true_evidence_unclear · tuy nhiên, không
+negation · không"
+ann_fd389abac098eb9fede7a87e,random,Negative,Positive,true,false,false,high_confidence_nuance|mixed_false_both_signals|negation,"high_confidence_nuance · yên tĩnh, ồn, không, k
+mixed_false_both_signals · yên tĩnh, ồn, không, k
+negation · không, k"
+ann_a557c8bc97595657a1a65b22,not_sampled,Positive,,,,,negation,negation · không
+ann_7158c35993e1480d4938a674,not_sampled,Negative,,,,,high_confidence_nuance|negation,"high_confidence_nuance · nhưng, k
+negation · k"
+ann_17ab938293305dd526b86d34,not_sampled,Positive,,,,,negation|teencode_difference,"negation · không, ko
+teencode_difference · Thay đổi dấu hiệu: negation, weak"
+ann_4be0a815d3a3e31f8f275348,not_sampled,Positive,,,,,high_confidence_nuance,"high_confidence_nuance · nhiệt tình, tuy nhiên"
+ann_d8b1782b2f0bf4db5f9deb2c,not_sampled,Negative,,,,,negation|teencode_difference,"negation · ko
+teencode_difference · Thay đổi dấu hiệu: negation"
+ann_a4d07a160a56f591cbc73825,not_sampled,Negative,,,,,negation,negation · không
+ann_67138f1f9972ad347742cf08,not_sampled,Neutral,,,,,neutral_review|high_confidence_nuance|negation|weak_evaluation|teencode_difference,"neutral_review · Lớp Neutral ít mẫu trong Round 1
+high_confidence_nuance · không, ko, ok
+negation · không, ko
+weak_evaluation · ok
+teencode_difference · Thay đổi dấu hiệu: negation, weak"
+ann_8eeca41d33d94fd35a887c3c,not_sampled,Positive,,,,,mixed_true_evidence_unclear,"mixed_true_evidence_unclear · thoáng mát, nhiệt tình"
+ann_06c121e9a8621d4242758ec8,random,Positive,Positive,false,false,false,high_confidence_nuance,"high_confidence_nuance · ngon, nhưng"
+ann_20c59eb5dcb288281be15f83,not_sampled,Negative,,,,,mixed_true_evidence_unclear|negation,"mixed_true_evidence_unclear · không
+negation · không"
+ann_c0b068a0b87855dceca797b8,not_sampled,Negative,,,,,negation,negation · không
+ann_96aa2113d9d71572d68c74c6,random,Negative,Negative,false,false,false,high_confidence_nuance|negation|teencode_difference,"high_confidence_nuance · nhưng, ko, chả
+negation · ko, chả
+teencode_difference · Thay đổi dấu hiệu: negation"
+ann_0ee8adaa8c960ff71cd5486e,not_sampled,Negative,,,,,high_confidence_nuance|negation|teencode_difference,"high_confidence_nuance · nhiệt tình, dễ thương, bù lại, nhưng, ko
+negation · ko
+teencode_difference · Thay đổi dấu hiệu: negation"
+ann_6fb479efa6467e9b1f16fa3a,not_sampled,Negative,,,,,negation|teencode_difference,"negation · không, chưa, ko
+teencode_difference · Thay đổi dấu hiệu: negation"
+ann_4e36e6ab9105d3aee783ec9e,random,Positive,Positive,false,false,false,high_confidence_nuance|negation|weak_evaluation,"high_confidence_nuance · thoải mái, nhiệt tình, dễ thương, tốt, không, khá ổn, cũng được, ổn áp
+negation · không
+weak_evaluation · khá ổn, cũng được, ổn áp"
+ann_a07fe3514a1484241ae154ec,not_sampled,Positive,,,,,high_confidence_nuance|weak_evaluation,"high_confidence_nuance · ok
+weak_evaluation · ok"
+ann_266bb6db1f05f53dd62c777c,not_sampled,Negative,,,,,high_confidence_nuance|negation|teencode_difference,"high_confidence_nuance · đẹp, tệ, dơ, dở, ko
+negation · ko
+teencode_difference · Thay đổi dấu hiệu: negation"
+ann_8133bd1979131025a5b2bb61,random,Positive,Positive,false,false,false,negation,negation · không
+ann_bd2eef77782f6700770f900c,not_sampled,Negative,,,,,negation,negation · k
+ann_a42e37c518f590e1a6d827da,not_sampled,Negative,,,,,negation,negation · không
+ann_cbc31654e2ea298aea23f2f7,not_sampled,Negative,,,,,negation|teencode_difference,"negation · ko
+teencode_difference · Thay đổi dấu hiệu: negation"
+ann_45a7dc405c671af22cb1a238,not_sampled,Positive,,,,,high_confidence_nuance|weak_evaluation,"high_confidence_nuance · ok
+weak_evaluation · ok"
+ann_292394b55436366579df4980,not_sampled,Negative,,,,,high_confidence_nuance,high_confidence_nuance · nhưng
+ann_3e5f809917bf2a2abfbefb36,not_sampled,Negative,,,,,negation|teencode_difference,"negation · ko
+teencode_difference · Thay đổi dấu hiệu: negation"
+ann_edde3507ffffc6c45bd1ca60,random,Negative,Negative,false,false,false,weak_evaluation,weak_evaluation · tạm ổn
+ann_a174fcf016b0bcf111cb9956,not_sampled,Negative,,,,,negation,negation · không
+ann_7e1045896c9786488bd44632,enriched,Negative,Negative,false,false,true,mixed_true_evidence_unclear,mixed_true_evidence_unclear · nhưng
+ann_b4ddc15c835a5293e1a2c389,random,Positive,Positive,false,false,true,mixed_true_evidence_unclear|negation,"mixed_true_evidence_unclear · không
+negation · không"
+ann_ded4df65af05c7655cb773aa,not_sampled,Positive,,,,,mixed_true_evidence_unclear|negation|weak_evaluation,"mixed_true_evidence_unclear · thoải mái, thân thiện, dễ thương, không, cũng được
+negation · không
+weak_evaluation · cũng được"
+ann_7cc33ddee13544c717040d6e,not_sampled,Negative,,,,,high_confidence_nuance|negation,"high_confidence_nuance · thất vọng, nhưng, không, k
+negation · không, k"
+ann_41e76600a7a6b243f57737b1,enriched,Neutral,uncertain,true,false,false,neutral_review|mixed_true_evidence_unclear,"neutral_review · Lớp Neutral ít mẫu trong Round 1
+mixed_true_evidence_unclear · Chưa khớp từ khóa"
+ann_0d73476e0058cfcb6807bd65,not_sampled,Negative,,,,,high_confidence_nuance|negation,"high_confidence_nuance · nhưng, không, chưa
+negation · không, chưa"
+ann_b46814cc9f2cbe35f96bcd75,not_sampled,Positive,,,,,negation,negation · không
+ann_266f51a75abb306e589367cc,not_sampled,Negative,,,,,negation,negation · k
+ann_3a0f7de14183552522a6cce0,not_sampled,Negative,,,,,negation,negation · không
+ann_d4cb251388d1a2e758a3b937,not_sampled,Positive,,,,,negation|weak_evaluation,"negation · không
+weak_evaluation · cũng ổn, tương đối"
+ann_3aa52b62fb62b2206b9365bf,random,Positive,Positive,false,false,false,negation,negation · không
+ann_7c36d8dcce2f797df8a2fdf7,not_sampled,Negative,,,,,high_confidence_nuance|negation,"high_confidence_nuance · nhưng, không
+negation · không"
+ann_6c580543b1577afc39127989,random,Negative,Negative,false,false,true,high_confidence_nuance|negation|weak_evaluation,"high_confidence_nuance · nhưng, không, bình thường
+negation · không
+weak_evaluation · bình thường"
+ann_aaea06f5de334c4082e1389b,random,Negative,Negative,false,true,false,negation,negation · không
+ann_592246d12dafb5815164ab9f,random,Positive,Positive,false,false,false,high_confidence_nuance|negation,"high_confidence_nuance · thoải mái, yên tĩnh, nhiệt tình, nhưng, không
+negation · không"
+ann_01f0dbf250ab6968012d844e,not_sampled,Negative,,,,,negation|teencode_difference,"negation · ko
+teencode_difference · Thay đổi dấu hiệu: negation"
+ann_06096c7b310aa5bd95e2038d,not_sampled,Positive,,,,,high_confidence_nuance|weak_evaluation,"high_confidence_nuance · ok
+weak_evaluation · ok"
+ann_5614d1e9c3d40e5940062798,not_sampled,Positive,,,,,high_confidence_nuance|negation|weak_evaluation,"high_confidence_nuance · không, ok
+negation · không
+weak_evaluation · ok"
+ann_48362cb8f7fb045e356fc218,not_sampled,Positive,,,,,mixed_true_evidence_unclear|negation|weak_evaluation,"mixed_true_evidence_unclear · sạch sẽ, nhưng, không, tạm ổn
+negation · không
+weak_evaluation · tạm ổn"
+ann_21e1342e17b80bed43a2e367,not_sampled,Negative,,,,,negation,negation · không
+ann_d425f22f156a8fb2b43fb533,not_sampled,Positive,,,,,negation,negation · không
+ann_ed80e608ac42e6f0ce6467f0,not_sampled,Positive,,,,,negation,negation · không
+ann_1215d2d78df54e2d57cb538e,random,Positive,Positive,false,false,false,negation,negation · không
+ann_186a6c1ebc4d37bd0d3ef15a,not_sampled,Positive,,,,,negation|teencode_difference,"negation · ko
+teencode_difference · Thay đổi dấu hiệu: negation"
+ann_6699c555ccfec8f1f89a2032,enriched,Positive,Positive,false,true,true,mixed_true_evidence_unclear|weak_evaluation,"mixed_true_evidence_unclear · oke
+weak_evaluation · oke"
+ann_7a6cda4122b8bdea13c65ba1,not_sampled,Negative,,,,,negation,negation · không
+ann_063875d7612f3c85b204f886,not_sampled,Negative,,,,,negation|teencode_difference,"negation · ko
+teencode_difference · Thay đổi dấu hiệu: negation"
+ann_1064ba50e13eafa353bcc971,not_sampled,Negative,,,,,negation,negation · chưa
+ann_7eafee559e8087668cfcb041,not_sampled,Negative,,,,,negation|teencode_difference,"negation · ko
+teencode_difference · Thay đổi dấu hiệu: negation"
+ann_cbc0f082bd332f6817f4f903,not_sampled,Positive,,,,,negation|weak_evaluation,"negation · không, chưa
+weak_evaluation · tạm ổn, không quá"
+ann_e7b27789e8901e9e2577b57b,not_sampled,Positive,,,,,high_confidence_nuance|negation|weak_evaluation,"high_confidence_nuance · dễ thương, không, ok
+negation · không
+weak_evaluation · ok"
+ann_5dcb4ada02c90489c2f0f5da,not_sampled,Negative,,,,,negation|teencode_difference,"negation · ko
+teencode_difference · Thay đổi dấu hiệu: negation"
+ann_d4d1073dc123eef7819880d6,enriched,Negative,Negative,false,true,true,mixed_true_evidence_unclear,mixed_true_evidence_unclear · ngon
+ann_2d58a4380981888e40e2ca42,not_sampled,Negative,,,,,negation,negation · không
+ann_a446887040912616dfd14d34,not_sampled,Negative,,,,,negation,negation · không
+ann_a2d5fbedb171e37516b97ce7,not_sampled,Negative,,,,,negation,negation · k
+ann_83e869b3cd0a80c18aeedc2c,not_sampled,Positive,,,,,negation,negation · không
+ann_958643022c743f2dc6a55107,not_sampled,Positive,,,,,negation,negation · không
+ann_6c2c39331f3c315d94425619,not_sampled,Negative,,,,,high_confidence_nuance|negation|weak_evaluation,"high_confidence_nuance · tuy nhiên, không, bình thường
+negation · không
+weak_evaluation · bình thường"
+ann_e235232c9758067a3edef56b,not_sampled,Negative,,,,,high_confidence_nuance|negation,"high_confidence_nuance · nhưng, không, chưa
+negation · không, chưa"
+ann_37112b9a421e059a0977ec9b,not_sampled,Negative,,,,,negation|teencode_difference,"negation · ko
+teencode_difference · Thay đổi dấu hiệu: negation"
+ann_2726aaf2b6e434a295f7989f,not_sampled,Positive,,,,,high_confidence_nuance,"high_confidence_nuance · dễ thương, nhiệt tình, nhưng"
+ann_47fb5795315ab11c365adb4d,enriched,Negative,Negative,false,true,false,mixed_true_evidence_unclear|negation,"mixed_true_evidence_unclear · đẹp, tuy nhiên, nhưng, chưa, không
+negation · chưa, không"
+ann_0cda8e979b59d9b143e6e977,not_sampled,Positive,,,,,weak_evaluation,weak_evaluation · chấp nhận được
+ann_c9292400055f00d1ba528209,random,Positive,Positive,false,false,true,mixed_true_evidence_unclear|negation,"mixed_true_evidence_unclear · thoải mái, không
+negation · không"
+ann_20fd24035ce9e4d5d7e5bbc8,not_sampled,Negative,,,,,negation,negation · không
+ann_dae353294ce91774a0e22bf6,not_sampled,Negative,,,,,negation,negation · không
+ann_05beb0de75f8fb52f2c9808f,random,Neutral,Neutral,false,false,false,neutral_review|negation,"neutral_review · Lớp Neutral ít mẫu trong Round 1
+negation · chả"
+ann_8bb73bf802c3f3e97f31bc05,random,Negative,Negative,false,false,false,negation|teencode_difference,"negation · ko, không
+teencode_difference · Thay đổi dấu hiệu: negation"
+ann_338bcd7e17b1a6906e108863,not_sampled,Positive,,,,,mixed_true_evidence_unclear|negation,"mixed_true_evidence_unclear · tuy nhiên, k
+negation · k"
+ann_1ae932ae319b222571e6c96e,random,Positive,Positive,false,false,false,high_confidence_nuance|weak_evaluation,"high_confidence_nuance · thoáng mát, nhiệt tình, ok
+weak_evaluation · ok"
+ann_4f6208c618ff2aa2083fb214,not_sampled,Positive,,,,,high_confidence_nuance|mixed_false_both_signals|negation|weak_evaluation,"high_confidence_nuance · đẹp, dễ thương, ồn, không, không quá
+mixed_false_both_signals · đẹp, dễ thương, ồn, không, không quá
+negation · không
+weak_evaluation · không quá"
+ann_41617623f7e3dfee7fd05032,not_sampled,Positive,,,,,high_confidence_nuance|negation,"high_confidence_nuance · dễ thương, đẹp, sạch sẽ, nhưng, khum
+negation · khum"
+ann_725fe021a70c421c32186f80,not_sampled,Positive,,,,,high_confidence_nuance|negation|weak_evaluation,"high_confidence_nuance · tuyệt vời, không, ok
+negation · không
+weak_evaluation · ok"
+ann_80db377e6f966f23c227cddd,not_sampled,Negative,,,,,negation,negation · k
+ann_3a25b43e35181546eed3b41b,not_sampled,Positive,,,,,negation,negation · không
+ann_5394ac52856148218b49d208,random,Positive,Positive,false,true,true,weak_evaluation,weak_evaluation · ok
+ann_63c4a02a28217613cce5d83a,not_sampled,Negative,,,,,negation,negation · k
+ann_f4963318075a4b107a83458b,random,Negative,Positive,true,true,true,high_confidence_nuance|negation,"high_confidence_nuance · sạch sẽ, tuy nhiên, hông, không, chưa
+negation · hông, không, chưa"
+ann_0952f9e7c50f350b681f8822,random,Positive,Positive,false,false,false,negation,negation · không
+ann_7794650e5fdee61e52814c63,not_sampled,Positive,,,,,negation,negation · k
+ann_280ba3a9deabbdfa4dcc7278,not_sampled,Negative,,,,,high_confidence_nuance,high_confidence_nuance · nhưng
+ann_032ce440703534209c1e0e91,random,Negative,Negative,false,false,false,negation|teencode_difference,"negation · ko
+teencode_difference · Thay đổi dấu hiệu: negation"

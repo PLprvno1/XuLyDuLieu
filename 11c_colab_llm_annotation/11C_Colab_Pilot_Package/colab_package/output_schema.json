@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "confidence": {
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ],
+      "type": "string"
+    },
+    "mixed_sentiment": {
+      "type": "boolean"
+    },
+    "needs_human_review": {
+      "type": "boolean"
+    },
+    "predicted_sentiment": {
+      "enum": [
+        "Positive",
+        "Neutral",
+        "Negative",
+        "Uncertain",
+        "Exclude"
+      ],
+      "type": "string"
+    },
+    "reason": {
+      "maxLength": 1500,
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "predicted_sentiment",
+    "confidence",
+    "mixed_sentiment",
+    "reason",
+    "needs_human_review"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,18 @@
+{
+  "annotator_id": "A",
+  "annotation_guideline_version": "1.1",
+  "total": 200,
+  "completed": 200,
+  "pending": 0,
+  "by_outcome": {
+    "Positive": 106,
+    "Neutral": 5,
+    "Negative": 89,
+    "uncertain": 0,
+    "exclude": 0
+  },
+  "draft_count": 0,
+  "last_checkpoint_utc": "2026-11-23T03:45:46.390591+00:00",
+  "results_sha256": "a91f4865683963689943a5b905ada1a765ff9c8d06d02d601cd96c2d88e30263",
+  "source_template_sha256": "225020f544ca5b14e6d42a3b2d86af773d667e576a10639eeb5a6c027c3057ee"
+}

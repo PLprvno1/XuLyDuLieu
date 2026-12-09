@@ -1,0 +1,104 @@
+{
+  "plan_version": "11E.1",
+  "seed": 20261123,
+  "smoke_ids": [
+    "ann_e7105c42bb7aed93f57e6c0a",
+    "ann_c0c917bf2fe82a395e8fd8c5",
+    "ann_eb2d7baf021c726ceb7fe8d7"
+  ],
+  "screen_ids": [
+    "ann_e7105c42bb7aed93f57e6c0a",
+    "ann_a7bd1951ff5d5d814fae8744",
+    "ann_860a189c81a455bf15e0c8b2",
+    "ann_c0c917bf2fe82a395e8fd8c5",
+    "ann_ffcb942782fcccb8980e0690",
+    "ann_eb2d7baf021c726ceb7fe8d7",
+    "ann_dfa9738e599991b8ea632c39",
+    "ann_2c849fbc8b482a1dd926868e"
+  ],
+  "confirmation_rows": 36,
+  "smoke_soft_seconds": 180,
+  "minimum_screen_validity": 1.0,
+  "slowdown_stop_ratio": 1.25,
+  "historical_reference": {
+    "source": "researcher supplied",
+    "qwen_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "task11c_zero_seconds_per_review": 37.3,
+    "task11c_few_seconds_per_review": 42.61,
+    "task11d_baseline_seconds": 1223,
+    "n": 36,
+    "valid": 35,
+    "schema_errors": 1,
+    "inference_errors": 0
+  },
+  "jobs": {
+    "A": [
+      {
+        "name": "smoke_logits",
+        "mode": "logits",
+        "batch": 2
+      },
+      {
+        "name": "smoke_compact",
+        "mode": "compact",
+        "batch": 2
+      },
+      {
+        "name": "smoke_label",
+        "mode": "label",
+        "batch": 2
+      },
+      {
+        "name": "smoke_full",
+        "mode": "full",
+        "batch": 1,
+        "prompt": "original"
+      }
+    ],
+    "B": [
+      {
+        "name": "logits_b1",
+        "mode": "logits",
+        "batch": 1
+      },
+      {
+        "name": "logits_b4",
+        "mode": "logits",
+        "batch": 4
+      },
+      {
+        "name": "logits_b8",
+        "mode": "logits",
+        "batch": 8
+      },
+      {
+        "name": "logits_b16",
+        "mode": "logits",
+        "batch": 16
+      },
+      {
+        "name": "compact_32",
+        "mode": "compact",
+        "batch": 4,
+        "limit": 32
+      },
+      {
+        "name": "compact_64",
+        "mode": "compact",
+        "batch": 4,
+        "limit": 64
+      },
+      {
+        "name": "label_b4",
+        "mode": "label",
+        "batch": 4
+      },
+      {
+        "name": "full_reference",
+        "mode": "full",
+        "batch": 1,
+        "prompt": "original"
+      }
+    ]
+  }
+}

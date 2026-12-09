@@ -1,0 +1,2 @@
+﻿annotation_id,raw_comment,final_status,final_sentiment_label,label_source,final_reason,issue,review_status,gold_manifest
+ann_5c347ff1d811ee7229a11791,Highlands CF Hồng Lạc,labeled,Neutral,human_exception_review,không có yếu tố cảm xúc,store_name_only_training_suitability,pending,10_single_annotator_qa/gold_pilot_v1_revisions/0009-finalized-1f3ab39972fb/gold_pilot_v1_manifest.json

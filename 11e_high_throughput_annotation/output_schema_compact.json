@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["s", "c", "m", "r"],
+  "properties": {
+    "s": {"enum": ["P", "N", "U", "X", "E"], "description": "Positive, Negative, Neutral, Uncertain, Exclude"},
+    "c": {"enum": ["H", "M", "L"], "description": "high, medium, low"},
+    "m": {"type": "integer", "enum": [0, 1], "description": "mixed_sentiment"},
+    "r": {"type": "integer", "enum": [0, 1], "description": "needs_human_review"}
+  }
+}

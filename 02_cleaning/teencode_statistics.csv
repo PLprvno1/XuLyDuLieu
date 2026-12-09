@@ -1,0 +1,38 @@
+﻿token,occurrences,rows,suggested_replacement,risk_level,reason,source_url
+ko,2655,1602,không,suggested_safe,Từ phủ định; kiểm tra tên riêng và ngữ cảnh,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+highlands,1522,1116,,blocked,Tên thương hiệu: giữ nguyên,
+nv,1390,1173,nhân viên,needs_context,Có thể là nhân viên hoặc nhiệm vụ,
+k,1285,817,không,needs_context,Có thể là ký hiệu khác; nguy cơ thay đổi phủ định,
+highland,901,737,,blocked,Tên thương hiệu: tuyệt đối không thay bằng mapping slang,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+cf,484,370,cà phê,needs_context,Có thể là tên sản phẩm hay viết tắt khác,
+đc,388,336,được,suggested_safe,Viết tắt phổ biến,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+a,212,91,anh,needs_context,Ký hiệu hoặc cách xưng hô,
+vs,177,161,với,needs_context,Có thể là versus,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+dc,175,149,được,needs_context,Có thể là ký hiệu khác hoặc tên riêng,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+r,157,136,rồi,needs_context,Chữ cái đơn có nhiều nghĩa,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+e,125,65,em,needs_context,Ký hiệu hoặc cách xưng hô,
+mn,120,109,mọi người,needs_context,Viết tắt có nhiều nghĩa,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+ngta,80,62,người ta,suggested_safe,Viết tắt hội thoại,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+j,56,48,gì,needs_context,Ký hiệu hoặc chữ cái,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+kg,49,31,không,needs_context,Có thể là kilôgam,
+mik,48,29,mình,suggested_safe,Biến thể không chuẩn,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+bth,44,41,bình thường,needs_context,Viết tắt có thể đa nghĩa,
+mng,43,43,mọi người,suggested_safe,Viết tắt phổ biến,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+đt,38,34,điện thoại,needs_context,Viết tắt đa nghĩa,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+hnay,37,36,hôm nay,suggested_safe,Viết tắt phổ biến,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+mk,29,18,mình,needs_context,Viết tắt khác nghĩa theo ngữ cảnh,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+nhaa,22,22,nha,suggested_safe,Kéo dài biểu cảm; không auto thay,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+hcm,20,20,,blocked,Địa danh: giữ nguyên,
+cmt,14,12,comment,needs_context,Từ vay mượn hợp lệ trong nhiều ngữ cảnh,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+hk,13,10,không,needs_context,Có thể là học kỳ hoặc viết tắt khác,
+cũg,8,7,cũng,suggested_safe,Thiếu ký tự,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+hok,7,5,không,needs_context,Có thể là cách nói khác hoặc viết tắt khác,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+zui,7,7,vui,suggested_safe,Teencode,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+khôg,5,5,không,suggested_safe,Thiếu ký tự trong từ phủ định,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+mih,5,4,mình,suggested_safe,Biến thể thiếu ký tự,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+đag,5,5,đang,suggested_safe,Thiếu ký tự,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+thik,4,4,thích,suggested_safe,Biến thể viết không chuẩn,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+rồii,3,3,rồi,suggested_safe,Kéo dài biểu cảm,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+tks,2,2,thanks,needs_context,"Câu code-switch, không nhất thiết phải Việt hóa",https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+đii,2,2,đi,suggested_safe,Kéo dài biểu cảm; cân nhắc giữ sắc thái,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb
+dthương,1,1,dễ thương,suggested_safe,Viết tắt phổ biến,https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb

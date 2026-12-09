@@ -1,0 +1,13 @@
+# Task 11D trên Google Colab
+
+1. Xác minh quyền sử dụng và quyền đưa dữ liệu lên Google Drive/Colab cho cả tập development và gói 300 mẫu. Rà văn bản thô, kể cả tên nhân viên hoặc thông tin gián tiếp mà regex không bắt được. Chỉ giải nén ZIP vào Drive riêng sau khi hoàn tất kiểm tra. Thư mục đích là `/content/drive/MyDrive/Highlands_NCKH/11D_Colab_Optimized_Package/`.
+2. Mở notebook của một model, chọn GPU, chạy cell cài thư viện và cấu hình. Điền commit 40 ký tự lấy từ `run_manifest.json` của model trong Task 11C. Nếu Gemma chưa từng chạy trong 11C, chọn và ghi lại một commit Hugging Face cố định trước benchmark. Với Gemma, chấp thuận điều khoản và cấp `HF_TOKEN` qua Colab Secrets. Dùng notebook riêng cho model còn lại.
+3. Có thể bật `RUN_PILOT` để thử sáu ID cũ. Khi benchmark, đặt `PROFILE="baseline"`, chọn một `METHOD`, bật `RUN_BENCHMARK` rồi chạy cell benchmark. Lặp lại với phương pháp còn lại nếu muốn benchmark cả hai. Đổi `PROFILE="fp16"`, chạy lại cell tải model, rồi chạy benchmark với cùng tag và phương pháp. Dùng tag mới cho một lần đo lại từ đầu, kể cả nếu phiên đo cũ bị gián đoạn.
+4. Sau benchmark kỹ thuật, có thể bật `COMPACT` trên cùng cấu hình để thử prompt gọn với 256, 128 và 96 token đầu ra. Kiểm tra token, schema, lỗi và bất đồng trong báo cáo trước khi chọn cấu hình. Tốc độ đo được chỉ áp dụng cho cấu hình, lần đo và phần cứng đó.
+5. Cell 300 được điều khiển riêng bằng `APPROVE_300`. Chạy một phương pháp và đặt số mẫu tối đa mỗi phiên. Giữ nguyên cấu hình và tag để resume. Khi cần dừng, tạo file trống tên `STOP` tại đường dẫn run đã in. Vòng lặp dừng ở ranh giới batch, lưu phần đã commit và xuất lại CSV. Xóa file STOP để chạy tiếp. Mỗi run dùng một runtime ghi kết quả tại một thời điểm.
+
+Kết quả lưu dưới `Highlands_NCKH/outputs_11d/`. CSV và báo cáo được dựng lại từ các chunk đã xác minh. Mặc định lưu sau từng batch và xuất CSV tổng hợp mỗi 32 mẫu hoặc cuối phiên. Khi runtime bị thu hồi giữa batch, phần chưa commit phải chạy lại. `RETRY_FAILED=True` thử lại lỗi đã lưu, giữ lịch sử. Khi CUDA OOM ở batch lớn, runtime ghi sự kiện và thử batch nhỏ hơn. OOM tại batch 1 được giữ như một kết quả lỗi.
+
+Giữ thư mục, notebook và output ở chế độ riêng tư. Bật tùy chọn bỏ lưu cell output khi lưu notebook. Checkpoint có phản hồi gốc để kiểm toán. Progress bar chỉ hiện số liệu tổng hợp. T4 ưu tiên FP16, backend để Transformers tự chọn và NF4 4-bit dùng double quantization.
+
+Tài liệu model và cache. [Qwen3](https://huggingface.co/Qwen/Qwen3-8B), [Gemma 3](https://huggingface.co/google/gemma-3-12b-it), [Transformers KV cache](https://huggingface.co/docs/transformers/en/kv_cache)

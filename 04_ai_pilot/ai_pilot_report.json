@@ -1,0 +1,25 @@
+{
+  "tool": "04_ai_error_correction_pilot",
+  "mode": "infer",
+  "model": "yammdd/vietnamese-error-correction",
+  "source": "F:\\XuLy\\03_teencode\\clean_teencode.csv",
+  "source_sha256": "332783ad4b5139104cedfefeb0f4b40be1579be15260d3748c934b3adce195d2",
+  "sample_size_requested": 120,
+  "sample_size_actual": 120,
+  "seed": 20261116,
+  "device": "cpu",
+  "status_counts": {
+    "ok": 115,
+    "skipped_long_input": 5
+  },
+  "teencode_changed_in_sample": 60,
+  "ai_changed": 59,
+  "risk_flagged": 9,
+  "created_at_utc": "2026-11-16T12:38:42.946755+00:00",
+  "notes": [
+    "AI suggestion is not an approved correction",
+    "Never use review_decision without manual review",
+    "Sample is for qualitative assessment, not a population estimate",
+    "Long inputs are skipped, not truncated"
+  ]
+}

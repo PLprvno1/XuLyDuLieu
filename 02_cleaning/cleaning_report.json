@@ -1,0 +1,194 @@
+{
+  "tool_version": "2.0.0",
+  "generated_at_local": "2026-11-16T15:52:26+07:00",
+  "input_file": "F:\\XuLy\\01_quality_audit\\01_toan_bo_co_qa.csv",
+  "input_sha256": "9fe20b0ae9be0e2352c49195385ec458a0ab3cbbcc4e6a06ef27b58320c22a33",
+  "qa_decision_files_used": [
+    "F:\\XuLy\\01_quality_audit\\01_toan_bo_co_qa.csv",
+    "F:\\XuLy\\01_quality_audit\\02_can_kiem_tra_thu_cong.csv",
+    "F:\\XuLy\\01_quality_audit\\05_mau_kiem_tra_thu_cong.csv"
+  ],
+  "input_rows": 21723,
+  "candidate_keep": 21605,
+  "manual_keep": 0,
+  "clean_basic_rows": 21605,
+  "excluded": 0,
+  "needs_review": 118,
+  "decision_conflicts": 0,
+  "changed_basic": 5,
+  "operations": {
+    "remove_invisible_or_controls": 5
+  },
+  "teencode_rows": 4119,
+  "unique_teencode_tokens_found": 34,
+  "preprocessing_flags": {
+    "promotion_contact_keyword": 226,
+    "stretched_letters_4plus": 223,
+    "long_text_1500plus": 61,
+    "bilingual_marker": 18
+  },
+  "additional_preprocessing_suspicions": 510,
+  "pilot_sample_size": 120,
+  "ignored_manual_decisions": {},
+  "token_occurrences": {
+    "ko": {
+      "occurrences": 2655,
+      "rows": 1602
+    },
+    "đc": {
+      "occurrences": 388,
+      "rows": 336
+    },
+    "nv": {
+      "occurrences": 1390,
+      "rows": 1173
+    },
+    "k": {
+      "occurrences": 1285,
+      "rows": 817
+    },
+    "ngta": {
+      "occurrences": 80,
+      "rows": 62
+    },
+    "cf": {
+      "occurrences": 484,
+      "rows": 370
+    },
+    "highland": {
+      "occurrences": 901,
+      "rows": 737
+    },
+    "highlands": {
+      "occurrences": 1522,
+      "rows": 1116
+    },
+    "mng": {
+      "occurrences": 43,
+      "rows": 43
+    },
+    "hk": {
+      "occurrences": 13,
+      "rows": 10
+    },
+    "nhaa": {
+      "occurrences": 22,
+      "rows": 22
+    },
+    "kg": {
+      "occurrences": 49,
+      "rows": 31
+    },
+    "mn": {
+      "occurrences": 120,
+      "rows": 109
+    },
+    "đt": {
+      "occurrences": 38,
+      "rows": 34
+    },
+    "r": {
+      "occurrences": 157,
+      "rows": 136
+    },
+    "zui": {
+      "occurrences": 7,
+      "rows": 7
+    },
+    "bth": {
+      "occurrences": 44,
+      "rows": 41
+    },
+    "mik": {
+      "occurrences": 48,
+      "rows": 29
+    },
+    "mk": {
+      "occurrences": 29,
+      "rows": 18
+    },
+    "dc": {
+      "occurrences": 175,
+      "rows": 149
+    },
+    "vs": {
+      "occurrences": 177,
+      "rows": 161
+    },
+    "e": {
+      "occurrences": 125,
+      "rows": 65
+    },
+    "cũg": {
+      "occurrences": 8,
+      "rows": 7
+    },
+    "a": {
+      "occurrences": 212,
+      "rows": 91
+    },
+    "rồii": {
+      "occurrences": 3,
+      "rows": 3
+    },
+    "j": {
+      "occurrences": 56,
+      "rows": 48
+    },
+    "hnay": {
+      "occurrences": 37,
+      "rows": 36
+    },
+    "hcm": {
+      "occurrences": 20,
+      "rows": 20
+    },
+    "đii": {
+      "occurrences": 2,
+      "rows": 2
+    },
+    "cmt": {
+      "occurrences": 14,
+      "rows": 12
+    },
+    "đag": {
+      "occurrences": 5,
+      "rows": 5
+    },
+    "hok": {
+      "occurrences": 7,
+      "rows": 5
+    },
+    "dthương": {
+      "occurrences": 1,
+      "rows": 1
+    },
+    "mih": {
+      "occurrences": 5,
+      "rows": 4
+    },
+    "thik": {
+      "occurrences": 4,
+      "rows": 4
+    },
+    "khôg": {
+      "occurrences": 5,
+      "rows": 5
+    },
+    "tks": {
+      "occurrences": 2,
+      "rows": 2
+    }
+  },
+  "notes": [
+    "No sentiment labeling; rating is metadata only",
+    "No automatic teencode replacement",
+    "No AI model run",
+    "Potential spam flags are informational only",
+    "No deletion of source data"
+  ],
+  "references": [
+    "https://gist.github.com/behitek/7d9441c10b3c2739499fc5a4d9ea06fb",
+    "https://huggingface.co/yammdd/vietnamese-error-correction"
+  ]
+}

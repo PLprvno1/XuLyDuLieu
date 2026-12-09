@@ -1,0 +1,297 @@
+{
+  "excluded_pilot_ids": [
+    "ann_0afba55e692eeaa64fc06f9b",
+    "ann_7469aff967a4dc44780d11bd",
+    "ann_efb281893007fcd4d4d627e3",
+    "ann_ab0776b937153f4afd943b09",
+    "ann_6f17511d3a80c24544a7d5c1",
+    "ann_3d213ace8d13ffc7abae755d"
+  ],
+  "plan_version": "11C-eval-v1",
+  "prediction_independent": true,
+  "quotas": {
+    "A": 30,
+    "B": 15,
+    "C": 10
+  },
+  "rows": [
+    {
+      "annotation_id": "ann_0d35698da0bcb4174c460a56",
+      "selection": "core_seeded_B",
+      "stratum": "B"
+    },
+    {
+      "annotation_id": "ann_1d412c23ae9a91c521be43cb",
+      "selection": "core_seeded_C",
+      "stratum": "C"
+    },
+    {
+      "annotation_id": "ann_229f231aad9edd84e3ee5c29",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_23342c474bf5529abd47bb69",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_321d67f472f66183065d9fd1",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_37c4a1bcec862c4dba884193",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_3a4c36983dd94647af5893f4",
+      "selection": "core_seeded_B",
+      "stratum": "B"
+    },
+    {
+      "annotation_id": "ann_3ac90e0fe258397ea1fc2223",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_3e7ef9fd99730616bec99190",
+      "selection": "core_seeded_C",
+      "stratum": "C"
+    },
+    {
+      "annotation_id": "ann_3f32ac786c578ac3ec65d7ea",
+      "selection": "core_seeded_B",
+      "stratum": "B"
+    },
+    {
+      "annotation_id": "ann_425068e29a371037092736d8",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_4555c71e1b17c29f69577acb",
+      "selection": "core_seeded_C",
+      "stratum": "C"
+    },
+    {
+      "annotation_id": "ann_487b83db0c11d28e75427e59",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_49f447c49d29077b06b981d7",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_4a98b3c86c4d62aa81513647",
+      "selection": "core_seeded_C",
+      "stratum": "C"
+    },
+    {
+      "annotation_id": "ann_51fe87df3f719b5158305fed",
+      "selection": "core_seeded_C",
+      "stratum": "C"
+    },
+    {
+      "annotation_id": "ann_5bacb4f8b9b9f56b13180385",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_5bbdc59ae1eb2d20ee186cde",
+      "selection": "core_seeded_C",
+      "stratum": "C"
+    },
+    {
+      "annotation_id": "ann_5d18071c4d3e74082a6b7cb6",
+      "selection": "core_seeded_B",
+      "stratum": "B"
+    },
+    {
+      "annotation_id": "ann_609707380fa7600f77c3ee75",
+      "selection": "core_seeded_B",
+      "stratum": "B"
+    },
+    {
+      "annotation_id": "ann_64cd1c1111b1b99dc7634c8b",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_6a1d014601bbb2b911a58ea3",
+      "selection": "core_seeded_C",
+      "stratum": "C"
+    },
+    {
+      "annotation_id": "ann_76e4edcfedd40547af76e5a7",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_76ec2b91e0937495ccb24df7",
+      "selection": "core_seeded_C",
+      "stratum": "C"
+    },
+    {
+      "annotation_id": "ann_7dc6f526ef6ccc0ae4a27db9",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_840e3949329ad75813f39d0b",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_84f63fe5f3010b7775bc7cff",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_8a7863acc279effbee1e14ff",
+      "selection": "core_seeded_B",
+      "stratum": "B"
+    },
+    {
+      "annotation_id": "ann_8a8d512040c8712ba82b1be6",
+      "selection": "core_seeded_B",
+      "stratum": "B"
+    },
+    {
+      "annotation_id": "ann_8d6c6e743d7663a546fa2b74",
+      "selection": "core_seeded_B",
+      "stratum": "B"
+    },
+    {
+      "annotation_id": "ann_8f2952877d4a6a428d84c661",
+      "selection": "core_seeded_B",
+      "stratum": "B"
+    },
+    {
+      "annotation_id": "ann_91b421f485f27e49e504874a",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_91c9abddd137f98f1e4c0232",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_925949bc92f83f18294d51cd",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_9964477cbaeda47e1b105943",
+      "selection": "core_seeded_B",
+      "stratum": "B"
+    },
+    {
+      "annotation_id": "ann_9b5e211ec8793b7923543d6a",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_9d74332fa912c0325ca79f99",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_9fe068f2a9856e23ed50787b",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_a2242d173e55e6d161151a67",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_a26047d0daf286cae4a95ae1",
+      "selection": "core_seeded_B",
+      "stratum": "B"
+    },
+    {
+      "annotation_id": "ann_ac0911a77f629e20e1c5c6ad",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_ae438b36ec4e03f4f041a077",
+      "selection": "core_seeded_C",
+      "stratum": "C"
+    },
+    {
+      "annotation_id": "ann_b7a251d9fd78f3923d192f95",
+      "selection": "core_seeded_C",
+      "stratum": "C"
+    },
+    {
+      "annotation_id": "ann_b7bd9234b2aa2b06ae8de257",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_bb518bd8e6b8486554b9ff81",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_cd0992977851e79fda2d6927",
+      "selection": "core_seeded_B",
+      "stratum": "B"
+    },
+    {
+      "annotation_id": "ann_d042a75d8f936361dd1d9064",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_d253efbeefa6e0ebcf079d4d",
+      "selection": "core_seeded_B",
+      "stratum": "B"
+    },
+    {
+      "annotation_id": "ann_d66892a916b95442bce93462",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_da93195bcffbcbf38e1359d3",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_ebc45ae456f15772d977a4a2",
+      "selection": "core_seeded_B",
+      "stratum": "B"
+    },
+    {
+      "annotation_id": "ann_f3ecd7dbc33652aecdb30ecc",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_f6100037311d6364b3e3fbfe",
+      "selection": "core_random_A",
+      "stratum": "A"
+    },
+    {
+      "annotation_id": "ann_f7c8010c1f3c9774a24db12a",
+      "selection": "core_seeded_B",
+      "stratum": "B"
+    },
+    {
+      "annotation_id": "ann_ffca4b7352141cd5a0b71e13",
+      "selection": "core_random_A",
+      "stratum": "A"
+    }
+  ],
+  "seed": 20261123,
+  "selection_rule": "Rank eligible IDs separately by SHA256(seed|11C_eval_core|annotation_id); choose A=30, B=15, C=10; exclude the six pilot IDs.",
+  "size": 55
+}

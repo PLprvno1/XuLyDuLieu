@@ -1,0 +1,13 @@
+[
+  {
+    "source": "F:\\XuLy\\tong_hop_valid.csv",
+    "output": "F:\\XuLy\\ket_qua_loc\\valid_365_ngay_gan_nhat.csv",
+    "mode": "recent",
+    "input": 36810,
+    "kept": 21723,
+    "excluded": 15087,
+    "exclusion_reasons": {
+      "outside_recent_365_days_or_ambiguous": 15087
+    }
+  }
+]

@@ -1,0 +1,238 @@
+{
+  "gold_pilot_version": "1",
+  "status": "provisional",
+  "guideline_version": "1.1",
+  "row_count": 200,
+  "exceptions_required": 4,
+  "exceptions_confirmed": 0,
+  "by_status": {
+    "labeled": 199,
+    "uncertain": 1,
+    "exclude": 0
+  },
+  "by_outcome": {
+    "Positive": 108,
+    "Neutral": 4,
+    "Negative": 87,
+    "uncertain": 1,
+    "exclude": 0
+  },
+  "by_label_source": {
+    "adjudication": 120,
+    "round1": 80
+  },
+  "by_adjudication_source": {
+    "round1": 112,
+    "round2": 7,
+    "reassessment": 1
+  },
+  "supervised_eligible": 195,
+  "adjudication_changes": [
+    {
+      "annotation_id": "ann_fd389abac098eb9fede7a87e",
+      "before": "Negative",
+      "after": "Positive",
+      "decision_source": "reassessment"
+    },
+    {
+      "annotation_id": "ann_41e76600a7a6b243f57737b1",
+      "before": "Neutral",
+      "after": "uncertain",
+      "decision_source": "round2"
+    },
+    {
+      "annotation_id": "ann_f4963318075a4b107a83458b",
+      "before": "Negative",
+      "after": "Positive",
+      "decision_source": "round2"
+    }
+  ],
+  "exception_review_revisions": {},
+  "intra_annotator_agreement": {
+    "interval_type": "same_day",
+    "start_interval_seconds": 1976.399339,
+    "completion_interval_seconds": 2650.35205,
+    "random_40": {
+      "n": 40,
+      "agreement_count": 38,
+      "percent_agreement": 95.0,
+      "cohens_kappa": 0.9084668192219679,
+      "confusion_matrix_round1_by_round2": {
+        "Positive": {
+          "Positive": 17,
+          "Neutral": 0,
+          "Negative": 0,
+          "uncertain": 0,
+          "exclude": 0
+        },
+        "Neutral": {
+          "Positive": 0,
+          "Neutral": 2,
+          "Negative": 0,
+          "uncertain": 0,
+          "exclude": 0
+        },
+        "Negative": {
+          "Positive": 2,
+          "Neutral": 0,
+          "Negative": 19,
+          "uncertain": 0,
+          "exclude": 0
+        },
+        "uncertain": {
+          "Positive": 0,
+          "Neutral": 0,
+          "Negative": 0,
+          "uncertain": 0,
+          "exclude": 0
+        },
+        "exclude": {
+          "Positive": 0,
+          "Neutral": 0,
+          "Negative": 0,
+          "uncertain": 0,
+          "exclude": 0
+        }
+      },
+      "per_label": {
+        "Positive": {
+          "round1": 17,
+          "round2": 19,
+          "matched": 17,
+          "agreement_given_round1": 1.0,
+          "symmetric_agreement": 0.9444444444444444
+        },
+        "Neutral": {
+          "round1": 2,
+          "round2": 2,
+          "matched": 2,
+          "agreement_given_round1": 1.0,
+          "symmetric_agreement": 1.0
+        },
+        "Negative": {
+          "round1": 21,
+          "round2": 19,
+          "matched": 19,
+          "agreement_given_round1": 0.9047619047619048,
+          "symmetric_agreement": 0.95
+        },
+        "uncertain": {
+          "round1": 0,
+          "round2": 0,
+          "matched": 0,
+          "agreement_given_round1": null,
+          "symmetric_agreement": null
+        },
+        "exclude": {
+          "round1": 0,
+          "round2": 0,
+          "matched": 0,
+          "agreement_given_round1": null,
+          "symmetric_agreement": null
+        }
+      },
+      "neutral_sparse": true
+    },
+    "all_50": {
+      "n": 50,
+      "agreement_count": 47,
+      "percent_agreement": 94.0,
+      "cohens_kappa": 0.8918529199711608,
+      "confusion_matrix_round1_by_round2": {
+        "Positive": {
+          "Positive": 21,
+          "Neutral": 0,
+          "Negative": 0,
+          "uncertain": 0,
+          "exclude": 0
+        },
+        "Neutral": {
+          "Positive": 0,
+          "Neutral": 2,
+          "Negative": 0,
+          "uncertain": 1,
+          "exclude": 0
+        },
+        "Negative": {
+          "Positive": 2,
+          "Neutral": 0,
+          "Negative": 24,
+          "uncertain": 0,
+          "exclude": 0
+        },
+        "uncertain": {
+          "Positive": 0,
+          "Neutral": 0,
+          "Negative": 0,
+          "uncertain": 0,
+          "exclude": 0
+        },
+        "exclude": {
+          "Positive": 0,
+          "Neutral": 0,
+          "Negative": 0,
+          "uncertain": 0,
+          "exclude": 0
+        }
+      },
+      "per_label": {
+        "Positive": {
+          "round1": 21,
+          "round2": 23,
+          "matched": 21,
+          "agreement_given_round1": 1.0,
+          "symmetric_agreement": 0.9545454545454546
+        },
+        "Neutral": {
+          "round1": 3,
+          "round2": 2,
+          "matched": 2,
+          "agreement_given_round1": 0.6666666666666666,
+          "symmetric_agreement": 0.8
+        },
+        "Negative": {
+          "round1": 26,
+          "round2": 24,
+          "matched": 24,
+          "agreement_given_round1": 0.9230769230769231,
+          "symmetric_agreement": 0.96
+        },
+        "uncertain": {
+          "round1": 0,
+          "round2": 1,
+          "matched": 0,
+          "agreement_given_round1": null,
+          "symmetric_agreement": 0.0
+        },
+        "exclude": {
+          "round1": 0,
+          "round2": 0,
+          "matched": 0,
+          "agreement_given_round1": null,
+          "symmetric_agreement": null
+        }
+      },
+      "neutral_sparse": true
+    }
+  },
+  "baseline_sha256": "7209aecf5f0e41b6a6be0b9e446e62d440a313317fb5daa045316b2696365ecf",
+  "input_sha256": {
+    "protocol/round1_frozen/annotator_A.csv": "a91f4865683963689943a5b905ada1a765ff9c8d06d02d601cd96c2d88e30263",
+    "protocol/round1_frozen/annotator_A_progress.json": "94a264c4111579fdab1e644d9706a61fcd6435bf117e2d053ebd18e7e0e1496b",
+    "protocol/round1_frozen/freeze_manifest.json": "3a353a1c7def1798149a61612ea39aae2ec0ce2e495c6792cc7f0973df6bc112",
+    "protocol/round2_blind/round2_annotator_A.csv": "0186120deaf4cbbc026b364dba6d7f05353b25d395bc6abde1333ab814c0b86e",
+    "protocol/round2_blind/manifest.json": "427c15cdbdc603384e20e821d30a4376d200302c159d0bd1e1464042268ef80a",
+    "protocol/round2_blind/annotation_guidelines_v1.1.md": "e410404418ba84adc7b00c2243b31072021ee6cdeb6a4f31ec92c6778ab18bf6",
+    "round2_early/results/annotator_A.csv": "c6067e34fa5960ba9640012cb2c78fd269887471ca7f68494f48ddbc4ef70483",
+    "round2_early/reports/annotator_A_progress.json": "2d8859b2ff7aee54a6bb54516b221f147785326bd49c80c2045b187fb3406089",
+    "post_round2_early/20261123T042956742641Z/c6067e34fa5960ba9640012cb2c78fd269887471ca7f68494f48ddbc4ef70483/adjudication_decisions.csv": "1a6d920f3a808bf7536cc5d1277ac55b1118bc31e2c031e0c58db8d2c7d37e47",
+    "post_round2_early/20261123T042956742641Z/c6067e34fa5960ba9640012cb2c78fd269887471ca7f68494f48ddbc4ef70483/reports/reliability.json": "aff925475e29e63760ce125565260ab008e39862ee8ea43387e57f081bf24163",
+    "post_round2_early/20261123T042956742641Z/c6067e34fa5960ba9640012cb2c78fd269887471ca7f68494f48ddbc4ef70483/reports/reliability.md": "1beba70a0cdf8c969773251a0b4e9f8d78bbb7932ea019e1cd65911627b45f86",
+    "post_round2_early/20261123T042956742641Z/c6067e34fa5960ba9640012cb2c78fd269887471ca7f68494f48ddbc4ef70483/reports/adjudication_queue.csv": "db530de4f1857bc23c12be0d2cefbc127f3e4f4e3e7a63673f24f8706ad692db"
+  },
+  "output_sha256": {
+    "gold_pilot_v1.csv": "d89a9f95e6583ab98c713b1cbef3e3e5282d094893dbe063ee85f0e003353937",
+    "gold_pilot_v1_issues.csv": "a8c1194711c47899eef4877f0de6958808da642f7304861a2c3e430279f7832a",
+    "gold_pilot_v1_report.md": "5dda245e4e4550e1c182650cabc44de88f99b2ed674b89f6c96f64cd3c334fe0"
+  }
+}

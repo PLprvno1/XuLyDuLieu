@@ -1,0 +1,36 @@
+{
+  "tool": "05_ai_correction_quality_audit",
+  "source": "F:\\XuLy\\04_ai_pilot\\ai_pilot_review.csv",
+  "source_sha256": "19aa73dacae20152b57770a0d5a2e2e0c29e01ef30c9d922f7e80debda0f1727",
+  "total_rows": 120,
+  "status_by_priority": {
+    "low": 22,
+    "unchanged": 56,
+    "medium": 27,
+    "high": 10,
+    "not_processed": 5
+  },
+  "ai_changed": 59,
+  "review_decisions": {
+    "unreviewed": 120
+  },
+  "flag_counts": {
+    "ambiguous_abbreviation_changed": 23,
+    "emphasis_changed": 4,
+    "emoji_changed": 10,
+    "tool04_risk_flag": 9,
+    "sentiment_vocabulary_changed": 5,
+    "brand_or_product_changed": 3,
+    "negation_changed": 3,
+    "many_edits": 2,
+    "ai_not_processed": 5,
+    "large_length_change": 1
+  },
+  "manual_decisions_approve_reject": 0,
+  "notes": [
+    "Audit flags are heuristics, not ground truth",
+    "No AI suggestion automatically approved",
+    "Do not estimate accuracy from nonrandom manually reviewed subset",
+    "AI output is not sentiment labels"
+  ]
+}

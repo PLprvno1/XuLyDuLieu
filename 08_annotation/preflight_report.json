@@ -1,0 +1,2352 @@
+{
+  "checks": {
+    "02_basic_rows": {
+      "actual": 21605,
+      "expected": 21605,
+      "pass": true
+    },
+    "02_input_rows": {
+      "actual": 21723,
+      "expected": 21723,
+      "pass": true
+    },
+    "02_input_sha256": {
+      "actual": "9fe20b0ae9be0e2352c49195385ec458a0ab3cbbcc4e6a06ef27b58320c22a33",
+      "expected": "9fe20b0ae9be0e2352c49195385ec458a0ab3cbbcc4e6a06ef27b58320c22a33",
+      "pass": true
+    },
+    "02_pending_in_tee": {
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    "02_pending_rows": {
+      "actual": 118,
+      "expected": 118,
+      "pass": true
+    },
+    "02_source_key_mismatches": {
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    "03_basic_sha256": {
+      "actual": "9c18a9296cd021a41c48e757f1ea2688938fb2d70183c154c2b79f4c3bc1e32f",
+      "expected": "9c18a9296cd021a41c48e757f1ea2688938fb2d70183c154c2b79f4c3bc1e32f",
+      "pass": true
+    },
+    "03_change_flag_disagreements": {
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    "03_changed_rows": {
+      "actual": 1932,
+      "expected": 1932,
+      "pass": true
+    },
+    "03_context_sha256": {
+      "actual": "e51573774ca8207ab205ee43ffd39985e049678f49ffc151cfb0aaaf03577f2b",
+      "expected": "e51573774ca8207ab205ee43ffd39985e049678f49ffc151cfb0aaaf03577f2b",
+      "pass": true
+    },
+    "03_dictionary_sha256": {
+      "actual": "945a4a76dc341ca29f93687e18397815fbd55d1b6700928b35e0a71dab53c308",
+      "expected": "945a4a76dc341ca29f93687e18397815fbd55d1b6700928b35e0a71dab53c308",
+      "pass": true
+    },
+    "03_inherited_rows": {
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    "03_input_rows": {
+      "actual": 21605,
+      "expected": 21605,
+      "pass": true
+    },
+    "03_log_replay_disagreements": {
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    "03_log_unknown_rows": {
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    "03_output_rows": {
+      "actual": 21605,
+      "expected": 21605,
+      "pass": true
+    },
+    "03_replacement_occurrences": {
+      "actual": 3262,
+      "expected": 3262,
+      "pass": true
+    },
+    "03_replacements_by_approval": {
+      "actual": {
+        "dictionary_human_approved": 3262
+      },
+      "expected": {
+        "dictionary_human_approved": 3262
+      },
+      "pass": true
+    },
+    "03_retained_columns": {
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    "03_same_row_keys": {
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    "03_text_hash_disagreements": {
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    "04_ai_changed": {
+      "actual": 59,
+      "expected": 59,
+      "pass": true
+    },
+    "04_current_text": {
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    "04_pilot_teencode_changed": {
+      "actual": 60,
+      "expected": 60,
+      "pass": true
+    },
+    "04_rows": {
+      "actual": 120,
+      "expected": 120,
+      "pass": true
+    },
+    "04_tee_sha256": {
+      "actual": "332783ad4b5139104cedfefeb0f4b40be1579be15260d3748c934b3adce195d2",
+      "expected": "332783ad4b5139104cedfefeb0f4b40be1579be15260d3748c934b3adce195d2",
+      "pass": true
+    },
+    "05_ai04_sha256": {
+      "actual": "19aa73dacae20152b57770a0d5a2e2e0c29e01ef30c9d922f7e80debda0f1727",
+      "expected": "19aa73dacae20152b57770a0d5a2e2e0c29e01ef30c9d922f7e80debda0f1727",
+      "pass": true
+    },
+    "05_ai_changed": {
+      "actual": 59,
+      "expected": 59,
+      "pass": true
+    },
+    "05_pilot_lineage": {
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    "05_rows": {
+      "actual": 120,
+      "expected": 120,
+      "pass": true
+    },
+    "06_ai_changed": {
+      "actual": 59,
+      "expected": 59,
+      "pass": true
+    },
+    "06_decisions": {
+      "actual": {
+        "approve": 40,
+        "hold": 4,
+        "reject": 15
+      },
+      "expected": {
+        "approve": 40,
+        "hold": 4,
+        "reject": 15
+      },
+      "pass": true
+    },
+    "06_pilot_lineage": {
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    "06_rows": {
+      "actual": 120,
+      "expected": 120,
+      "pass": true
+    },
+    "06_same_pilot_keys": {
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    "07_ai06_sha256": {
+      "actual": "4c003eea562e6aaf534ba1a2bc8e57c7814ee64f2d9aac7b550da49fa699c2f9",
+      "expected": "4c003eea562e6aaf534ba1a2bc8e57c7814ee64f2d9aac7b550da49fa699c2f9",
+      "pass": true
+    },
+    "07_ai_change_flag_disagreements": {
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    "07_ai_changed": {
+      "actual": 59,
+      "expected": 59,
+      "pass": true
+    },
+    "07_decisions": {
+      "actual": {
+        "approve": 40,
+        "hold": 4,
+        "reject": 15,
+        "unreviewed": 0
+      },
+      "expected": {
+        "approve": 40,
+        "hold": 4,
+        "reject": 15,
+        "unreviewed": 0
+      },
+      "pass": true
+    },
+    "07_markdown_sha256": {
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    "07_review_meaning_preserved": {
+      "actual": {
+        "no": 17,
+        "yes": 42
+      },
+      "expected": {
+        "no": 17,
+        "yes": 42
+      },
+      "pass": true
+    },
+    "07_review_polarity_preserved": {
+      "actual": {
+        "no": 7,
+        "yes": 52
+      },
+      "expected": {
+        "no": 7,
+        "yes": 52
+      },
+      "pass": true
+    },
+    "07_rows": {
+      "actual": 120,
+      "expected": 120,
+      "pass": true
+    },
+    "07_statuses": {
+      "actual": {
+        "ok": 115,
+        "skipped_long_input": 5
+      },
+      "expected": {
+        "ok": 115,
+        "skipped_long_input": 5
+      },
+      "pass": true
+    },
+    "protected_source_changes": {
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    "ratings_outside_1_to_5": {
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    }
+  },
+  "data": {
+    "business_names": 357,
+    "date_precision": {
+      "bounded_interval": 21605
+    },
+    "language": {
+      "vi": 21605
+    },
+    "place_counts": {
+      "ChIJ-36-mvFvdTERxazZ4_8od78": {
+        "HIGHLANDS COFFEE Vung Tau Center": 25
+      },
+      "ChIJ-3N62mTTdDERTkkOai_V5oU": {
+        "Highlands Coffee Centre Mall Cu Chi": 37
+      },
+      "ChIJ-3fHvE0tdTERj88-fneSwao": {
+        "Highlands Coffee 366 Lê Văn Quới": 67
+      },
+      "ChIJ-6yroAIvdTERKyKxl--Na9k": {
+        "Highlands Coffee": 37
+      },
+      "ChIJ-8sNWZ8hdTER-v9v0BGvcZI": {
+        "Highlands Coffee Vincom Grandpark D9": 28
+      },
+      "ChIJ-UfKlrMrdTER2V0Erm9MfSM": {
+        "Highlands Coffee - Aeon Mall Tân Phú": 71
+      },
+      "ChIJ-cxspZ4ldTERZvPVtW-VMpk": {
+        "Highlands Coffee VTI LIC Nguyễn Cơ Thạch": 6
+      },
+      "ChIJ02TEnykpdTERjebzkjLtX8k": {
+        "Highlands Coffee Central Point": 17
+      },
+      "ChIJ03j3_6gvdTERvuMiBA8GczU": {
+        "Highlands Coffee Trần Hưng Đạo": 61
+      },
+      "ChIJ09u3AkEvdTERTz1YSP0yws4": {
+        "Highlands Coffee": 80
+      },
+      "ChIJ0WxdOGYpdTERrr02EhFWKrE": {
+        "Highlands Coffee Sun Village": 66
+      },
+      "ChIJ0_5fl6IpdTERytdAkHbcr2Q": {
+        "Highlands Coffee Central Retail": 23
+      },
+      "ChIJ0zB2jSW1dDERYZYSX1XipII": {
+        "Highlands Coffee KCN Bàu Bàng Bình Dương": 31
+      },
+      "ChIJ13zVhbbTdDER2lNUPBNgEgY": {
+        "Highlands Coffee Tỉnh lộ 8 - Củ Chi": 46
+      },
+      "ChIJ1QBd1JgvdTERdiZwdQh7z9E": {
+        "Highlands Coffee 8G Lâm Văn Bền - Quận 7": 72
+      },
+      "ChIJ1YDxv0spdTERyKmu13FWeSY": {
+        "Highlands Coffee 213 Hoàng Văn Thụ": 36
+      },
+      "ChIJ1YhYiJApdTERS-sxCeXE1fA": {
+        "Highlands Coffee The Botanica": 33
+      },
+      "ChIJ1asx9eArdTERRICm4fBCghs": {
+        "Highlands Coffee D9 Tân Phú": 36
+      },
+      "ChIJ1f1FGh8pdTERKB8llqo8nWo": {
+        "Highlands Coffee": 46
+      },
+      "ChIJ1xztuhrRdDERQwBeZxd_a3Q": {
+        "Highlands Coffee Phú Lợi, Bình Dương": 50
+      },
+      "ChIJ2SVBGkMtdTERLc65coUp_a8": {
+        "Highlands Coffee 925 Tan Ky Tan Quy": 29
+      },
+      "ChIJ2aMwU70pdTERAyVIsAXj-nw": {
+        "Highlands Coffee Phan Huy Ích 2 - Tân Bình": 46
+      },
+      "ChIJ3Tk9hnghdTERE9JL7LfhPeM": {
+        "Highlands Coffee The Origami VH Grand Park HCM": 13
+      },
+      "ChIJ3ZJJWv8ndTER7XvKhYq_AYw": {
+        "Highlands Coffee 972 Nguyễn Văn Quá HCM": 39
+      },
+      "ChIJ3bRIcgAldTERUkN1Ib19dlo": {
+        "Highlands coffee": 5
+      },
+      "ChIJ3cSjSQAvdTEReidqfH5AMLE": {
+        "Highlands Coffee": 67
+      },
+      "ChIJ3ylWk0AndTERSGGCga7UjXQ": {
+        "Highlands coffee HUTECH khu E": 31
+      },
+      "ChIJ4-JQ7hpxdTER27mVXqHQA2c": {
+        "Highlands Coffee Nguyen An Ninh Vung Tau": 17
+      },
+      "ChIJ43nsnVwpdTERdVXV3tkRTqc": {
+        "Highlands Coffee 270C Bach Dang HCMC": 110
+      },
+      "ChIJ45ZI-UrRdDER-FBlG33zV4A": {
+        "Highlands Coffee Go Đại Lộ Bình Dương": 5
+      },
+      "ChIJ49HPTp8vdTERWef6pZCYF38": {
+        "Highlands Coffee LOTTE Mart Nam Sài Gòn": 59
+      },
+      "ChIJ4UM3-xApdTER6Qmdi4b5w6w": {
+        "Highlands Coffee Bưu Điện Tân Bình": 51
+      },
+      "ChIJ4YBOn7JvdTERj4r9SSi0yrc": {
+        "Highlands Coffee 30 Thang 4 Vung Tau": 30
+      },
+      "ChIJ4fA4yKUpdTERHFMcsQvpnIY": {
+        "Highlands Coffee Nguyễn Văn Trỗi HCM": 34
+      },
+      "ChIJ4zAsznrZdDERbhoRHL_-NnY": {
+        "Highlands Coffee Vincom Dĩ An": 33
+      },
+      "ChIJ5UpdRQQvdTERVrNL74jne-8": {
+        "Highlands Coffee Sunrise City View D7": 19
+      },
+      "ChIJ5WOPNyMndTER2g7oeu5cpUE": {
+        "Highlands Coffee Suối Tiên HCM": 9
+      },
+      "ChIJ5bqfV10vdTER-Qn9o-neHSQ": {
+        "Highlands Coffee 26 Đồng Khởi": 60
+      },
+      "ChIJ5c6IpKMpdTERcutsw7RtXkY": {
+        "HIGHLANDS COFFEE - 398 Nguyễn Xí - Bình Thạnh": 97
+      },
+      "ChIJ5c9cFzMvdTERXhGrJ9ch6uI": {
+        "Highlands Coffee Hai Ba Trung": 32
+      },
+      "ChIJ5zTQ67_ZdDERM70dEEyKCqk": {
+        "Highlands Coffee 501A Nguyễn Tri Phương Dĩ An": 15
+      },
+      "ChIJ619tqXMpdTERIREQN687wTk": {
+        "Highlands Coffee": 30
+      },
+      "ChIJ65FNM2QndTERncFmnIu26m4": {
+        "Highlands Coffee Chung Cu Bo Cong An": 33
+      },
+      "ChIJ66UdvPAodTERxhxJs035VBw": {
+        "Highlands Coffee Gò Vấp - Vincom Phan Văn Trị": 51
+      },
+      "ChIJ6UoClRQpdTERBvGTBkexOQ4": {
+        "Highlands Coffee 33 Lê Văn Khương D12": 45
+      },
+      "ChIJ6ZdIegApdTERP6OaHugyUQ4": {
+        "Highlands Coffee - 154 Nguyễn Xí": 45
+      },
+      "ChIJ6bDTyqwldTERz0ZdHRkiGcQ": {
+        "Highlands Coffee VNG Campus D7": 8
+      },
+      "ChIJ6cWShiwpdTERhhQjzi2na60": {
+        "Highlands Coffee": 78
+      },
+      "ChIJ6x0X7DUpdTERcIKR7fmHc6Y": {
+        "Highlands Coffee Bưu Điện Thị Nghè": 149
+      },
+      "ChIJ6x9JtsspdTERPqQNOafdkdg": {
+        "Highlands Coffee Richmond City Bình Thạnh": 19
+      },
+      "ChIJ6zsPOU4ndTERHZH071GAmfE": {
+        "Highlands Coffee": 83
+      },
+      "ChIJ74Owu3grdTERlnX2SrzckvQ": {
+        "Highlands Coffee 377 Tân Kỳ Tân Quý": 25
+      },
+      "ChIJ75Qe7pgpdTERqP4zFJybtjI": {
+        "Highlands Coffee Thăng Long": 31
+      },
+      "ChIJ7Tt6GMcndTERfFLZV8cHkNA": {
+        "Highlands Coffee Vincom Thủ Đức": 15
+      },
+      "ChIJ7YbujzAndTERAC21osLbHfE": {
+        "Highlands Coffee - Nguyễn Thị Định": 37
+      },
+      "ChIJ7YuT5WuJoDER3lFT2lOqv4w": {
+        "Highlands Coffee Go! Cần Thơ": 30
+      },
+      "ChIJ7f0pmvcvdTER38DeaiRpB_0": {
+        "Highlands Coffee Ly Thuong Kiet D11": 92
+      },
+      "ChIJ7wZh6L4vdTERtLRh4sBKGOk": {
+        "Highlands Coffee 184 Lâm Văn Bền": 55
+      },
+      "ChIJ8-c3X0UpdTERMadKZSusCUE": {
+        "Highlands Coffee Drive Thru Hoàng Văn Thụ": 111
+      },
+      "ChIJ879plOErdTERZePUbqfKDL8": {
+        "Highlands Coffee 85 No.3 Binh Tan": 83
+      },
+      "ChIJ8YOZA1ktdTERpHeDzwAmlp0": {
+        "Highlands Coffee Akari City Binh Tan": 37
+      },
+      "ChIJ8aBmwkfPdDERIHODS6YgU6g": {
+        "Highlands Coffee Midori Park": 43
+      },
+      "ChIJ8yod_HkvdTERM68vBPKEvL0": {
+        "Highlands Coffee - Bến Bạch Đằng": 52
+      },
+      "ChIJ96AgBCPRdDERSyGUNs62P28": {
+        "Highlands Coffee Binh Duong Square": 32
+      },
+      "ChIJ96S4V18pdTERruXToycRIis": {
+        "Highlands Coffee 359 Hoàng Sa": 31
+      },
+      "ChIJ97_VaTIvdTERbItVZeyjwlA": {
+        "Highlands Coffee Eco Green D7": 61
+      },
+      "ChIJ9UhfR0shdTERcbE438voy3M": {
+        "Highlands Coffee Nguyễn Văn Tăng - Thủ Đức": 23
+      },
+      "ChIJ9aip_WwpdTERNNnjHGC1jQM": {
+        "Highlands Coffee Đinh Bộ Lĩnh": 42
+      },
+      "ChIJ9c2U1M3ZdDERQ6Vphtm7jWE": {
+        "Highlands Coffee KTX Khu B DHQG TP.HCM": 29
+      },
+      "ChIJ9x7m-sTXdDERAGl2KDd76uw": {
+        "Highlands Coffee Becamex Hospital Binh Duong": 31
+      },
+      "ChIJA-YZvIrXdDERTjc46C0Pnp4": {
+        "Highlands Coffee Coopmart Bình Dương": 13
+      },
+      "ChIJAQ5G0SEvdTERgcbYeK7mATk": {
+        "Highlands coffee": 32
+      },
+      "ChIJAZlc99DZdDERek5oj9n8sDw": {
+        "Highlands coffee Lý Thường Kiệt Dĩ An": 22
+      },
+      "ChIJAcDKpIMpdTERZTOcEOSecKc": {
+        "Highlands Coffee Tân Sơn Nhì": 61
+      },
+      "ChIJAdPiycIvdTERr892K9nRMpA": {
+        "Highlands Coffee Ga Xe Lửa Sài Gòn": 47
+      },
+      "ChIJB6ZJl7wpdTERTDB5chHnH6Y": {
+        "Highlands Coffee 606 Điện Biên Phủ": 91
+      },
+      "ChIJB73Vw00vdTER_-deWxvI19s": {
+        "Highland Coffee at Saigon Royal Tower": 54
+      },
+      "ChIJBVCkOe4ndTERPf1WmN-Gi50": {
+        "Highlands Coffee": 36
+      },
+      "ChIJBXL-DHIvdTER9cOqxiWcZR8": {
+        "Highlands Coffee": 88
+      },
+      "ChIJC-C82KkrCzERCEMPUqCju-E": {
+        "Highlands Coffee 26 Liêu Bình Hương Củ Chi": 44
+      },
+      "ChIJC-FWeEcpdTERoUxiC_XXUKg": {
+        "Highlands Coffee Lê Văn Thọ - Gò Vấp": 27
+      },
+      "ChIJCQFztKYpdTERAc0dTcCsEZM": {
+        "Highlands Coffee To Ky 2 D12": 29
+      },
+      "ChIJCUkZpMMvdTERnNX88geuMc4": {
+        "Highlands Coffee 384 Hoàng Diệu HCM": 27
+      },
+      "ChIJCVWuVOUtdTERDlz0K9MJdTM": {
+        "Highlands Coffee Bà Hom - Quận 6": 24
+      },
+      "ChIJCVorPZgpdTERotUHpJSvJBM": {
+        "Highlands Coffee Tan Son Nhat International Airport (Ga Quốc Tế)": 71
+      },
+      "ChIJCe9ghMYzdTERe18icGs_aaA": {
+        "Highlands Coffee Nhi Đồng Thành Phố": 73
+      },
+      "ChIJCeP3WAApdTERDvIqi7cN3Cw": {
+        "Highlands Coffee Văn Lang Center": 142
+      },
+      "ChIJD-M9RZcldTERmyxvKOgM3CQ": {
+        "Highlands Coffee Sala": 50
+      },
+      "ChIJDQBEQLcpdTER-YgM91o4ePs": {
+        "Highlands Coffee Landmark 4 - Bình Thạnh": 32
+      },
+      "ChIJDScBuN4ndTERn6X5NxRGcY4": {
+        "Highlands Coffee Lê Trọng Tấn Bình Dương": 68
+      },
+      "ChIJDTm4cigvdTERFSr_nETZE_s": {
+        "Highlands Coffee Độc Lập": 73
+      },
+      "ChIJDd9SiCcvdTER1gW9ksYubUo": {
+        "Highlands Coffee Tops Market Au Co": 17
+      },
+      "ChIJDyMzpo0pdTERhTdh8c1r_-I": {
+        "Highlands Coffee Saigon Mall": 24
+      },
+      "ChIJE3no9lMvdTERYg9nCKx_-dI": {
+        "Highlands Coffee": 82
+      },
+      "ChIJE4vvSxnXdDERNyJNMOsEO7g": {
+        "Highlands Coffee": 32
+      },
+      "ChIJEXVsw-7RdDERHlzW0bVIf6Y": {
+        "Highlands Coffee": 56
+      },
+      "ChIJF1ciDgAxdTERI9hvQsq2eHQ": {
+        "Highlands coffee KCN Long Hau Long An": 44
+      },
+      "ChIJF2z9jzjRdDERdFP4joGZbEw": {
+        "Highlands Coffee Thu Dau Mot": 45
+      },
+      "ChIJF4qbHWMvdTERdkdQoF7Wqok": {
+        "Highlands Coffee Lê Quý Đôn": 126
+      },
+      "ChIJF6blgW_XdDERRdW49afVDwY": {
+        "Highlands Coffee Aeon Binh Duong": 48
+      },
+      "ChIJF9jvyTcvdTERkJtOcSjnKKI": {
+        "Highlands Coffee - Diamond Plaza": 88
+      },
+      "ChIJFSGPFrEpdTERHVhVRXigqoQ": {
+        "Highlands Coffee Van Phuc city Thu Duc": 145
+      },
+      "ChIJFXoMJOQvdTERNMjDq6Qmc68": {
+        "Highlands Coffee 206 Cao Lỗ": 37
+      },
+      "ChIJFff2ii0vdTEReXSPyV9nqQQ": {
+        "Highlands Coffee 82 Ng Chi Thanh D10": 61
+      },
+      "ChIJG0E8glcvdTERLa-Q5lKWLjI": {
+        "Highlands Coffee – Lý Tự Trọng": 70
+      },
+      "ChIJG1UAVgApdTERJMrsvizROcY": {
+        "Highlands Coffee TSN airport K2-ISO": 1
+      },
+      "ChIJG4ysDebRdDERU05u9lEYbAM": {
+        "Highlands Coffee Dai lo binh duong": 35
+      },
+      "ChIJGR0ysMYvdTERCfbczwHTOGg": {
+        "Highlands Coffee": 33
+      },
+      "ChIJG_Np8tsvdTER5mcmI0cJKJ8": {
+        "Highlands Coffee Bưu Điện Quận 4": 55
+      },
+      "ChIJGa-nTKovdTERXnetjzj2JF4": {
+        "Highlands Coffee Novotel - Quận 3": 115
+      },
+      "ChIJH10IWDEvdTERDcIzEqS0ZYk": {
+        "Highlands Coffee Saigon Post Office": 428
+      },
+      "ChIJH5YTH6ovdTERJtiJjT3Q_u0": {
+        "Highlands Coffee": 81
+      },
+      "ChIJH85GC7gvdTERkVGKymirIzI": {
+        "Highlands Coffee Bảo Tàng Lịch Sử TP.HCM": 75
+      },
+      "ChIJHfgB-gIvdTERDv4lf0j0FZA": {
+        "Highlands Coffee Thoại Ngọc Hầu": 49
+      },
+      "ChIJHzOyWNbXdDERO_3Iaq7i4n0": {
+        "Highlands Coffee 22 thang 12 Thuan An": 88
+      },
+      "ChIJISw-99hvdTERVJvbyWwcR7o": {
+        "Highlands Coffee Lotte Vũng Tàu": 38
+      },
+      "ChIJIW0zjDYvdTER1N_9gSew85s": {
+        "Highlands Coffee": 63
+      },
+      "ChIJIbVGZ4AldTERufqzAbG4-qw": {
+        "Highlands Coffee Đường 35-CL Cát Lái": 44
+      },
+      "ChIJIzmF8aApdTER4F0LFx83ckY": {
+        "Highlands Coffee – Nguyễn Trọng Tuyển": 54
+      },
+      "ChIJJ1oADQAvdTERal4yvUlmuSM": {
+        "Highlands Coffee": 62
+      },
+      "ChIJJ8o2Lo4tdTERYoMNskUgwQ0": {
+        "Highlands Coffee Privia Khang Điền Bình Tân": 22
+      },
+      "ChIJJT2srfovdTERpT-24WgRwbM": {
+        "Highlands Coffee BV DH Y Duoc TPHCM - 3F": 2
+      },
+      "ChIJJd7iLtAodTER_lvKlnwWY28": {
+        "Highlands Coffee": 103
+      },
+      "ChIJJwX49jsvdTER2CZ9tRCX-fs": {
+        "Highlands Coffee SGGP TOWER": 40
+      },
+      "ChIJJzaYrHnZdDERskBUv4YQbMg": {
+        "Highlands Coffee Tran Hung Dao Di An": 48
+      },
+      "ChIJK0BjAwcvdTERX0QEdk-ZVhk": {
+        "Highlands Coffee Hồng Lạc": 63
+      },
+      "ChIJK1taH6EtdTERU8qPdePfEl4": {
+        "Highlands Coffee Ten Lua HCM": 82
+      },
+      "ChIJK2j2HwApdTERM7rO0OGiQVE": {
+        "Highlands Coffee": 49
+      },
+      "ChIJK3NnLY4pdTERpGj5zdci2Ew": {
+        "Highlands Coffee Hoàng Minh Giám - Phú Nhuận": 148
+      },
+      "ChIJK4NdfADPdDERkaT9OmP4pmg": {
+        "Highlands Hikari Bình Dương": 5
+      },
+      "ChIJK6h2u0gvdTERXhgqjV-ITes": {
+        "Highlands Coffee Trường Sa HCM": 126
+      },
+      "ChIJK86aTn8pdTERpwvO3qUawYo": {
+        "Highlands Coffee 433 Lê Đức Thọ": 37
+      },
+      "ChIJL7E2XzgrdTERwvakRhasJyI": {
+        "Highlands Coffee Tran Thi Nam HCM": 16
+      },
+      "ChIJL9Tot0IndTERA6t9UpIDCOQ": {
+        "Highlands Coffee 331 Le Van Viet": 90
+      },
+      "ChIJLZkMzF0vdTER7Coz6t2bnK8": {
+        "Highlands Coffee Nowzone": 73
+      },
+      "ChIJL_97qKopdTERJM7uagGkGMY": {
+        "Highlands Coffee Saigon Pearl": 25
+      },
+      "ChIJLbg13gMvdTERSMMgWR3YOrI": {
+        "Highlands Coffee 55 Vườn Lài": 48
+      },
+      "ChIJLyJfQUIpdTERCZrdSjiecK0": {
+        "Highlands Coffee 262 Nguyễn Thái Sơn": 70
+      },
+      "ChIJM6jJhfsvdTERo07UCHUyAV8": {
+        "Highlands Coffee The Grace Tower D7 HCM": 16
+      },
+      "ChIJMRrMTGAldTEROXlokaF3myk": {
+        "Highlands Coffee DHA - Quận 7": 62
+      },
+      "ChIJMSG-3aovdTERBev5wwyy9a4": {
+        "Highlands Coffee Saigon Pavillon D3": 226
+      },
+      "ChIJMUYdPTQvdTER70fw5lvTSIc": {
+        "Highlands Coffee Kinh Dương Vương": 40
+      },
+      "ChIJMZpFaQApdTERLc3pw6ZJHQ8": {
+        "Highlands Coffee": 75
+      },
+      "ChIJMd2E8MwodTER91VsQzi90dM": {
+        "Highlands Coffee Tran Quang Khai": 81
+      },
+      "ChIJMe1oJNAndTERXaFhhaw_t8E": {
+        "Highlands Coffee Flora Thủ Đức": 44
+      },
+      "ChIJMxbB9fAudTERLynlu0NMhiE": {
+        "Highlands Coffee": 57
+      },
+      "ChIJN3FhdQApdTERVd4yH1fMMvQ": {
+        "Highland Botanica Premium": 9
+      },
+      "ChIJN3Q2dQspdTERA9TE8miZFmk": {
+        "Highlands Coffee Vincom Quang Trung": 24
+      },
+      "ChIJN6fpHuIvdTERQUBQKK9pFdY": {
+        "Highlands Coffee – Tạ Uyên": 43
+      },
+      "ChIJNUJFh-wpdTERHIlw66Y8icA": {
+        "Highlands Coffee 63 Phạm Văn Hai HCM": 70
+      },
+      "ChIJNXiB0_dxdTERIaxXcHj2lfc": {
+        "Highlands Coffee 30 thang 4 Vung Tau 2": 32
+      },
+      "ChIJNfpCbsAvdTERkc4dMUaBGvU": {
+        "Highlands Coffee Nguyễn Đức Cảnh D7": 24
+      },
+      "ChIJNftJKiMvdTER0UJ2ZZygWNI": {
+        "Highlands Coffee": 51
+      },
+      "ChIJNxlHtGwmdTERLlEMfaDxtYY": {
+        "Highlands Coffee Cantavil D2": 27
+      },
+      "ChIJNzvNCIkpdTERwrow3j3CxpI": {
+        "Highlands Coffee": 54
+      },
+      "ChIJO9HD8psndTERbPCwmoymBGA": {
+        "Highlands Coffee 49B Thảo Điền - Thủ Đức": 50
+      },
+      "ChIJO9yVBABvdTER8kuzVoFxKa0": {
+        "Highlands Coffee 150 Hạ Long Vũng Tàu": 146
+      },
+      "ChIJOSop8DlldTERVL-M7vsswuE": {
+        "Highlands Coffee 75 Thùy Vân Vũng Tàu": 47
+      },
+      "ChIJOVYXEsEvdTERYXNA4SyZMaI": {
+        "Highlands Coffee Bùi Thị Xuân": 38
+      },
+      "ChIJOXdR224vdTERhIuWTPHvpx8": {
+        "Highlands Coffee Lũy Bán Bích": 193
+      },
+      "ChIJO_6FDxwpdTERyeyG1j22hOY": {
+        "Highlands Coffee 97 Ung Văn Khiêm": 141
+      },
+      "ChIJOeMTRwAzdTERgNie2uMF7lU": {
+        "Highlands Coffee": 36
+      },
+      "ChIJOzn1JAApdTERnMvyHKA0Ehc": {
+        "Highlands Coffee TSN T3 Airport - Departure": 12
+      },
+      "ChIJP-JO4tUpdTERCRS4L-HfIIg": {
+        "Highlands Coffee Nguyen Binh Khiem D1": 33
+      },
+      "ChIJP-hiYyopdTERZKfRsftOLUs": {
+        "Highlands Coffee 417 Dien Bien Phu": 102
+      },
+      "ChIJP05MVAArdTERcMYZEJ2FaF4": {
+        "Highlands Coffee 1800 Nguyễn Ảnh Thủ": 41
+      },
+      "ChIJP4_ZeB8vdTERHc8HIStmm2Y": {
+        "Highlands Coffee Viettel CMT8": 53
+      },
+      "ChIJP7ohnkIvdTERJFCEcqqDGJk": {
+        "Highlands Coffee Fulbright University": 4
+      },
+      "ChIJPUd2hTzNdDER-4oFL0zTaSc": {
+        "Highlands Coffee KCN My Phuoc": 78
+      },
+      "ChIJPa3nbAApdTER7jCWGEMKilE": {
+        "Highlands Coffee TSN T3 Airport - Arrival": 19
+      },
+      "ChIJPaV2gDgvdTERkDRRqtvgkHo": {
+        "Highlands Coffee": 20
+      },
+      "ChIJPebHf3QldTERdQpwQ7dfES4": {
+        "Highlands Coffee Sari Town Sala": 46
+      },
+      "ChIJPxkIFzordTEReqjtNi_U0CA": {
+        "Highlands Coffee 99 Quach Dieu HCM": 34
+      },
+      "ChIJQ2DHmD8ndTERrzR3xDErMfA": {
+        "Highlands Coffee": 4
+      },
+      "ChIJQ5F8FbspdTERy7CGDfLaZyo": {
+        "Highlands Coffee 540 Cộng Hòa Tân Bình": 71
+      },
+      "ChIJQ5g2njQsdTERuKFh9_gzzpw": {
+        "Highlands Coffee": 48
+      },
+      "ChIJQ5tw3h0vdTERUjcJFXVdBxY": {
+        "Highlands Coffee 830 Trường Sa": 79
+      },
+      "ChIJQQb7fc0vdTERv6eh1lgXzSU": {
+        "Highlands Coffee Trường Sơn": 82
+      },
+      "ChIJQV2ohbYtdTERrrsjUiqpY0g": {
+        "Highlands Coffee": 9
+      },
+      "ChIJQwjxQvIvdTERLHLMlRPO7u4": {
+        "Highlands Coffee 99 Ngô Quyền - Quận 5": 50
+      },
+      "ChIJR-TuNQAvdTERL8-x1nW9VhA": {
+        "Highlands Coffee": 75
+      },
+      "ChIJR5KUb8MvdTERPjfihwkDVgo": {
+        "Highlands Coffee 77 Hoàng Văn Thái D7": 40
+      },
+      "ChIJRV4jgHgldTERxyhjVit9_VA": {
+        "Highlands Coffee Vincom+ Nam Long": 47
+      },
+      "ChIJRaqjkJMpdTERk2avPA-qSJM": {
+        "Highlands Coffee 25 Nơ Trang Long": 92
+      },
+      "ChIJSQXdDQApdTER4fxV6SITJPM": {
+        "Highlands Coffee": 19
+      },
+      "ChIJSWYZmOovdTERbRHPYQnhNO0": {
+        "Highlands Coffee 343 Bình Đông": 49
+      },
+      "ChIJSYCG3OMndTERIBU8FE38X_Y": {
+        "Highlands Coffee Dai Hoc Hutech D9": 1
+      },
+      "ChIJSYzFa-8vdTERM5cqVLc60lQ": {
+        "Highlands Coffee H Zone Nguyen Huu Tho D7": 47
+      },
+      "ChIJSwVD6dIpdTERPozDAYbVFa0": {
+        "Highlands Coffee Lê Trọng Tấn": 49
+      },
+      "ChIJSyXiWIgpdTERoJzvxlLdht0": {
+        "Highlands Coffee DAI HOC HUTECH": 22
+      },
+      "ChIJSzTvIRfRdDERP9pEo9jQDeo": {
+        "Highlands Coffee 30 tháng 4 Thủ Dầu Một": 38
+      },
+      "ChIJSzeqay4ndTERlUVG39VBbXI": {
+        "Highlands Coffee 287 Liên Phường - Thủ Đức": 102
+      },
+      "ChIJT0fKRXsvdTERNblDJQTd8m8": {
+        "Highlands Coffee GREEN RIVER D8": 22
+      },
+      "ChIJT3GSnfwvdTERexZhZMqhwAo": {
+        "Highlands Coffee – Calmette": 34
+      },
+      "ChIJT716X-ApdTER4tr13BKFxpA": {
+        "Highlands Coffee Hà Huy Giáp": 68
+      },
+      "ChIJT81Vv6bRdDERBUkxyT6xPxw": {
+        "Highlands Coffee 621A Dai Lo Binh Duong": 42
+      },
+      "ChIJTU7Jn-cudTERHvA4lgEfwp4": {
+        "Highlands Coffee Satramart 3/2": 57
+      },
+      "ChIJTwQW7NYrdTERxE78MRIKPnQ": {
+        "Highlands Coffee Nguyen Anh Thu D12-2": 20
+      },
+      "ChIJTwXblqwpdTERHemmn-ZoLE4": {
+        "Highlands Coffee Emart Phan Văn Trị": 12
+      },
+      "ChIJU1EmdgApdTERS8ETVJ9R35o": {
+        "Highlands Coffee": 28
+      },
+      "ChIJU4SFz_kndTER78BUrNrdvcs": {
+        "Highlands Coffee KCN VSIP 2": 3
+      },
+      "ChIJU5WoD5UvdTERuDd7Ik5FflY": {
+        "Highlands Coffee 210 Nguyễn trãi": 68
+      },
+      "ChIJUTuqXwMpdTERaGXN60T5E1Q": {
+        "Highlands Coffee 416 Phạm Văn Đồng - Bình Thạnh": 73
+      },
+      "ChIJUWXGaADPdDERQ37eXQfWlRE": {
+        "Highlands Coffee - Sun Casa": 45
+      },
+      "ChIJUad_pGgvdTERuQ8yDpTNsTo": {
+        "Highlands Coffee": 58
+      },
+      "ChIJUcI5xZwTdTERcV_6k2MRcbU": {
+        "Highlands Cofee - Phú Mỹ": 33
+      },
+      "ChIJUdliyMovdTERmbEwEv1gR6s": {
+        "Highlands Coffee 287 Au Co": 51
+      },
+      "ChIJUfub4qwvdTERz99w3pUSpfU": {
+        "Highlands Coffee 803 Hoàng Sa": 77
+      },
+      "ChIJUwILKocpdTERjdfBS15lUXY": {
+        "Highlands Coffee Vincom Saigonres": 23
+      },
+      "ChIJUz5GUgAvdTERpNHNbA7vCxo": {
+        "Highlands Coffee 66 Nguyen Hue D1": 59
+      },
+      "ChIJUzK06T8vdTER1_7NVxwE3RQ": {
+        "Highlands Coffee Lotte Lê Đại Hành": 23
+      },
+      "ChIJV3I3XtMtdTER1OEyNLjM1RU": {
+        "Highlands Coffee Bến Xe Miền Tây": 24
+      },
+      "ChIJV51dw5MvdTERXcH_IXMy5S8": {
+        "Highlands Coffee 195 Trung Son HCM": 31
+      },
+      "ChIJV949qNspdTERVw7wHGe3wIA": {
+        "Highlands Coffee": 157
+      },
+      "ChIJVSWxNQApdTERURgZY1hP1y0": {
+        "Highlands Coffee Vạn Phúc City 2 - Thủ Đức": 73
+      },
+      "ChIJVTjJ3PgndTERa2xHoazFUNQ": {
+        "Highlands coffee Trần Não": 76
+      },
+      "ChIJVXby7B4vdTER4sYpApCQHww": {
+        "Highlands Coffee PV Gas Tower Nhà Bè": 18
+      },
+      "ChIJVcqyyPkndTERqF1J4KDK_v0": {
+        "Highlands Coffee Gateway D2": 49
+      },
+      "ChIJVzyG-00pdTERBXAiRHdcLaU": {
+        "Highland Coffee - Departures": 5
+      },
+      "ChIJW-g7RmArdTERFRy8d5QuGNw": {
+        "Highlands Coffee Tô Ký": 38
+      },
+      "ChIJW2LtkekvdTERB9FObNVupcQ": {
+        "Highlands Coffee AB Tower HCM": 29
+      },
+      "ChIJW40-hrUpdTERjo_sna41mpI": {
+        "Highlands Coffee CVPM Quang Trung HCM": 36
+      },
+      "ChIJW8ofAtdvdTERzy6hKR7tURA": {
+        "Highlands Coffee 199 Nam Kỳ Khởi Nghĩa – Vũng Tàu": 53
+      },
+      "ChIJWUcVrIcndTERmLBRd4pDpL8": {
+        "Highlands Coffee Đặng Văn Bi": 28
+      },
+      "ChIJWVcSEkhzdTERtMCE4HiR0RA": {
+        "Highlands Coffee": 14
+      },
+      "ChIJWWUhXxEmdTERF7iMB0ZjrDM": {
+        "Highlands Coffee Vincom Thảo Điền": 42
+      },
+      "ChIJW_jrnmkrdTERbs_sbUaprdU": {
+        "Highlands Coffee 371 KP3 Trung My Tay": 47
+      },
+      "ChIJWe8BDkDZdDER_YC7cq-wC6U": {
+        "Highlands Coffee Coopmart Bcons Bình Dương": 33
+      },
+      "ChIJWeAu2WwndTER37aQ6KFjPZo": {
+        "Highlands Coffee": 160
+      },
+      "ChIJWf9wW0cvdTERgkGgBEDGPR8": {
+        "Highlands Coffee Lạc Long Quân - Quận 11": 35
+      },
+      "ChIJX-wVYQAvdTER-lbiS3kyXU8": {
+        "Highlands Coffee Đại Phúc Bình Chánh": 33
+      },
+      "ChIJX273soMtdTERAcA3tkCzEuw": {
+        "Highlands Coffee 72 Lê Thúc Hoạch Tân Phú": 43
+      },
+      "ChIJX3bfOdUldTERUaaZMbqnJjo": {
+        "Highlands Coffee Vista Verde": 25
+      },
+      "ChIJX9DudDDZdDER0hKLeb9HRp8": {
+        "Highlands Coffee Joy Citypoint": 28
+      },
+      "ChIJX9_-awDRdDERf-xJTitgl7w": {
+        "Highlands Coffee Phú Hoà": 52
+      },
+      "ChIJXXuAegAndTERxkENxtMqEsg": {
+        "Highlands Coffee 160 Lê Văn Việt - Thủ Đức": 81
+      },
+      "ChIJX_5ewnEvdTERfg4Pa1W8KHQ": {
+        "Highlands Coffee Vinhomes Ba Son": 26
+      },
+      "ChIJXfUZXVwldTERLpy65KyVd4U": {
+        "Highlands Coffee CMC Space D7": 19
+      },
+      "ChIJY3U-dtkpdTERH_EbhBKzQHE": {
+        "Highlands Coffee UEF University HCMC": 60
+      },
+      "ChIJY3lqreIrdTERor6iYx5U870": {
+        "Highlands Coffee - 117 Nguyễn Văn Quá": 44
+      },
+      "ChIJYU5J_sHZdDER8_P5CVPfMYU": {
+        "Highlands Coffee 68 No.9 TTHC Di An": 33
+      },
+      "ChIJYxB6Ef8rdTERSuYl_VYMaWc": {
+        "Highlands Coffee Tân Thắng": 22
+      },
+      "ChIJZ-iN3VJvdTERFfnJUeC_L_I": {
+        "Highlands Coffee 28 Tran Phu VT": 60
+      },
+      "ChIJZ3gZEUApdTERVKcjGZ_ePnw": {
+        "Highlands Coffee Hoàng Hoa Thám": 59
+      },
+      "ChIJZRiU5T0vdTER8jp8pjK3BLc": {
+        "Highlands Coffee – Liberty Saigon Greenview": 50
+      },
+      "ChIJZcLxguAldTERYHkNavwQTQU": {
+        "Highlands Coffee - The Vista An Phú": 26
+      },
+      "ChIJ_3YjR9IvdTERgIGXH_-tIXc": {
+        "Highlands Coffee Chung Cư Vĩnh Hội": 57
+      },
+      "ChIJ_6JysMUvdTERLzZDEMRdNoI": {
+        "Highlands Coffee Ben Van Don HCM": 72
+      },
+      "ChIJ_72V-f_VdDERPw91LkKPRck": {
+        "Highlands Coffee Lê Thị Hà - Hóc Môn": 36
+      },
+      "ChIJ_7tAI7gndTER7Tf7wYPP1_Y": {
+        "Highlands Coffee Trường Thọ Thủ Đức": 14
+      },
+      "ChIJ_R7Cu5JvdTER_hdmk1G1YiY": {
+        "Highlands Coffee Kim Minh Plaza-VTA": 55
+      },
+      "ChIJ_VnRAKejdTERXnXw6qpsBnQ": {
+        "Highlands Coffee 252 Quốc Lộ 55 - Xuyên Mộc": 293
+      },
+      "ChIJ_bTbx_EvdTERD3LlfqgDUas": {
+        "Highlands Coffee Parc Mall D8": 76
+      },
+      "ChIJa2-sEiEpdTERaA9ZOo99Rvg": {
+        "Highlands Coffee D23 Cộng Hòa Tân Bình": 32
+      },
+      "ChIJa2r_lDUvdTER4kTuZZ1T94w": {
+        "Highlands Coffee Mạc Đĩnh Chi": 78
+      },
+      "ChIJa9QdwOEvdTEROTBUo5d5GjM": {
+        "Highlands Coffee Bitexco": 4
+      },
+      "ChIJaSCcXgApdTERNfX15JxZvzE": {
+        "Highlands Coffee Trà Khúc": 49
+      },
+      "ChIJaTN5DxQvdTERnsb_7Ag09JE": {
+        "Highlands Coffee The Emporium D11": 48
+      },
+      "ChIJaVlRLV8udTERstyJyD1JMZI": {
+        "Highlands Coffee Tung Thien Vuong-HCM": 34
+      },
+      "ChIJab-2iZEldTERTe1asENTUZU": {
+        "Highlands Coffee UOA Tower D7": 28
+      },
+      "ChIJadHsTlApdTEROTFUXg0Wbm0": {
+        "Highlands Coffee Hoàng Việt": 68
+      },
+      "ChIJax-z2CEpdTERTrYACEcuR20": {
+        "Highlands Coffee Lê Thị Riêng D12": 69
+      },
+      "ChIJb10Xu_8pdTERtHWEom1i8I0": {
+        "Highlands Coffee Bamboo Airways - Phú Nhuận": 10
+      },
+      "ChIJb6guaQAndTER2Zi4lxJ0dtE": {
+        "Highlands Coffee": 51
+      },
+      "ChIJb6gwonovdTER4fgVo023uvY": {
+        "Highlands Coffee Central Garden": 14
+      },
+      "ChIJbROv6wQvdTERjDIei5yp_FE": {
+        "Highlands Coffee": 66
+      },
+      "ChIJbTC6YAAvdTERLaOGpI_LBwc": {
+        "Highlands Coffee Cao Thang D3": 92
+      },
+      "ChIJbVS4pFIpdTERxsv21Filptw": {
+        "Highlands Coffee Bàu Cát": 92
+      },
+      "ChIJbXPtYjMtdTERT-nkB3tWwuE": {
+        "Highlands Coffee 565 Tỉnh Lộ 10": 30
+      },
+      "ChIJb_jt4ncpdTERtAt7UWgW1cY": {
+        "Highlands Coffee 18E Phan Văn Trị": 47
+      },
+      "ChIJbcle_vopdTERqkM5YPeKzck": {
+        "Highlands Coffee D5 Bình Thạnh": 61
+      },
+      "ChIJbcsU2n8vdTERGLNjQxtbMr0": {
+        "Highlands Coffee - Thiso Mall": 27
+      },
+      "ChIJbeLzAvMvdTERVLdi6VY1hOI": {
+        "Highlands Coffee Nguyen Tri Phuong D10": 126
+      },
+      "ChIJbfXT_PcpdTERX5qVkhr7GgY": {
+        "Highlands Coffee Nguyễn Kiệm - Phú Nhuận": 117
+      },
+      "ChIJbf_b7vjZdDERTrgxt2qK6Fs": {
+        "Highlands Coffee Nguyễn An Ninh": 42
+      },
+      "ChIJc-rziiQNdTERuN0iUMc3ByM": {
+        "Highlands Coffee 72 Hung Vuong Ba Ria": 19
+      },
+      "ChIJc5TgXAAhdTER-lXeLJqkdjc": {
+        "Highlands Coffee - BS10 - VinHomes Grand Park": 26
+      },
+      "ChIJcVVICgAndTERPJ2YCLovoPg": {
+        "Highlands Coffee Đường Số 2": 6
+      },
+      "ChIJcW0bNdgpdTER7h0a3pu0ZRo": {
+        "Highlands Coffee 312 Điện Biên Phủ HCM": 105
+      },
+      "ChIJcXjqz0cvdTERkb6vblGr3XM": {
+        "Highlands Coffee Vincom Đồng Khởi": 101
+      },
+      "ChIJcZgMDbsvdTERrGVO3MP8VP4": {
+        "Highlands Coffee Saigon Trade": 87
+      },
+      "ChIJce6-w85zdTERMrM58zvRBIQ": {
+        "Highlands Coffee CMT8 Ba Ria VT": 96
+      },
+      "ChIJd0mzDpQvdTERUubQm5zvKTI": {
+        "Highlands Coffee Nguyễn Thị Thập - Quận 7": 145
+      },
+      "ChIJdRfvJyshdTERWZUzO9l7fOg": {
+        "Highlands Coffee": 35
+      },
+      "ChIJdVwfrt7ZdDERyZ_mTVHErtk": {
+        "Highlands Coffee Big C Di An": 10
+      },
+      "ChIJdzq3RYYpdTER2ri-ZexV-NM": {
+        "Highlands Coffee Quốc Lộ 13": 128
+      },
+      "ChIJe0icL-VvdTER9PszMW2ju8A": {
+        "Highlands Coffee PVOil Số 1 Vũng Tàu": 4
+      },
+      "ChIJe18XwIUpdTER2eZUAgSDCSI": {
+        "Highlands Coffee Hiệp Bình": 69
+      },
+      "ChIJe_f8IwcldTERFxV-N59PjC8": {
+        "Highlands Coffee Sarimi Sala Thủ Đức": 21
+      },
+      "ChIJecYuhbYndTERYpAztx9d5Vg": {
+        "Highlands Coffee 891 Kha Vạn Cân": 50
+      },
+      "ChIJf1t2nAgpdTERPzhlYT-OhX8": {
+        "Highlands Coffee 43 Phan Dang Luu": 110
+      },
+      "ChIJf57N-c0pdTEROwHg1xSHNmY": {
+        "Highlands coffee 127C Dinh Tien Hoang": 47
+      },
+      "ChIJf6syHC0vdTERosvuYm99Q8E": {
+        "Highlands Coffee": 13
+      },
+      "ChIJfTcMknsvdTERE5yTJ_QpAnU": {
+        "Highlands Coffee": 67
+      },
+      "ChIJfe9aav9vdTERXc7DIp5ElwQ": {
+        "Highlands Coffee Nguyen Thai Hoc-VTA": 23
+      },
+      "ChIJfyZuUV4ldTER5_JMUkNocC4": {
+        "Highlands Coffee Riverside D7": 20
+      },
+      "ChIJg0PjJ47XdDERv3TjSJurFVs": {
+        "HighLands Coffee Lotte Mart BD": 21
+      },
+      "ChIJg2NcqBIvdTERqChhOkBJNro": {
+        "Highlands Coffee Chung cu Phu My HCM": 15
+      },
+      "ChIJg55b_SgtdTERPPheJKswU4s": {
+        "Highlands Coffee No.1 Bình Tân": 58
+      },
+      "ChIJg7h-eOkvdTERDsGJ5kGm2xM": {
+        "Highlands Coffee City Museum": 1
+      },
+      "ChIJg8zq6b0pdTERvPLjOCkSK8o": {
+        "Highlands Coffee Glory Heights VH Grand Park HCM": 1
+      },
+      "ChIJgYQHjywrdTERbkXoUEtNMV8": {
+        "Highlands Coffee Phan Văn Hớn - Hóc Môn": 79
+      },
+      "ChIJgYZuWijXdDER0l8ehTevlFg": {
+        "Highlands Coffee Hanh Phuc Hospital BD": 30
+      },
+      "ChIJgaAOCNfPdDERLK_JQkRd89g": {
+        "Highlands Coffee KCN Mỹ Phước 3 Bến Cát": 92
+      },
+      "ChIJgf8PNgAvdTERZdrKwz9lolw": {
+        "Highlands Coffee Central Premium - Quận 8": 22
+      },
+      "ChIJgzWU2a8pdTER28G8xN9iRuI": {
+        "Highlands Coffee PICO Plaza_HCM": 93
+      },
+      "ChIJh2MgFCUvdTERZ4MyZujA_Lo": {
+        "Highlands Coffee": 51
+      },
+      "ChIJhSJLg2PXdDERme67_XKlXiQ": {
+        "Highlands Coffee VietSing Residence": 44
+      },
+      "ChIJhX8yfQAvdTERxBFM8cp4Qaw": {
+        "Highlands Coffee": 111
+      },
+      "ChIJhbdXH6AvdTERq3La4a_G9VQ": {
+        "Highlands Coffee FIDECO": 13
+      },
+      "ChIJheIetvwvdTERBsZSofDWzdo": {
+        "Highlands Coffee Phạm Văn Nghị": 47
+      },
+      "ChIJhx3ZSCIvdTERPsxQCV3cmJY": {
+        "Highlands Coffee 2B Lê Duẫn": 31
+      },
+      "ChIJhx4r_jEvdTERrAuHRYW2MDE": {
+        "Highlands Coffee Cho Lon Post Office": 70
+      },
+      "ChIJi-wo1DMndTER4uHBFrf79U4": {
+        "Highlands Coffee Lương Khải Siêu - Thủ Đức": 49
+      },
+      "ChIJiU9j-FgvdTERF43TklYgGtA": {
+        "Highlands Coffee Hà Đô Centrosa": 86
+      },
+      "ChIJiVFbmBkndTERMAxeSCl041A": {
+        "Highlands Coffee Safira Khang Dien HCM": 13
+      },
+      "ChIJiww00xspdTERgfF4q_VAUTQ": {
+        "Highlands Coffee Sunwah Pearl": 13
+      },
+      "ChIJiyUggb4pdTERfBSzTZxqP-8": {
+        "Highlands Coffee HMC Tower": 78
+      },
+      "ChIJj9tv7-lvdTERvlQN7IPvwwg": {
+        "Highlands Coffee": 36
+      },
+      "ChIJjRoL1cEldTEREydMqEJQyNs": {
+        "Highlands Coffee The Crest Thủ Thiêm": 29
+      },
+      "ChIJjW-f0EMvdTER1ibE9yFMDLs": {
+        "Highlands Coffee - CN Dương Bá Trạc": 60
+      },
+      "ChIJjbtQm-MpdTERYt95a_39uNE": {
+        "Highlands Coffee Botanica 2 Tân Bình": 34
+      },
+      "ChIJjxyQrbEvdTERM0q23ULo4jk": {
+        "Highlands Coffee": 25
+      },
+      "ChIJk-fx44AvdTER8plZhj6xH70": {
+        "Highlands Coffee 301 Ngô Gia Tự D10": 2
+      },
+      "ChIJk29hN9QpdTERjoOWkn35TlY": {
+        "Highlands Coffee 14B1 Ngo Tat To HCM": 55
+      },
+      "ChIJkQWtPgAvdTERgQJja5175f0": {
+        "Highlands Coffee Tôn Thất Thiệp - Quận 1": 99
+      },
+      "ChIJkShg4hYndTERcwa_yg33UZ8": {
+        "Highlands Coffee Lexington D2": 18
+      },
+      "ChIJkVg86b9zdTER_zFf3dbH_NI": {
+        "Highlands Coffee - GO Mall Bà Rịa": 23
+      },
+      "ChIJkY9BGwAvdTER1dvuvymH_Fw": {
+        "Highlands Coffee": 43
+      },
+      "ChIJkbSw5rwndTERZKf94OSXo7w": {
+        "Highlands Coffee Phạm Văn Đồng": 50
+      },
+      "ChIJl6idRgBldTERatJTMylWEfA": {
+        "Highlands Coffee 24 Ha Long Vung Tau": 49
+      },
+      "ChIJlTyftbordTEROllddVXq2AY": {
+        "Highlands Coffee Hương Lộ 3 - Bình Tân": 106
+      },
+      "ChIJlULpuJktdTER5gFP8kA5Ae4": {
+        "Highlands Coffee": 45
+      },
+      "ChIJlWg2PIAvdTERKKBdv49MlZU": {
+        "Highlands Coffee Tạ Quang Bửu": 60
+      },
+      "ChIJlbs_hXgudTERE45cx8kJifU": {
+        "Highlands Coffee Bình Phú": 46
+      },
+      "ChIJm0q-w4gldTERwO1R0uITuUg": {
+        "Highlands Coffee Bưu Điện Phú Thuận": 48
+      },
+      "ChIJmaBTU_ZvdTER246jICGjD88": {
+        "Highlands Coffee Hoang Hoa Tham-VTA": 38
+      },
+      "ChIJmaDKZaEvdTER4YAwTE7sNJQ": {
+        "Highlands Coffee L16 Him Lam": 65
+      },
+      "ChIJmxRbYngvdTERhzELAMSTLkI": {
+        "Highlands Coffee Marina Central": 91
+      },
+      "ChIJmzLW-sYvdTER_7IRuqTcsa8": {
+        "Highlands Coffee Ree Tower HCM": 9
+      },
+      "ChIJn4zpmv4vdTER7mBR7GtSbe0": {
+        "Highlands Coffee Coop Ly Thuong Kiet HCM": 43
+      },
+      "ChIJn6aYkJUndTERi1wb6e7hTEk": {
+        "Highlands Coffee Vincom Plaza Lê Văn Việt": 43
+      },
+      "ChIJn6iQrDzVdDER6780qOjEDUc": {
+        "Highland Coffee Dang Thuc Vinh HCMC": 44
+      },
+      "ChIJnZP84xgmdTEREHIsTmvKiuc": {
+        "Highlands Coffee": 38
+      },
+      "ChIJncrUHgArdTEROUnFUf3LCQI": {
+        "Highlands Coffee Celadon - Tân Phú": 122
+      },
+      "ChIJo5IVPMcvdTERbu0PvzUdByo": {
+        "Highlands Coffee – Võ Thị Sáu": 94
+      },
+      "ChIJoTwATFovdTEReXQQAh9eIEM": {
+        "Highlands Coffee Victory Hotel D3": 34
+      },
+      "ChIJoYurU0cvdTERvPPB9Sskpo8": {
+        "Highlands Coffee": 69
+      },
+      "ChIJo_GyT1opdTERDLJCdQgGaEk": {
+        "Highlands Coffee": 79
+      },
+      "ChIJo_P7PTUndTERxWTupFZtds4": {
+        "Highlands Coffee Lumiere Riverside D2": 35
+      },
+      "ChIJp7tkdwAhdTERuAGHM8oqvQU": {
+        "Highlands Coffee - S2.02 Vinhomes Grand Park": 49
+      },
+      "ChIJpZqkUx8rdTER0rnkQNYvGPE": {
+        "Highlands Coffee Nguyễn Thị Tú": 127
+      },
+      "ChIJp_BB96LNdDERqKrT1dL6LhA": {
+        "Highlands Coffee KCN Mỹ Phước 2 Bến Cát": 103
+      },
+      "ChIJpcUquX0ldTERDP55lVkGsqM": {
+        "Highlands Coffee Big C Cityland Q7 HC": 30
+      },
+      "ChIJpzBh8B4hdTERD1FUcclx258": {
+        "Highlands Coffee VH Grand Park D9 - Lumiere Camellia": 38
+      },
+      "ChIJpzKLerQldTERok-IeRPDqQg": {
+        "Highlands Coffee Lê Thị Chợ": 41
+      },
+      "ChIJpza7T5spdTERLCuTFTApjKs": {
+        "Highlands Coffee": 69
+      },
+      "ChIJq7lpa08vdTERl9w5XzZhdEg": {
+        "Highlands Coffee Phạm Đình Hổ": 52
+      },
+      "ChIJqQbvF2DRdDER1_39QqByiXM": {
+        "Highlands Coffee Sora": 77
+      },
+      "ChIJqQgeIAArdTERT3xl8KBCVOI": {
+        "Highlands Coffee 43 Trường Chinh": 35
+      },
+      "ChIJqRXV1vgvdTERq0Ks8mtu_Zk": {
+        "Highlands Coffee 194 Nguyễn Tất Thành": 142
+      },
+      "ChIJqUo9MOsTdTER2frNTxybDG8": {
+        "Highlands Coffee KNG Phu My": 29
+      },
+      "ChIJrQRPoSsndTERM5M8HjS24pQ": {
+        "Highlands Coffee Võ Văn Ngân Thủ Đức": 47
+      },
+      "ChIJragFVG3XdDER07Sd8MQ6Khw": {
+        "Highlands Coffee": 33
+      },
+      "ChIJrejfKaQvdTERttQDEWxAdm0": {
+        "Highlands Coffee Centre Mall": 27
+      },
+      "ChIJs5WqUgAldTERiQzHBA3yetI": {
+        "Highlands Coffee": 22
+      },
+      "ChIJsTttefspdTERb-KKXPhCQgY": {
+        "Highlands Coffee TSN Airport-K4": 11
+      },
+      "ChIJsVm7t6opdTERR44inye7Ztc": {
+        "Highlands Coffee Duong Thi Muoi D12": 5
+      },
+      "ChIJsXKJjY0tdTERJ0qvGwiCWIw": {
+        "Highlands Coffee Aeon Mall Binh Tan": 44
+      },
+      "ChIJsYNO4dovdTERhUfFNvLqJlc": {
+        "Highlands Coffee Thu Thiem Park": 84
+      },
+      "ChIJsanuSAQvdTERULYlOr63kV4": {
+        "Highlands Coffee - Sarica Sala": 27
+      },
+      "ChIJsesE6WopdTEReR2__r-Orgk": {
+        "Highlands 631 Lê Đức Thọ - Gò Vấp": 39
+      },
+      "ChIJt-xZajcrdTERRayEjcGF1tI": {
+        "Highlands Coffee Aeon Tan Phu 2F HCM": 2
+      },
+      "ChIJt0W_NwAvdTERRyElvNI0u_k": {
+        "Highlands Coffee Mường Thanh Sài Gòn Centre": 3
+      },
+      "ChIJt0cdQE4pdTERuEMo2RAwCXs": {
+        "Highlands Coffee Hồng Bàng University": 39
+      },
+      "ChIJt2WzpZ8vdTERZhbAL0HbNds": {
+        "Highlands Coffee Satra Mall - Quận 6": 14
+      },
+      "ChIJt3e1heApdTERPTt4HbU-mkI": {
+        "Highlands Coffee TSN Airport-K1": 6
+      },
+      "ChIJt3o0OvUldTERDR03OgSuT84": {
+        "Highlands Coffee Riverside Complex - Quận 7": 21
+      },
+      "ChIJtVTG3JUldTERPUc9yN1BruA": {
+        "Highlands Coffee Golden King D7": 19
+      },
+      "ChIJtWEABgApdTER-6A8vZiMvJw": {
+        "Highlands Coffee 686 Trường Chinh Tân Bình": 258
+      },
+      "ChIJt_JvA20ndTERWrkY06GPtIo": {
+        "Highlands Coffee Hoang Dieu 2 Thu Duc": 109
+      },
+      "ChIJtc2ZQJIvdTEROdbuPK7-olM": {
+        "Highlands Coffee Hùng Vương D5": 95
+      },
+      "ChIJtfsvWbDZdDERa-epAhgb5eo": {
+        "Highlands Coffee Hoàn Mỹ Thủ Đức": 21
+      },
+      "ChIJtxqzb1UvdTERb2T3CVrBKZA": {
+        "Highlands Coffee 252 Ly Thuong Kiet HCM": 110
+      },
+      "ChIJtyFbT6AvdTERzZmR2iISB6I": {
+        "Highlands Coffee No.1 Bình Chánh": 61
+      },
+      "ChIJtzmUB8bRdDERYxR9-JenLBA": {
+        "Highlands Coffee No.8 Thu Dau Mot": 43
+      },
+      "ChIJu3m2StsndTERa0_WEFo5ZRk": {
+        "Highlands Coffee Linh Trung": 13
+      },
+      "ChIJuRFv6qspdTERJRXtN6MLcoQ": {
+        "Highlands Coffee Lotte Go Vap_HCM": 22
+      },
+      "ChIJv-TuluMvdTERJt7CtUVVuqk": {
+        "Highlands Coffee": 49
+      },
+      "ChIJv4oZY8dzdTERt4EdGUpaJIk": {
+        "Highlands Coffee Dien Bien Phu Ba Ria": 55
+      },
+      "ChIJvSoCIacpdTER4X8aZdiVxUY": {
+        "Highlands Coffee 23A Nguyễn Ảnh Thủ": 59
+      },
+      "ChIJvUVuX-gvdTERnwuRybLqays": {
+        "Highlands Coffee Bệnh Viện Đại Học Y Dược - Tầng Trệt": 4
+      },
+      "ChIJvVCnT-gpdTERXl3jH5Fym6Q": {
+        "Highlands Coffee": 32
+      },
+      "ChIJvxmBJTIvdTERV-QIh6E8_QA": {
+        "Highland Coffee Kenh Tan Hoa Tan Phu": 21
+      },
+      "ChIJvyq8V4kvdTERxQtggLvY7BQ": {
+        "Highlands Coffee": 46
+      },
+      "ChIJwQilIikvdTERUva2LGLzpF8": {
+        "Highlands Coffee Nguyễn Thái Học": 63
+      },
+      "ChIJwYhA1s8vdTERUQkjVWA2fKw": {
+        "Highlands Coffee": 137
+      },
+      "ChIJwfRhgeIpdTERrDAsu4bXSJo": {
+        "Highlands Coffee - 425 Nguyễn Oanh": 27
+      },
+      "ChIJww4C9gkpdTERxBbSWRNcECU": {
+        "Highlands Coffee Bến Xe Miền Đông Cũ - Bình Thạnh": 2
+      },
+      "ChIJx0AKyZHXdDERuwZmFvcytfM": {
+        "Highlands Coffee 27 Dai Lo Binh Duong": 35
+      },
+      "ChIJx9CnRQ8ldTERREN1mmLhzp4": {
+        "Highlands Coffee New City": 52
+      },
+      "ChIJxWQmfGkndTERgtcoPCzZtks": {
+        "Highlands Coffee 230 Ng Duy Trinh D2": 91
+      },
+      "ChIJxbF0s5MpdTERVfYCkp5SEYA": {
+        "Highlands Coffee 1B Phổ Quang": 83
+      },
+      "ChIJy5PAJb4pdTER6hMdhxeRBnA": {
+        "Highlands Coffee VC Phan Van Tri 2": 60
+      },
+      "ChIJyWJG0OYvdTERhpfj6bSTcnw": {
+        "Highlands Coffee Lanh Binh Thang D11": 55
+      },
+      "ChIJyXmrx5DVdDERdlihmPYaOWA": {
+        "Highlands Coffee Ly Thuong Kiet HM": 49
+      },
+      "ChIJz9uMCC8pdTER9eXVU8mEo5Y": {
+        "Highlands Coffee Lê Quang Định": 35
+      },
+      "ChIJzS9haVkldTERCpyUSF9GxkY": {
+        "Highlands Coffee Tạ Hiện - Thủ Đức": 57
+      },
+      "ChIJzXD_BDsldTERgazel80UpkA": {
+        "Highlands Coffee THE SUN AVENUE": 40
+      },
+      "ChIJzXjj2t0udTERbS3XC8KhnQ8": {
+        "Highlands Coffee": 122
+      },
+      "ChIJzY5vyb8tdTERsJepk27CBqc": {
+        "Highlands Coffee GO! An Lạc": 19
+      },
+      "ChIJzYSqYYgvdTERwar8AzOsM-I": {
+        "Highlands Coffee 9A Kỳ Đồng": 92
+      },
+      "ChIJzb3VcrYldTERQ6DhkrS3hLY": {
+        "Highlands Coffee": 38
+      },
+      "ChIJzzfS8jMpdTERK9AeSz0H3hw": {
+        "Highlands Coffee Lê Trung Nghĩa Tân Bình": 21
+      }
+    },
+    "place_ids": 414,
+    "possibly_truncated": {
+      "False": 21605
+    },
+    "preprocessing_flag_counts": {
+      "bilingual_marker": 4,
+      "long_text_1500plus": 40,
+      "promotion_contact_keyword": 224,
+      "stretched_letters_4plus": 201
+    },
+    "qa_cross_store_same_text": {
+      "False": 20119,
+      "True": 1486
+    },
+    "qa_dup_text": {
+      "False": 20054,
+      "True": 1551
+    },
+    "qa_flag_counts": {},
+    "qa_status": {
+      "candidate_keep": 21605
+    },
+    "rating": {
+      "1": 5017,
+      "2": 795,
+      "3": 751,
+      "4": 1191,
+      "5": 13851
+    },
+    "review_date_status": {
+      "relative": 21605
+    },
+    "rows_with_missing_place_id": 0,
+    "rows_with_missing_review_id": 0,
+    "rows_with_unresolved_teencode": 2735,
+    "text": {
+      "clean_comment_basic": {
+        "characters_min_p25_median_p75_p95_max": [
+          8,
+          34,
+          63,
+          136,
+          426,
+          1998
+        ],
+        "text_state": {
+          "has_letters_or_numbers": 21605
+        },
+        "word_bands": {
+          "01_1-5": 2733,
+          "02_6-20": 10988,
+          "03_21-60": 5556,
+          "04_61+": 2328
+        }
+      },
+      "clean_comment_teencode": {
+        "characters_min_p25_median_p75_p95_max": [
+          8,
+          35,
+          63,
+          137,
+          427,
+          1998
+        ],
+        "text_state": {
+          "has_letters_or_numbers": 21605
+        },
+        "word_bands": {
+          "01_1-5": 2733,
+          "02_6-20": 10986,
+          "03_21-60": 5557,
+          "04_61+": 2329
+        }
+      },
+      "raw_comment": {
+        "characters_min_p25_median_p75_p95_max": [
+          8,
+          34,
+          63,
+          136,
+          426,
+          1998
+        ],
+        "text_state": {
+          "has_letters_or_numbers": 21605
+        },
+        "word_bands": {
+          "01_1-5": 2733,
+          "02_6-20": 10988,
+          "03_21-60": 5556,
+          "04_61+": 2328
+        }
+      }
+    }
+  },
+  "dry_run": false,
+  "duplicates": {
+    "clean_comment_basic": {
+      "cross_place_groups": 328,
+      "groups": 352,
+      "rows": 1551
+    },
+    "clean_comment_teencode": {
+      "cross_place_groups": 327,
+      "groups": 351,
+      "rows": 1557
+    },
+    "components_total": 20033,
+    "exact_across_variants": {
+      "distinct_rows": 1557,
+      "normalized_keys": 353
+    },
+    "literal_raw": {
+      "groups": 324,
+      "rows": 1341
+    },
+    "max_component_size": 127,
+    "near_evidence_distinct_rows": 1081,
+    "near_matching_variant_pairs": 461,
+    "non_singleton_components": 456,
+    "qa_duplicate_group_id": {
+      "cross_place_groups": 328,
+      "groups": 352,
+      "rows": 1551
+    },
+    "raw_comment": {
+      "cross_place_groups": 328,
+      "groups": 352,
+      "rows": 1551
+    },
+    "review_id": {
+      "cross_place_groups": 0,
+      "groups": 0,
+      "rows": 0
+    },
+    "rows_in_non_singleton_components": 2028
+  },
+  "elapsed_seconds": 13.453,
+  "errors": [],
+  "generated_at_utc": "2026-11-20T12:13:57.094400+00:00",
+  "inputs": {
+    "ai04": {
+      "columns": [
+        "review_id",
+        "place_id",
+        "qa_row_number",
+        "raw_comment",
+        "clean_comment_basic",
+        "clean_comment_teencode",
+        "ai_input",
+        "ai_suggestion",
+        "ai_status",
+        "ai_changed",
+        "risk_flags",
+        "review_meaning_preserved",
+        "review_polarity_preserved",
+        "review_decision",
+        "review_note"
+      ],
+      "path": "F:\\XuLy\\04_ai_pilot\\ai_pilot_review.csv",
+      "rows": 120,
+      "sha256": "19aa73dacae20152b57770a0d5a2e2e0c29e01ef30c9d922f7e80debda0f1727"
+    },
+    "ai05": {
+      "columns": [
+        "review_id",
+        "place_id",
+        "qa_row_number",
+        "raw_comment",
+        "clean_comment_basic",
+        "clean_comment_teencode",
+        "ai_input",
+        "ai_suggestion",
+        "ai_status",
+        "ai_changed",
+        "risk_flags",
+        "audit_priority",
+        "audit_flags",
+        "word_changes_preview",
+        "review_meaning_preserved",
+        "review_polarity_preserved",
+        "review_decision",
+        "review_note"
+      ],
+      "path": "F:\\XuLy\\05_ai_audit\\ai_audit_review.csv",
+      "rows": 120,
+      "sha256": "7a5550311d4a70addef455983bdcacf2b2c7ec828d5bf1b8fa27cee17724c332"
+    },
+    "ai06": {
+      "columns": [
+        "review_id",
+        "place_id",
+        "qa_row_number",
+        "raw_comment",
+        "clean_comment_basic",
+        "clean_comment_teencode",
+        "ai_input",
+        "ai_suggestion",
+        "ai_status",
+        "ai_changed",
+        "risk_flags",
+        "audit_priority",
+        "audit_flags",
+        "word_changes_preview",
+        "review_meaning_preserved",
+        "review_polarity_preserved",
+        "review_decision",
+        "review_note"
+      ],
+      "path": "F:\\XuLy\\06_human_review\\ai_human_review.csv",
+      "rows": 120,
+      "sha256": "4c003eea562e6aaf534ba1a2bc8e57c7814ee64f2d9aac7b550da49fa699c2f9"
+    },
+    "basic": {
+      "columns": [
+        "place_id",
+        "catalog_index",
+        "catalog_source_url",
+        "business_name",
+        "review_date",
+        "date_label",
+        "date_min",
+        "date_max",
+        "rating",
+        "review_id",
+        "comment",
+        "source",
+        "source_url",
+        "sentiment_weak_label",
+        "language",
+        "language_probability",
+        "possibly_truncated",
+        "review_date_status",
+        "collected_at",
+        "audit_reason",
+        "qa_row_number",
+        "qa_text_chars",
+        "qa_text_words",
+        "qa_short_5_words",
+        "qa_short_20_chars",
+        "qa_dup_text",
+        "qa_duplicate_group_id",
+        "qa_duplicate_text_count",
+        "qa_cross_store_same_text",
+        "qa_duplicate_same_place",
+        "qa_review_id_repeated",
+        "qa_place_review_key_repeated",
+        "qa_status",
+        "qa_flags",
+        "qa_manual_decision",
+        "qa_manual_note",
+        "raw_comment",
+        "clean_comment_basic",
+        "cleaning_status",
+        "cleaning_operations",
+        "cleaning_changed",
+        "manual_decision_resolved",
+        "manual_decision_sources",
+        "manual_note_resolved",
+        "teencode_tokens",
+        "teencode_token_occurrences",
+        "preprocessing_flags",
+        "clean_text_sha256"
+      ],
+      "path": "F:\\XuLy\\02_cleaning\\clean_basic.csv",
+      "rows": 21605,
+      "sha256": "9c18a9296cd021a41c48e757f1ea2688938fb2d70183c154c2b79f4c3bc1e32f"
+    },
+    "context": {
+      "columns": [
+        "place_id",
+        "review_id",
+        "text_sha256",
+        "start",
+        "end",
+        "token",
+        "suggested_replacement",
+        "context_excerpt",
+        "review_decision",
+        "review_note"
+      ],
+      "path": "F:\\XuLy\\03_teencode\\context_approvals.csv",
+      "rows": 4257,
+      "sha256": "e51573774ca8207ab205ee43ffd39985e049678f49ffc151cfb0aaaf03577f2b"
+    },
+    "dictionary": {
+      "columns": [
+        "token",
+        "suggested_replacement",
+        "risk_level",
+        "reason",
+        "source_url",
+        "review_decision",
+        "review_note"
+      ],
+      "path": "F:\\XuLy\\03_teencode\\teencode_approvals.csv",
+      "rows": 44,
+      "sha256": "945a4a76dc341ca29f93687e18397815fbd55d1b6700928b35e0a71dab53c308"
+    },
+    "edits": {
+      "columns": [
+        "place_id",
+        "review_id",
+        "qa_row_number",
+        "start",
+        "end",
+        "original_token",
+        "replacement",
+        "approval_type",
+        "context_before",
+        "context_after",
+        "text_sha256"
+      ],
+      "path": "F:\\XuLy\\03_teencode\\teencode_change_log.csv",
+      "rows": 3262,
+      "sha256": "8db9f58c4f350b0e36f9e6e3e454fc539f5217726d103dd560a71a7ef324cec5"
+    },
+    "markdown07": {
+      "path": "F:\\XuLy\\07_ai_evaluation\\ai_correction_eval_report.md",
+      "sha256": "7af044cdc1622ee14608dbb03dd62f94cd623730ea1eae551c5ea1ed94168cf0"
+    },
+    "pending": {
+      "columns": [
+        "place_id",
+        "catalog_index",
+        "catalog_source_url",
+        "business_name",
+        "review_date",
+        "date_label",
+        "date_min",
+        "date_max",
+        "rating",
+        "review_id",
+        "comment",
+        "source",
+        "source_url",
+        "sentiment_weak_label",
+        "language",
+        "language_probability",
+        "possibly_truncated",
+        "review_date_status",
+        "collected_at",
+        "audit_reason",
+        "qa_row_number",
+        "qa_text_chars",
+        "qa_text_words",
+        "qa_short_5_words",
+        "qa_short_20_chars",
+        "qa_dup_text",
+        "qa_duplicate_group_id",
+        "qa_duplicate_text_count",
+        "qa_cross_store_same_text",
+        "qa_duplicate_same_place",
+        "qa_review_id_repeated",
+        "qa_place_review_key_repeated",
+        "qa_status",
+        "qa_flags",
+        "qa_manual_decision",
+        "qa_manual_note",
+        "raw_comment",
+        "clean_comment_basic",
+        "cleaning_status",
+        "cleaning_operations",
+        "cleaning_changed",
+        "manual_decision_resolved",
+        "manual_decision_sources",
+        "manual_note_resolved",
+        "teencode_tokens",
+        "teencode_token_occurrences",
+        "preprocessing_flags",
+        "clean_text_sha256"
+      ],
+      "path": "F:\\XuLy\\02_cleaning\\needs_review.csv",
+      "rows": 118,
+      "sha256": "59d17f355bb5cfe990c524226cbeca2dd28e0ccf90ad24bbf66f8a5875f292df"
+    },
+    "qa": {
+      "columns": [
+        "place_id",
+        "catalog_index",
+        "catalog_source_url",
+        "business_name",
+        "review_date",
+        "date_label",
+        "date_min",
+        "date_max",
+        "rating",
+        "review_id",
+        "comment",
+        "source",
+        "source_url",
+        "sentiment_weak_label",
+        "language",
+        "language_probability",
+        "possibly_truncated",
+        "review_date_status",
+        "collected_at",
+        "audit_reason",
+        "qa_row_number",
+        "qa_text_chars",
+        "qa_text_words",
+        "qa_short_5_words",
+        "qa_short_20_chars",
+        "qa_dup_text",
+        "qa_duplicate_group_id",
+        "qa_duplicate_text_count",
+        "qa_cross_store_same_text",
+        "qa_duplicate_same_place",
+        "qa_review_id_repeated",
+        "qa_place_review_key_repeated",
+        "qa_status",
+        "qa_flags",
+        "qa_manual_decision",
+        "qa_manual_note"
+      ],
+      "path": "F:\\XuLy\\01_quality_audit\\01_toan_bo_co_qa.csv",
+      "rows": 21723,
+      "sha256": "9fe20b0ae9be0e2352c49195385ec458a0ab3cbbcc4e6a06ef27b58320c22a33"
+    },
+    "report02": {
+      "path": "F:\\XuLy\\02_cleaning\\cleaning_report.json",
+      "reported_time": "2026-11-16T15:52:26+07:00",
+      "reported_version": "2.0.0",
+      "sha256": "eeec28987b01457c3b9dc2d1cef9b70f7d64903b5d86384d76ac7b439c1fc91d"
+    },
+    "report03": {
+      "path": "F:\\XuLy\\03_teencode\\teencode_report.json",
+      "reported_time": "2026-11-16T09:46:01.518652+00:00",
+      "reported_version": "3.0.0",
+      "sha256": "6ac510c0f0c7bba6be3639cd6e9cbc4c4c65251d4528e3ec003741caa514a1b6"
+    },
+    "report04": {
+      "path": "F:\\XuLy\\04_ai_pilot\\ai_pilot_report.json",
+      "reported_time": "2026-11-16T12:38:42.946755+00:00",
+      "reported_version": null,
+      "sha256": "cf291c943d252063922c7e87969686d0f75b0e8d70124c2438e42b01d57d7e8a"
+    },
+    "report05": {
+      "path": "F:\\XuLy\\05_ai_audit\\ai_audit_report.json",
+      "reported_time": null,
+      "reported_version": null,
+      "sha256": "326206ff14f4997c1c9acd3676d7bfaf81894d528d2eef1e43005542cd590159"
+    },
+    "report06": {
+      "path": "F:\\XuLy\\06_human_review\\human_review_report.json",
+      "reported_time": "2026-11-16T15:47:54.809062+00:00",
+      "reported_version": null,
+      "sha256": "975fea3ccf8cbdf2c1d1cfecadef5f5a47acdea2c67fed4305a6b4801d1a98d3"
+    },
+    "report07": {
+      "path": "F:\\XuLy\\07_ai_evaluation\\ai_correction_eval_report.json",
+      "reported_time": "2026-11-17T09:45:22.422205+00:00",
+      "reported_version": "1.0.0",
+      "sha256": "a9239b2342982959c08f4d4830da4da42f9006964937390496ca38a6ac08f423"
+    },
+    "tee": {
+      "columns": [
+        "place_id",
+        "catalog_index",
+        "catalog_source_url",
+        "business_name",
+        "review_date",
+        "date_label",
+        "date_min",
+        "date_max",
+        "rating",
+        "review_id",
+        "comment",
+        "source",
+        "source_url",
+        "sentiment_weak_label",
+        "language",
+        "language_probability",
+        "possibly_truncated",
+        "review_date_status",
+        "collected_at",
+        "audit_reason",
+        "qa_row_number",
+        "qa_text_chars",
+        "qa_text_words",
+        "qa_short_5_words",
+        "qa_short_20_chars",
+        "qa_dup_text",
+        "qa_duplicate_group_id",
+        "qa_duplicate_text_count",
+        "qa_cross_store_same_text",
+        "qa_duplicate_same_place",
+        "qa_review_id_repeated",
+        "qa_place_review_key_repeated",
+        "qa_status",
+        "qa_flags",
+        "qa_manual_decision",
+        "qa_manual_note",
+        "raw_comment",
+        "clean_comment_basic",
+        "cleaning_status",
+        "cleaning_operations",
+        "cleaning_changed",
+        "manual_decision_resolved",
+        "manual_decision_sources",
+        "manual_note_resolved",
+        "teencode_tokens",
+        "teencode_token_occurrences",
+        "preprocessing_flags",
+        "clean_text_sha256",
+        "clean_comment_teencode",
+        "teencode_changed",
+        "teencode_change_count",
+        "teencode_applied_tokens",
+        "teencode_unresolved_tokens",
+        "teencode_text_sha256"
+      ],
+      "path": "F:\\XuLy\\03_teencode\\clean_teencode.csv",
+      "rows": 21605,
+      "sha256": "332783ad4b5139104cedfefeb0f4b40be1579be15260d3748c934b3adce195d2"
+    }
+  },
+  "protected_source_sha256": {
+    "01_data_quality_audit.py": "17a3390d7939221b467a398c6f390c8d4b24722b3519382b47b127416d655d9a",
+    "01_quality_audit\\01_toan_bo_co_qa.csv": "9fe20b0ae9be0e2352c49195385ec458a0ab3cbbcc4e6a06ef27b58320c22a33",
+    "01_quality_audit\\02_can_kiem_tra_thu_cong.csv": "fa1070277b84d3ee6d227875f6a37d58a08d14cd2b30f177a440cf155680c8c0",
+    "01_quality_audit\\03_nhom_trung_noi_dung.csv": "80e8f07074600b625753d6a32f0755bcc2a5595c93594354d1d292aa68834ff4",
+    "01_quality_audit\\04_thong_ke_cua_hang.csv": "e2908386b7bc45bb2dfd0a80c1d97bcb771393fd207843fcdebe928265b63a50",
+    "01_quality_audit\\05_mau_kiem_tra_thu_cong.csv": "3756c35026aeb2e496011deb40fda61dc48e889ccd69b4b3b806aaaea755033e",
+    "01_quality_audit\\06_chi_so_chat_luong.json": "11d18a074ceb4752428b91e5f7edf4f94292eb3f190c2ad88d8871240c4d1bad",
+    "01_quality_audit\\07_bao_cao_chat_luong.md": "aaa483c2adfa976eb347e670158642a02a2a024025b532c2f7e4567589723113",
+    "02_cleaning\\ai_pilot_sample.csv": "c2a3d72376053ccbd59ca3a860f7bf52568ea4b9c1009f0c4f60e5847b4fea00",
+    "02_cleaning\\all_rows_cleaning.csv": "fa2b74d9b3869b3d81413d61173abb71dfe5613367d38668371f35a4c6d768d2",
+    "02_cleaning\\clean_basic.csv": "9c18a9296cd021a41c48e757f1ea2688938fb2d70183c154c2b79f4c3bc1e32f",
+    "02_cleaning\\cleaning_changes.csv": "654cc64cf8123a2f78dae0a2200e4315f37d2e8ef45bdb3a9b9d42f0277e7050",
+    "02_cleaning\\cleaning_report.json": "eeec28987b01457c3b9dc2d1cef9b70f7d64903b5d86384d76ac7b439c1fc91d",
+    "02_cleaning\\cleaning_report.md": "b580ce7851aea30aed9961c13a81802fdc9efacaedb13c80a5bef64137d1e529",
+    "02_cleaning\\decision_conflicts.csv": "6b42d3b5caa577eb8201d7ccb28f696fb3642aa191d97003fb08e7c92b640ce4",
+    "02_cleaning\\excluded_reviews.csv": "91dbd3b6d52216180488dd5fb8848812eb5275519f56b246ccd6ddc01730ec0d",
+    "02_cleaning\\needs_review.csv": "59d17f355bb5cfe990c524226cbeca2dd28e0ccf90ad24bbf66f8a5875f292df",
+    "02_cleaning\\preprocessing_review_suggestions.csv": "295833a0b8ab123e6b8e9a31e43b7a3c7b329cbe4ab76e399d2e1541be84777f",
+    "02_cleaning\\teencode_dictionary_template.csv": "eb518627560a84e0f3a95aa43264aaa1c042c3c699248920f55f8ddd8308c885",
+    "02_cleaning\\teencode_examples.csv": "7e4f1469f48356e9e8fc0055385a86129eca58249601e75e823e65a8a59c12ad",
+    "02_cleaning\\teencode_statistics.csv": "ade18e887570211af3f28b6826da13526510744944e39a96021c1fc8ac1e1fde",
+    "02_data_cleaning.py": "41b29119dec20b3852dc01dd183527904fddfb3ae977b8f8db1a2cf562891166",
+    "03_teencode\\clean_teencode.csv": "332783ad4b5139104cedfefeb0f4b40be1579be15260d3748c934b3adce195d2",
+    "03_teencode\\context_approvals.csv": "e51573774ca8207ab205ee43ffd39985e049678f49ffc151cfb0aaaf03577f2b",
+    "03_teencode\\context_new_candidates.csv": "f414292c2ee47fb00af76a7aa574364eeee08eb6a1524364405464e8084bd63c",
+    "03_teencode\\teencode_approvals.csv": "945a4a76dc341ca29f93687e18397815fbd55d1b6700928b35e0a71dab53c308",
+    "03_teencode\\teencode_change_log.csv": "8db9f58c4f350b0e36f9e6e3e454fc539f5217726d103dd560a71a7ef324cec5",
+    "03_teencode\\teencode_pilot_validation.csv": "a000a154b340ebdbc4fbb5a07ca7228a3ccf2929b9c179d28bca10feb3d53a86",
+    "03_teencode\\teencode_preview_not_applied.csv": "66f185f3e9b3adaafbd8675464d5c7749d0c144eef0e7d090310fd4ddbeae961",
+    "03_teencode\\teencode_report.json": "6ac510c0f0c7bba6be3639cd6e9cbc4c4c65251d4528e3ec003741caa514a1b6",
+    "03_teencode\\teencode_report.md": "4c37eafcf001a1c6a75c435ac8e81ececed79d904669a8ad183b2efc9279e050",
+    "03_teencode\\teencode_token_summary.csv": "5a65423c53c615849d846c1c11eb08847f5fe316ce8eee28ea111541dbf2d366",
+    "03_teencode_normalization.py": "0aba22fa3db3a44f835945a79edaff729b27a42c8a722cdc67136f72c34a4a06",
+    "04_ai_error_correction_pilot.py": "d0f638ac0e80f0624142fb8802fd118e8a3c85b694c147f3d68ac60ad9f5c8bf",
+    "04_ai_pilot\\ai_pilot_report.json": "cf291c943d252063922c7e87969686d0f75b0e8d70124c2438e42b01d57d7e8a",
+    "04_ai_pilot\\ai_pilot_report.md": "a9c1cde2ab05d610f7c941acd2fea2aacae63d7fa9541a88da2d024a2abd841c",
+    "04_ai_pilot\\ai_pilot_review.csv": "19aa73dacae20152b57770a0d5a2e2e0c29e01ef30c9d922f7e80debda0f1727",
+    "05_ai_audit\\ai_audit_report.json": "326206ff14f4997c1c9acd3676d7bfaf81894d528d2eef1e43005542cd590159",
+    "05_ai_audit\\ai_audit_report.md": "b2019ad371cc590e5907c91835c835c8b77b29df5160ee8a69c903e7f589273a",
+    "05_ai_audit\\ai_audit_review.csv": "7a5550311d4a70addef455983bdcacf2b2c7ec828d5bf1b8fa27cee17724c332",
+    "05_ai_correction_quality_audit.py": "7f164d3fdd5e9440c51402c92502f2378c90cb40dce85b0a2c1829e082f5cd05",
+    "06_ai_human_review.py": "1dfc2cb6363b87be0f61f803777d65217c7e0f12bfbc1ebd601c98cc9454bbe5",
+    "06_human_review\\ai_human_review.csv": "4c003eea562e6aaf534ba1a2bc8e57c7814ee64f2d9aac7b550da49fa699c2f9",
+    "06_human_review\\human_review_report.json": "975fea3ccf8cbdf2c1d1cfecadef5f5a47acdea2c67fed4305a6b4801d1a98d3",
+    "06_human_review\\human_review_report.md": "2599543b7eeb823f6db663f67a95e70182431cb3d1f5c8e18a5be21480d3e577",
+    "07_ai_correction_evaluation.py": "db254c7ff083996404155109f81e7392c21fa6266eeddcbdb62591a76fc918bf",
+    "07_ai_evaluation\\ai_correction_eval_report.json": "a9239b2342982959c08f4d4830da4da42f9006964937390496ca38a6ac08f423",
+    "07_ai_evaluation\\ai_correction_eval_report.md": "7af044cdc1622ee14608dbb03dd62f94cd623730ea1eae551c5ea1ed94168cf0",
+    "07_ai_evaluation\\approved_candidates_pilot_only.csv": "8cfe453b898f7a8a96981fbf48fef4bc56b1df8297248d4d2b9ff974b67053a6",
+    "07_ai_evaluation\\decisions_by_flag.csv": "be43a01158058cd6ea425bb3d7cf672f6359531f4b70c43ca61903a4171a7026",
+    "07_ai_evaluation\\decisions_by_priority.csv": "3dbba2469160b039579f2a13fe4c0b337224908e44755a63222d06c2aaadb64a",
+    "07_ai_evaluation\\quality_warnings.csv": "ed1ff38d8b06856870a1747c130620c40a89ab674c75170d84ef0b9e5743da95",
+    "07_ai_evaluation\\rejected_or_held_cases.csv": "7606b10f5df8779ffdd74fefb807c420ff04ec3fa34be2417f3be4b9dd27781c",
+    "07_ai_evaluation\\reviewed_changed_cases.csv": "67e51b5a0c77e80fa7bda086d7cf69cd596e6f92210103ec5aba7ed6855b3908",
+    "ket_qua_loc\\thong_ke_365_ngay_gan_nhat.json": "a1eb2ce35b8d436d749cc571f8ba0802df3b99b1c823bb2625b1cdb0eb58bac0",
+    "ket_qua_loc\\valid_365_ngay_gan_nhat.csv": "ae0710f06d88e3f3937ff5331783e60b6d8900b04b54ad9972e4836948d52285",
+    "teencode_dictionary_template.csv": "eb518627560a84e0f3a95aa43264aaa1c042c3c699248920f55f8ddd8308c885",
+    "tong_hop_audit.csv": "28fbfbeac5582efcbbe3e870c407af01b1db3cfc2190f89a452c19431cc54444",
+    "tong_hop_valid.csv": "5bea3806c84c06235bc5841f75f13e1a6c66d8ec1bac83d0a3ef15148e4d4f4f"
+  },
+  "python": "3.12.10",
+  "sample": {
+    "by_sample_group": {
+      "enriched_challenge": {
+        "length_bands": {
+          "01_1-5": 7,
+          "02_6-20": 8,
+          "03_21-60": 9,
+          "04_61+": 6
+        },
+        "rating": {
+          "1": 6,
+          "2": 5,
+          "3": 7,
+          "4": 6,
+          "5": 6
+        }
+      },
+      "enriched_coverage": {
+        "length_bands": {
+          "01_1-5": 8,
+          "02_6-20": 7,
+          "03_21-60": 7,
+          "04_61+": 8
+        },
+        "rating": {
+          "1": 4,
+          "2": 7,
+          "3": 7,
+          "4": 7,
+          "5": 5
+        }
+      },
+      "representative_groups": {
+        "length_bands": {
+          "01_1-5": 14,
+          "02_6-20": 72,
+          "03_21-60": 37,
+          "04_61+": 17
+        },
+        "rating": {
+          "1": 31,
+          "2": 5,
+          "3": 7,
+          "4": 9,
+          "5": 88
+        }
+      }
+    },
+    "challenge_proxy_rows": 66,
+    "counts": {
+      "enriched_challenge": 30,
+      "enriched_coverage": 30,
+      "representative_groups": 140
+    },
+    "eligible_groups": 20033,
+    "eligible_rows": 21605,
+    "length_bands": {
+      "01_1-5": 29,
+      "02_6-20": 87,
+      "03_21-60": 53,
+      "04_61+": 31
+    },
+    "overlap_with_prior_ai_pilot": 3,
+    "place_ids": 173,
+    "rating": {
+      "1": 41,
+      "2": 17,
+      "3": 21,
+      "4": 22,
+      "5": 99
+    },
+    "strata_before_each_enriched_draw": {
+      "enriched_challenge": {
+        "1|01_1-5": {
+          "groups": 27,
+          "rows": 29
+        },
+        "1|02_6-20": {
+          "groups": 375,
+          "rows": 377
+        },
+        "1|03_21-60": {
+          "groups": 863,
+          "rows": 864
+        },
+        "1|04_61+": {
+          "groups": 657,
+          "rows": 658
+        },
+        "2|01_1-5": {
+          "groups": 6,
+          "rows": 6
+        },
+        "2|02_6-20": {
+          "groups": 50,
+          "rows": 50
+        },
+        "2|03_21-60": {
+          "groups": 158,
+          "rows": 158
+        },
+        "2|04_61+": {
+          "groups": 109,
+          "rows": 109
+        },
+        "3|01_1-5": {
+          "groups": 2,
+          "rows": 2
+        },
+        "3|02_6-20": {
+          "groups": 52,
+          "rows": 52
+        },
+        "3|03_21-60": {
+          "groups": 130,
+          "rows": 130
+        },
+        "3|04_61+": {
+          "groups": 75,
+          "rows": 75
+        },
+        "4|01_1-5": {
+          "groups": 5,
+          "rows": 5
+        },
+        "4|02_6-20": {
+          "groups": 58,
+          "rows": 58
+        },
+        "4|03_21-60": {
+          "groups": 108,
+          "rows": 108
+        },
+        "4|04_61+": {
+          "groups": 57,
+          "rows": 57
+        },
+        "5|01_1-5": {
+          "groups": 153,
+          "rows": 185
+        },
+        "5|02_6-20": {
+          "groups": 793,
+          "rows": 798
+        },
+        "5|03_21-60": {
+          "groups": 489,
+          "rows": 489
+        },
+        "5|04_61+": {
+          "groups": 162,
+          "rows": 162
+        }
+      },
+      "enriched_coverage": {
+        "1|01_1-5": {
+          "groups": 219,
+          "rows": 271
+        },
+        "1|02_6-20": {
+          "groups": 1592,
+          "rows": 1624
+        },
+        "1|03_21-60": {
+          "groups": 1952,
+          "rows": 1953
+        },
+        "1|04_61+": {
+          "groups": 1130,
+          "rows": 1131
+        },
+        "2|01_1-5": {
+          "groups": 30,
+          "rows": 30
+        },
+        "2|02_6-20": {
+          "groups": 227,
+          "rows": 227
+        },
+        "2|03_21-60": {
+          "groups": 346,
+          "rows": 346
+        },
+        "2|04_61+": {
+          "groups": 182,
+          "rows": 182
+        },
+        "3|01_1-5": {
+          "groups": 39,
+          "rows": 39
+        },
+        "3|02_6-20": {
+          "groups": 243,
+          "rows": 243
+        },
+        "3|03_21-60": {
+          "groups": 315,
+          "rows": 315
+        },
+        "3|04_61+": {
+          "groups": 139,
+          "rows": 139
+        },
+        "4|01_1-5": {
+          "groups": 121,
+          "rows": 126
+        },
+        "4|02_6-20": {
+          "groups": 441,
+          "rows": 441
+        },
+        "4|03_21-60": {
+          "groups": 400,
+          "rows": 400
+        },
+        "4|04_61+": {
+          "groups": 208,
+          "rows": 209
+        },
+        "5|01_1-5": {
+          "groups": 1504,
+          "rows": 2242
+        },
+        "5|02_6-20": {
+          "groups": 7700,
+          "rows": 8369
+        },
+        "5|03_21-60": {
+          "groups": 2494,
+          "rows": 2496
+        },
+        "5|04_61+": {
+          "groups": 643,
+          "rows": 644
+        }
+      }
+    }
+  },
+  "seed": 20261120,
+  "status": "success",
+  "tool": "08_annotation_prepare",
+  "version": "1.0.0",
+  "versions": {
+    "ai": "Kiểm tra chuỗi Tool 04–07. Nội dung và quyết định AI chỉ dùng để đối chiếu.",
+    "basic": "Tool 03 xác nhận SHA256 bản Basic và đối chiếu toàn bộ cột kế thừa",
+    "teencode": "Tool 04 xác nhận SHA256 bản Teencode, Tool 08 phát lại toàn bộ nhật ký Tool 03"
+  }
+}

@@ -1,0 +1,30 @@
+﻿csv_line,review_id,qa_row_number,severity,code,message,review_decision
+4,Ci9DQUlRQUNvZENodHljRjlvT2s1blJHSkhOUzFEZEVVMFZuSjNSR1JqYlhWRk9HYxAB,18596,review,approve_risk_flag,Duyệt lại mẫu approve có cảnh báo: ambiguous_abbreviation_changed,approve
+4,Ci9DQUlRQUNvZENodHljRjlvT2s1blJHSkhOUzFEZEVVMFZuSjNSR1JqYlhWRk9HYxAB,18596,review,approved_expression_loss,Đề xuất AI có thể đã loại biểu tượng/cảm thán; kiểm tra sắc thái cảm xúc.,approve
+6,Ci9DQUlRQUNvZENodHljRjlvT2tGa1pIRnNWMnRGTW1kb2NVVkRXa3h1U2twMWIxRRAB,1541,review,approve_risk_flag,Duyệt lại mẫu approve có cảnh báo: ambiguous_abbreviation_changed,approve
+6,Ci9DQUlRQUNvZENodHljRjlvT2tGa1pIRnNWMnRGTW1kb2NVVkRXa3h1U2twMWIxRRAB,1541,review,approved_expression_loss,Đề xuất AI có thể đã loại biểu tượng/cảm thán; kiểm tra sắc thái cảm xúc.,approve
+12,Ci9DQUlRQUNvZENodHljRjlvT2trMk9YZGpOa05vZDJoT1dqZHNjR2t6UjBkM1drRRAB,10045,review,approve_risk_flag,Duyệt lại mẫu approve có cảnh báo: ambiguous_abbreviation_changed,approve
+13,Ci9DQUlRQUNvZENodHljRjlvT21WVmJqSnpla1JMTkdwTWNISlpaVGhuZFdWd2FrRRAB,8677,review,approve_risk_flag,Duyệt lại mẫu approve có cảnh báo: ambiguous_abbreviation_changed,approve
+15,Ci9DQUlRQUNvZENodHljRjlvT20xdVpqUkZXVkpFYkd0VWVIWTNUazk1UldjeWNtYxAB,17171,review,hold_without_note,Nên ghi lý do mẫu hold để xét lại.,hold
+30,Ci9DQUlRQUNvZENodHljRjlvT2tGUlR6RmFkMmhGUjA4MlRGZHFOVzVCYlZKMWVXYxAB,6792,review,approve_risk_flag,Duyệt lại mẫu approve có cảnh báo: emoji_changed,approve
+35,Ci9DQUlRQUNvZENodHljRjlvT2tobmRqTlRiRVYwTkdGTmJUUmllR2xOUkd0cmRGRRAB,11444,review,approve_risk_flag,"Duyệt lại mẫu approve có cảnh báo: ambiguous_abbreviation_changed, negation_changed",approve
+42,Ci9DQUlRQUNvZENodHljRjlvT2xCVFMxWkpZbkpOYzJJMVluZFNkbFEyU25sdlpIYxAB,18546,review,approve_risk_flag,"Duyệt lại mẫu approve có cảnh báo: ambiguous_abbreviation_changed, emoji_changed",approve
+42,Ci9DQUlRQUNvZENodHljRjlvT2xCVFMxWkpZbkpOYzJJMVluZFNkbFEyU25sdlpIYxAB,18546,review,approved_expression_loss,Đề xuất AI có thể đã loại biểu tượng/cảm thán; kiểm tra sắc thái cảm xúc.,approve
+44,Ci9DQUlRQUNvZENodHljRjlvT2tOeVJITk1OR2RCVFZsS1UwdEJMVFp2VkZNeFVsRRAB,4586,review,approve_risk_flag,Duyệt lại mẫu approve có cảnh báo: ambiguous_abbreviation_changed,approve
+49,Ci9DQUlRQUNvZENodHljRjlvT21ORllqUTJaWEpJU0RKbFVXWjBaVWx3VXpCMFdVRRAB,18594,review,approve_risk_flag,Duyệt lại mẫu approve có cảnh báo: emoji_changed,approve
+49,Ci9DQUlRQUNvZENodHljRjlvT21ORllqUTJaWEpJU0RKbFVXWjBaVWx3VXpCMFdVRRAB,18594,review,approved_expression_loss,Đề xuất AI có thể đã loại biểu tượng/cảm thán; kiểm tra sắc thái cảm xúc.,approve
+53,Ci9DQUlRQUNvZENodHljRjlvT2psTlRtMTFiRjlFYW1sNk9VVXpWbGxKYUVOWWRFRRAB,2191,review,approve_risk_flag,Duyệt lại mẫu approve có cảnh báo: emoji_changed,approve
+58,Ci9DQUlRQUNvZENodHljRjlvT2s1c1lUZEpaVTFJY2xaSmJsVjJNMnQ1TTFwRVdrRRAB,20408,review,approve_risk_flag,Duyệt lại mẫu approve có cảnh báo: sentiment_vocabulary_changed,approve
+62,Ci9DQUlRQUNvZENodHljRjlvT2s5MWFXUllUazVwYUdKU1ZUZGlZV296UlhWbmIzYxAB,9691,review,approved_expression_loss,Đề xuất AI có thể đã loại biểu tượng/cảm thán; kiểm tra sắc thái cảm xúc.,approve
+66,Ci9DQUlRQUNvZENodHljRjlvT25STGR6QnJVRmhtTTFKNmRWSjFVazB0TlVod2RVRRAB,1966,review,approve_risk_flag,"Duyệt lại mẫu approve có cảnh báo: brand_or_product_changed, emoji_changed, emphasis_changed, negation_changed",approve
+69,Ci9DQUlRQUNvZENodHljRjlvT2xwc1VtbHZUM2N0TTJKUldVWk1kall5UlVsRWMxRRAB,19251,review,approved_expression_loss,Đề xuất AI có thể đã loại biểu tượng/cảm thán; kiểm tra sắc thái cảm xúc.,approve
+73,Ci9DQUlRQUNvZENodHljRjlvT2t0cGFsWXpNV0ZYYkdFMWIwWmFXVzlQV1hCamIxRRAB,16596,review,approve_risk_flag,Duyệt lại mẫu approve có cảnh báo: ambiguous_abbreviation_changed,approve
+74,Ci9DQUlRQUNvZENodHljRjlvT21ka05VTnVjMWRRTW1OWlRFNVhURU5VYUhacFZWRRAB,12468,review,approve_risk_flag,Duyệt lại mẫu approve có cảnh báo: emoji_changed,approve
+74,Ci9DQUlRQUNvZENodHljRjlvT21ka05VTnVjMWRRTW1OWlRFNVhURU5VYUhacFZWRRAB,12468,review,approved_expression_loss,Đề xuất AI có thể đã loại biểu tượng/cảm thán; kiểm tra sắc thái cảm xúc.,approve
+78,Ci9DQUlRQUNvZENodHljRjlvT21Fd2VqUmxlVWwwU1ZWMWFFTmtWamxHUzI1MmNsRRAB,642,review,approve_risk_flag,Duyệt lại mẫu approve có cảnh báo: ambiguous_abbreviation_changed,approve
+81,Ci9DQUlRQUNvZENodHljRjlvT21GVWFpMUJWamxuUzNNMFNtbzFhMmxUV1VKMldVRRAB,19584,review,approve_risk_flag,Duyệt lại mẫu approve có cảnh báo: ambiguous_abbreviation_changed,approve
+91,Ci9DQUlRQUNvZENodHljRjlvT2pNdGNtb3lPVXBtY0dwM2VGTXRNamxvYVVsclNXYxAB,3509,review,approve_risk_flag,Duyệt lại mẫu approve có cảnh báo: sentiment_vocabulary_changed,approve
+97,Ci9DQUlRQUNvZENodHljRjlvT25OMGJrTkpNVXhJWTBjM1ltSnVPRFpJT0daZlptYxAB,8336,review,approve_risk_flag,Duyệt lại mẫu approve có cảnh báo: emoji_changed,approve
+102,Ci9DQUlRQUNvZENodHljRjlvT2psTVpVSXdSRjlGV205MUxXTXdWSFI1WjFwM01XYxAB,2117,review,approve_risk_flag,"Duyệt lại mẫu approve có cảnh báo: emoji_changed, sentiment_vocabulary_changed",approve
+104,Ci9DQUlRQUNvZENodHljRjlvT20xYVQxZ3lTMHMyUlVWb05qVXpVbVJsTURoV2IzYxAB,18336,review,approve_risk_flag,"Duyệt lại mẫu approve có cảnh báo: ambiguous_abbreviation_changed, negation_changed",approve
+107,Ci9DQUlRQUNvZENodHljRjlvT2tGV1lVVldjVEIxZUVaWFZrbDZTa0p5Y1RkVmVXYxAB,6647,review,approve_risk_flag,Duyệt lại mẫu approve có cảnh báo: ambiguous_abbreviation_changed,approve

@@ -1,0 +1,685 @@
+{
+  "duplicate_method": {
+    "grouping": "connected components across all variants and IDs",
+    "jaccard_threshold": "4/5",
+    "min_chars": 20,
+    "near": "set of character 4-grams",
+    "near_requires_letter_or_digit": true,
+    "normalization": "casefold, NFC, collapse whitespace"
+  },
+  "elapsed_seconds": 13.453,
+  "generated_at_utc": "2026-11-20T12:13:57.094400+00:00",
+  "guideline_version": "1.0",
+  "input_rows": 21605,
+  "inputs": {
+    "ai04": {
+      "columns": [
+        "review_id",
+        "place_id",
+        "qa_row_number",
+        "raw_comment",
+        "clean_comment_basic",
+        "clean_comment_teencode",
+        "ai_input",
+        "ai_suggestion",
+        "ai_status",
+        "ai_changed",
+        "risk_flags",
+        "review_meaning_preserved",
+        "review_polarity_preserved",
+        "review_decision",
+        "review_note"
+      ],
+      "path": "F:\\XuLy\\04_ai_pilot\\ai_pilot_review.csv",
+      "rows": 120,
+      "sha256": "19aa73dacae20152b57770a0d5a2e2e0c29e01ef30c9d922f7e80debda0f1727"
+    },
+    "ai05": {
+      "columns": [
+        "review_id",
+        "place_id",
+        "qa_row_number",
+        "raw_comment",
+        "clean_comment_basic",
+        "clean_comment_teencode",
+        "ai_input",
+        "ai_suggestion",
+        "ai_status",
+        "ai_changed",
+        "risk_flags",
+        "audit_priority",
+        "audit_flags",
+        "word_changes_preview",
+        "review_meaning_preserved",
+        "review_polarity_preserved",
+        "review_decision",
+        "review_note"
+      ],
+      "path": "F:\\XuLy\\05_ai_audit\\ai_audit_review.csv",
+      "rows": 120,
+      "sha256": "7a5550311d4a70addef455983bdcacf2b2c7ec828d5bf1b8fa27cee17724c332"
+    },
+    "ai06": {
+      "columns": [
+        "review_id",
+        "place_id",
+        "qa_row_number",
+        "raw_comment",
+        "clean_comment_basic",
+        "clean_comment_teencode",
+        "ai_input",
+        "ai_suggestion",
+        "ai_status",
+        "ai_changed",
+        "risk_flags",
+        "audit_priority",
+        "audit_flags",
+        "word_changes_preview",
+        "review_meaning_preserved",
+        "review_polarity_preserved",
+        "review_decision",
+        "review_note"
+      ],
+      "path": "F:\\XuLy\\06_human_review\\ai_human_review.csv",
+      "rows": 120,
+      "sha256": "4c003eea562e6aaf534ba1a2bc8e57c7814ee64f2d9aac7b550da49fa699c2f9"
+    },
+    "basic": {
+      "columns": [
+        "place_id",
+        "catalog_index",
+        "catalog_source_url",
+        "business_name",
+        "review_date",
+        "date_label",
+        "date_min",
+        "date_max",
+        "rating",
+        "review_id",
+        "comment",
+        "source",
+        "source_url",
+        "sentiment_weak_label",
+        "language",
+        "language_probability",
+        "possibly_truncated",
+        "review_date_status",
+        "collected_at",
+        "audit_reason",
+        "qa_row_number",
+        "qa_text_chars",
+        "qa_text_words",
+        "qa_short_5_words",
+        "qa_short_20_chars",
+        "qa_dup_text",
+        "qa_duplicate_group_id",
+        "qa_duplicate_text_count",
+        "qa_cross_store_same_text",
+        "qa_duplicate_same_place",
+        "qa_review_id_repeated",
+        "qa_place_review_key_repeated",
+        "qa_status",
+        "qa_flags",
+        "qa_manual_decision",
+        "qa_manual_note",
+        "raw_comment",
+        "clean_comment_basic",
+        "cleaning_status",
+        "cleaning_operations",
+        "cleaning_changed",
+        "manual_decision_resolved",
+        "manual_decision_sources",
+        "manual_note_resolved",
+        "teencode_tokens",
+        "teencode_token_occurrences",
+        "preprocessing_flags",
+        "clean_text_sha256"
+      ],
+      "path": "F:\\XuLy\\02_cleaning\\clean_basic.csv",
+      "rows": 21605,
+      "sha256": "9c18a9296cd021a41c48e757f1ea2688938fb2d70183c154c2b79f4c3bc1e32f"
+    },
+    "context": {
+      "columns": [
+        "place_id",
+        "review_id",
+        "text_sha256",
+        "start",
+        "end",
+        "token",
+        "suggested_replacement",
+        "context_excerpt",
+        "review_decision",
+        "review_note"
+      ],
+      "path": "F:\\XuLy\\03_teencode\\context_approvals.csv",
+      "rows": 4257,
+      "sha256": "e51573774ca8207ab205ee43ffd39985e049678f49ffc151cfb0aaaf03577f2b"
+    },
+    "dictionary": {
+      "columns": [
+        "token",
+        "suggested_replacement",
+        "risk_level",
+        "reason",
+        "source_url",
+        "review_decision",
+        "review_note"
+      ],
+      "path": "F:\\XuLy\\03_teencode\\teencode_approvals.csv",
+      "rows": 44,
+      "sha256": "945a4a76dc341ca29f93687e18397815fbd55d1b6700928b35e0a71dab53c308"
+    },
+    "edits": {
+      "columns": [
+        "place_id",
+        "review_id",
+        "qa_row_number",
+        "start",
+        "end",
+        "original_token",
+        "replacement",
+        "approval_type",
+        "context_before",
+        "context_after",
+        "text_sha256"
+      ],
+      "path": "F:\\XuLy\\03_teencode\\teencode_change_log.csv",
+      "rows": 3262,
+      "sha256": "8db9f58c4f350b0e36f9e6e3e454fc539f5217726d103dd560a71a7ef324cec5"
+    },
+    "markdown07": {
+      "path": "F:\\XuLy\\07_ai_evaluation\\ai_correction_eval_report.md",
+      "sha256": "7af044cdc1622ee14608dbb03dd62f94cd623730ea1eae551c5ea1ed94168cf0"
+    },
+    "pending": {
+      "columns": [
+        "place_id",
+        "catalog_index",
+        "catalog_source_url",
+        "business_name",
+        "review_date",
+        "date_label",
+        "date_min",
+        "date_max",
+        "rating",
+        "review_id",
+        "comment",
+        "source",
+        "source_url",
+        "sentiment_weak_label",
+        "language",
+        "language_probability",
+        "possibly_truncated",
+        "review_date_status",
+        "collected_at",
+        "audit_reason",
+        "qa_row_number",
+        "qa_text_chars",
+        "qa_text_words",
+        "qa_short_5_words",
+        "qa_short_20_chars",
+        "qa_dup_text",
+        "qa_duplicate_group_id",
+        "qa_duplicate_text_count",
+        "qa_cross_store_same_text",
+        "qa_duplicate_same_place",
+        "qa_review_id_repeated",
+        "qa_place_review_key_repeated",
+        "qa_status",
+        "qa_flags",
+        "qa_manual_decision",
+        "qa_manual_note",
+        "raw_comment",
+        "clean_comment_basic",
+        "cleaning_status",
+        "cleaning_operations",
+        "cleaning_changed",
+        "manual_decision_resolved",
+        "manual_decision_sources",
+        "manual_note_resolved",
+        "teencode_tokens",
+        "teencode_token_occurrences",
+        "preprocessing_flags",
+        "clean_text_sha256"
+      ],
+      "path": "F:\\XuLy\\02_cleaning\\needs_review.csv",
+      "rows": 118,
+      "sha256": "59d17f355bb5cfe990c524226cbeca2dd28e0ccf90ad24bbf66f8a5875f292df"
+    },
+    "qa": {
+      "columns": [
+        "place_id",
+        "catalog_index",
+        "catalog_source_url",
+        "business_name",
+        "review_date",
+        "date_label",
+        "date_min",
+        "date_max",
+        "rating",
+        "review_id",
+        "comment",
+        "source",
+        "source_url",
+        "sentiment_weak_label",
+        "language",
+        "language_probability",
+        "possibly_truncated",
+        "review_date_status",
+        "collected_at",
+        "audit_reason",
+        "qa_row_number",
+        "qa_text_chars",
+        "qa_text_words",
+        "qa_short_5_words",
+        "qa_short_20_chars",
+        "qa_dup_text",
+        "qa_duplicate_group_id",
+        "qa_duplicate_text_count",
+        "qa_cross_store_same_text",
+        "qa_duplicate_same_place",
+        "qa_review_id_repeated",
+        "qa_place_review_key_repeated",
+        "qa_status",
+        "qa_flags",
+        "qa_manual_decision",
+        "qa_manual_note"
+      ],
+      "path": "F:\\XuLy\\01_quality_audit\\01_toan_bo_co_qa.csv",
+      "rows": 21723,
+      "sha256": "9fe20b0ae9be0e2352c49195385ec458a0ab3cbbcc4e6a06ef27b58320c22a33"
+    },
+    "report02": {
+      "path": "F:\\XuLy\\02_cleaning\\cleaning_report.json",
+      "reported_time": "2026-11-16T15:52:26+07:00",
+      "reported_version": "2.0.0",
+      "sha256": "eeec28987b01457c3b9dc2d1cef9b70f7d64903b5d86384d76ac7b439c1fc91d"
+    },
+    "report03": {
+      "path": "F:\\XuLy\\03_teencode\\teencode_report.json",
+      "reported_time": "2026-11-16T09:46:01.518652+00:00",
+      "reported_version": "3.0.0",
+      "sha256": "6ac510c0f0c7bba6be3639cd6e9cbc4c4c65251d4528e3ec003741caa514a1b6"
+    },
+    "report04": {
+      "path": "F:\\XuLy\\04_ai_pilot\\ai_pilot_report.json",
+      "reported_time": "2026-11-16T12:38:42.946755+00:00",
+      "reported_version": null,
+      "sha256": "cf291c943d252063922c7e87969686d0f75b0e8d70124c2438e42b01d57d7e8a"
+    },
+    "report05": {
+      "path": "F:\\XuLy\\05_ai_audit\\ai_audit_report.json",
+      "reported_time": null,
+      "reported_version": null,
+      "sha256": "326206ff14f4997c1c9acd3676d7bfaf81894d528d2eef1e43005542cd590159"
+    },
+    "report06": {
+      "path": "F:\\XuLy\\06_human_review\\human_review_report.json",
+      "reported_time": "2026-11-16T15:47:54.809062+00:00",
+      "reported_version": null,
+      "sha256": "975fea3ccf8cbdf2c1d1cfecadef5f5a47acdea2c67fed4305a6b4801d1a98d3"
+    },
+    "report07": {
+      "path": "F:\\XuLy\\07_ai_evaluation\\ai_correction_eval_report.json",
+      "reported_time": "2026-11-17T09:45:22.422205+00:00",
+      "reported_version": "1.0.0",
+      "sha256": "a9239b2342982959c08f4d4830da4da42f9006964937390496ca38a6ac08f423"
+    },
+    "tee": {
+      "columns": [
+        "place_id",
+        "catalog_index",
+        "catalog_source_url",
+        "business_name",
+        "review_date",
+        "date_label",
+        "date_min",
+        "date_max",
+        "rating",
+        "review_id",
+        "comment",
+        "source",
+        "source_url",
+        "sentiment_weak_label",
+        "language",
+        "language_probability",
+        "possibly_truncated",
+        "review_date_status",
+        "collected_at",
+        "audit_reason",
+        "qa_row_number",
+        "qa_text_chars",
+        "qa_text_words",
+        "qa_short_5_words",
+        "qa_short_20_chars",
+        "qa_dup_text",
+        "qa_duplicate_group_id",
+        "qa_duplicate_text_count",
+        "qa_cross_store_same_text",
+        "qa_duplicate_same_place",
+        "qa_review_id_repeated",
+        "qa_place_review_key_repeated",
+        "qa_status",
+        "qa_flags",
+        "qa_manual_decision",
+        "qa_manual_note",
+        "raw_comment",
+        "clean_comment_basic",
+        "cleaning_status",
+        "cleaning_operations",
+        "cleaning_changed",
+        "manual_decision_resolved",
+        "manual_decision_sources",
+        "manual_note_resolved",
+        "teencode_tokens",
+        "teencode_token_occurrences",
+        "preprocessing_flags",
+        "clean_text_sha256",
+        "clean_comment_teencode",
+        "teencode_changed",
+        "teencode_change_count",
+        "teencode_applied_tokens",
+        "teencode_unresolved_tokens",
+        "teencode_text_sha256"
+      ],
+      "path": "F:\\XuLy\\03_teencode\\clean_teencode.csv",
+      "rows": 21605,
+      "sha256": "332783ad4b5139104cedfefeb0f4b40be1579be15260d3748c934b3adce195d2"
+    }
+  },
+  "outputs": {
+    "08_annotation_prepare.py": {
+      "sha256": "0206a812006b41ab68d0d0f3e1e03d201194adc3addce31a5958d3eb6a110c09"
+    },
+    "annotation_guidelines_v1.md": {
+      "sha256": "c3c2b7bfcb84a1c496896338e700b5679cb965edb37a441d731d1f9c8c92cfa0"
+    },
+    "annotation_schema.json": {
+      "sha256": "0a33065a1112533190cf7e7421316cc67ace28e083d46d0377338a10e9403d1b"
+    },
+    "duplicate_groups.csv": {
+      "rows": 21605,
+      "sha256": "a5c1b54bb0fea7dee856eaa59e60b1bc49209ea96bcbd83add17899218032638"
+    },
+    "near_duplicate_links.csv": {
+      "rows": 461,
+      "sha256": "6e774a07ed948b67de9d3b9a4fd24ad9afddfec78258fc3a4038c173ff9305b9"
+    },
+    "pilot_annotation_master.csv": {
+      "rows": 200,
+      "sha256": "ce42147a9a0a40ae951c0ae02f94ea184870062bc98fe90410868574e3de43ec"
+    },
+    "pilot_annotator_A.csv": {
+      "rows": 200,
+      "sha256": "6c498896c870e991028106d98271980615a26a59283dfb3ab645731aea0e904e"
+    },
+    "pilot_annotator_B.csv": {
+      "rows": 200,
+      "sha256": "4102ba656b3d4238c83d77dd6babefd1d24c630320696c92663adaa6e354f17a"
+    },
+    "preflight_report.json": {
+      "sha256": "a55b6bbe59ac81b8ab915b472dd322bd4bfc8fa1804c11521358032d64e6ac07"
+    },
+    "preflight_report.md": {
+      "sha256": "645645e7cf8f28d9583b8e91eabb7e372bb1b3824e3a654962fb0b4db66ed513"
+    },
+    "sampling_audit.csv": {
+      "rows": 21605,
+      "sha256": "795cf35a3b8f6b9ea1f255fe0efd4d4642706a4d31ece0e1d034b8d2774eea8d"
+    }
+  },
+  "pilot_rows": 200,
+  "python": "3.12.10",
+  "sample": {
+    "by_sample_group": {
+      "enriched_challenge": {
+        "length_bands": {
+          "01_1-5": 7,
+          "02_6-20": 8,
+          "03_21-60": 9,
+          "04_61+": 6
+        },
+        "rating": {
+          "1": 6,
+          "2": 5,
+          "3": 7,
+          "4": 6,
+          "5": 6
+        }
+      },
+      "enriched_coverage": {
+        "length_bands": {
+          "01_1-5": 8,
+          "02_6-20": 7,
+          "03_21-60": 7,
+          "04_61+": 8
+        },
+        "rating": {
+          "1": 4,
+          "2": 7,
+          "3": 7,
+          "4": 7,
+          "5": 5
+        }
+      },
+      "representative_groups": {
+        "length_bands": {
+          "01_1-5": 14,
+          "02_6-20": 72,
+          "03_21-60": 37,
+          "04_61+": 17
+        },
+        "rating": {
+          "1": 31,
+          "2": 5,
+          "3": 7,
+          "4": 9,
+          "5": 88
+        }
+      }
+    },
+    "challenge_proxy_rows": 66,
+    "counts": {
+      "enriched_challenge": 30,
+      "enriched_coverage": 30,
+      "representative_groups": 140
+    },
+    "eligible_groups": 20033,
+    "eligible_rows": 21605,
+    "length_bands": {
+      "01_1-5": 29,
+      "02_6-20": 87,
+      "03_21-60": 53,
+      "04_61+": 31
+    },
+    "overlap_with_prior_ai_pilot": 3,
+    "place_ids": 173,
+    "rating": {
+      "1": 41,
+      "2": 17,
+      "3": 21,
+      "4": 22,
+      "5": 99
+    },
+    "strata_before_each_enriched_draw": {
+      "enriched_challenge": {
+        "1|01_1-5": {
+          "groups": 27,
+          "rows": 29
+        },
+        "1|02_6-20": {
+          "groups": 375,
+          "rows": 377
+        },
+        "1|03_21-60": {
+          "groups": 863,
+          "rows": 864
+        },
+        "1|04_61+": {
+          "groups": 657,
+          "rows": 658
+        },
+        "2|01_1-5": {
+          "groups": 6,
+          "rows": 6
+        },
+        "2|02_6-20": {
+          "groups": 50,
+          "rows": 50
+        },
+        "2|03_21-60": {
+          "groups": 158,
+          "rows": 158
+        },
+        "2|04_61+": {
+          "groups": 109,
+          "rows": 109
+        },
+        "3|01_1-5": {
+          "groups": 2,
+          "rows": 2
+        },
+        "3|02_6-20": {
+          "groups": 52,
+          "rows": 52
+        },
+        "3|03_21-60": {
+          "groups": 130,
+          "rows": 130
+        },
+        "3|04_61+": {
+          "groups": 75,
+          "rows": 75
+        },
+        "4|01_1-5": {
+          "groups": 5,
+          "rows": 5
+        },
+        "4|02_6-20": {
+          "groups": 58,
+          "rows": 58
+        },
+        "4|03_21-60": {
+          "groups": 108,
+          "rows": 108
+        },
+        "4|04_61+": {
+          "groups": 57,
+          "rows": 57
+        },
+        "5|01_1-5": {
+          "groups": 153,
+          "rows": 185
+        },
+        "5|02_6-20": {
+          "groups": 793,
+          "rows": 798
+        },
+        "5|03_21-60": {
+          "groups": 489,
+          "rows": 489
+        },
+        "5|04_61+": {
+          "groups": 162,
+          "rows": 162
+        }
+      },
+      "enriched_coverage": {
+        "1|01_1-5": {
+          "groups": 219,
+          "rows": 271
+        },
+        "1|02_6-20": {
+          "groups": 1592,
+          "rows": 1624
+        },
+        "1|03_21-60": {
+          "groups": 1952,
+          "rows": 1953
+        },
+        "1|04_61+": {
+          "groups": 1130,
+          "rows": 1131
+        },
+        "2|01_1-5": {
+          "groups": 30,
+          "rows": 30
+        },
+        "2|02_6-20": {
+          "groups": 227,
+          "rows": 227
+        },
+        "2|03_21-60": {
+          "groups": 346,
+          "rows": 346
+        },
+        "2|04_61+": {
+          "groups": 182,
+          "rows": 182
+        },
+        "3|01_1-5": {
+          "groups": 39,
+          "rows": 39
+        },
+        "3|02_6-20": {
+          "groups": 243,
+          "rows": 243
+        },
+        "3|03_21-60": {
+          "groups": 315,
+          "rows": 315
+        },
+        "3|04_61+": {
+          "groups": 139,
+          "rows": 139
+        },
+        "4|01_1-5": {
+          "groups": 121,
+          "rows": 126
+        },
+        "4|02_6-20": {
+          "groups": 441,
+          "rows": 441
+        },
+        "4|03_21-60": {
+          "groups": 400,
+          "rows": 400
+        },
+        "4|04_61+": {
+          "groups": 208,
+          "rows": 209
+        },
+        "5|01_1-5": {
+          "groups": 1504,
+          "rows": 2242
+        },
+        "5|02_6-20": {
+          "groups": 7700,
+          "rows": 8369
+        },
+        "5|03_21-60": {
+          "groups": 2494,
+          "rows": 2496
+        },
+        "5|04_61+": {
+          "groups": 643,
+          "rows": 644
+        }
+      }
+    }
+  },
+  "sampling_method": {
+    "enriched_challenge": "30 unused groups with challenge proxy, cycle rating x length strata",
+    "enriched_coverage": "30 unused groups, cycle rating x length strata",
+    "enriched_ties": "least represented place so far, then seeded SHA256 order within stratum",
+    "purpose": "calibrate annotation guidelines and workflow",
+    "representative_groups": "140 uniform groups then one uniform eligible row per group",
+    "representative_row_inclusion": "140 / eligible_groups / eligible_member_count_in_group (before enrichment)",
+    "seeded_order": "SHA256(seed|stream|stable_key), streams for group/member/stratum/display"
+  },
+  "seed": 20261120,
+  "tool_version": "1.0.0",
+  "unicode_version": "15.0.0",
+  "verification": "CSV exact round-trip, 200 unique IDs and groups, annotation fields blank"
+}

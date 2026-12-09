@@ -1,0 +1,105 @@
+{
+  "few_shot_method": "Two finalized, labeled, high-confidence Gold examples per polarity; fixed before inference.",
+  "file_sha256": {
+    "colab_runtime.py": "e462e45d5d4371b73bf52cff37170cb26365b3035ebdc6cc8d143a176847247b",
+    "few_shot_examples.json": "efb7b87b545f4f1d946ce4d4079aeb269977c81b8b0444350b7219cea77afd70",
+    "guideline_v1.1.md": "e410404418ba84adc7b00c2243b31072021ee6cdeb6a4f31ec92c6778ab18bf6",
+    "output_schema.json": "9fab1f4f8402bd74f287f8c342c73c68a94c35b2e7d6c6d22aca5097be81a187",
+    "pilot_6.csv": "11a66097f158eca25bb52e61b5ef720d4b7c6af2bbe5f5a22ecf825181c3ee9d",
+    "privacy_scan.json": "2dc121ccb29c4053e79ad93c88ae5b8e1c784b9a7b6ada8050dcd383459e6b51",
+    "prompt_few_shot.txt": "cc965692db995c493a9e29c5935dac00f8afece82c5c5ee4f48d52d58af8fe39",
+    "prompt_zero_shot.txt": "939f76a2974ad7cc192f6b145c5d537750a6af5087a004776c520431a5de2962",
+    "samples_300.csv": "e7c2d9a670a3494dea409a16a74deff125bdb5cd17e2b53c60fbc4cf8e803f65"
+  },
+  "gold_rows": 200,
+  "guideline_version": "1.1",
+  "model_input_exclusions": [
+    "annotation_id is retained only in the local result row and is never put in the prompt",
+    "rating, weak label, Gold label, sample group, sampling score, duplicate group, and place/review IDs"
+  ],
+  "model_input_fields": [
+    "annotation_id",
+    "raw_comment",
+    "clean_comment_basic",
+    "clean_comment_teencode"
+  ],
+  "package_version": "11C.1",
+  "pilot_ids": [
+    "ann_0afba55e692eeaa64fc06f9b",
+    "ann_7469aff967a4dc44780d11bd",
+    "ann_efb281893007fcd4d4d627e3",
+    "ann_ab0776b937153f4afd943b09",
+    "ann_6f17511d3a80c24544a7d5c1",
+    "ann_3d213ace8d13ffc7abae755d"
+  ],
+  "pilot_method": "Exact six fixed IDs from Task 11B pilot.pilot_ids; no labels attached.",
+  "pilot_seed": 20261123,
+  "privacy_scan": {
+    "limitations": [
+      "No automated scan can establish legal rights or detect every personal identifier.",
+      "This scan does not reliably detect personal names, indirect identifiers, or context-sensitive sensitive data.",
+      "Researcher must verify source terms, collection notice, institutional requirements, and privacy basis before upload."
+    ],
+    "results": {
+      "email": {
+        "detector": "simple regular expression",
+        "matched_comment_rows": 0
+      },
+      "phone": {
+        "detector": "simple regular expression",
+        "matched_comment_rows": 0
+      },
+      "url": {
+        "detector": "simple regular expression",
+        "matched_comment_rows": 0
+      }
+    },
+    "scanned_comment_rows": 306,
+    "scanned_variants_per_comment": [
+      "raw_comment",
+      "clean_comment_basic",
+      "clean_comment_teencode"
+    ]
+  },
+  "processing_order": "Task 11A blind packet row order; fixed by samples_300.csv SHA256.",
+  "runtime_policy": {
+    "context": "Reject input over model context; never silently truncate",
+    "generation": {
+      "do_sample": false,
+      "max_new_tokens": 256
+    },
+    "provider_inference_api_calls": 0,
+    "quantization": "4-bit NF4 with double quantization; compute dtype selected from actual GPU"
+  },
+  "sample_group_counts": {
+    "A": 150,
+    "B": 100,
+    "C": 50
+  },
+  "sample_rows": 300,
+  "source_dataset_rows": 21605,
+  "source_paths": {
+    "gold_manifest": "10_single_annotator_qa/gold_pilot_v1_revisions/0009-finalized-1f3ab39972fb/gold_pilot_v1_manifest.json",
+    "guideline": "08_annotation/annotation_guidelines_v1.1.md",
+    "task11a_blind": "11_annotation_expansion/package/blind/annotator_A_blind.csv",
+    "task11a_manifest": "11_annotation_expansion/package/manifest.json",
+    "task11a_selection": "11_annotation_expansion/package/selected_300.csv",
+    "tool08_groups": "08_annotation/duplicate_groups.csv"
+  },
+  "source_sha256": {
+    "02_cleaning/clean_basic.csv": "9c18a9296cd021a41c48e757f1ea2688938fb2d70183c154c2b79f4c3bc1e32f",
+    "03_teencode/clean_teencode.csv": "332783ad4b5139104cedfefeb0f4b40be1579be15260d3748c934b3adce195d2",
+    "08_annotation/annotation_guidelines_v1.1.md": "e410404418ba84adc7b00c2243b31072021ee6cdeb6a4f31ec92c6778ab18bf6",
+    "08_annotation/duplicate_groups.csv": "a5c1b54bb0fea7dee856eaa59e60b1bc49209ea96bcbd83add17899218032638",
+    "08_annotation/near_duplicate_links.csv": "6e774a07ed948b67de9d3b9a4fd24ad9afddfec78258fc3a4038c173ff9305b9",
+    "08_annotation/pilot_annotation_master.csv": "92e38f0ad2c0cc979d2af07edb4e4c6b4644aa6cd0d76bc0ce7983315c0634f7",
+    "08_annotation/sampling_audit.csv": "6fcb4ed89022190f004f2b8ed1defc997e6065fd5343687fce32bc772e6e677f",
+    "08_annotation/sampling_manifest.json": "4bab8cb9711542f4e97b4dad2e4146ca3d40f25d023ab522fff425cb8ff91ef8",
+    "10_single_annotator_qa/gold_pilot_v1_revisions/0009-finalized-1f3ab39972fb/gold_pilot_v1.csv": "ec58f9ef9dfb35dbe381e290336610a7bf291c316d03f4b6d6bbdf20927d36a0",
+    "10_single_annotator_qa/gold_pilot_v1_revisions/0009-finalized-1f3ab39972fb/gold_pilot_v1_manifest.json": "f3e84f18771ecb6f1f176fa9cf5ffa613980bacfcf8428e869b977d4c7b42118",
+    "task11a_blind": "30c952289ac5d116deaa9184f880c8d637bb7a30cdaa18787fefb8cdbac731bc",
+    "task11a_manifest": "0692df9287e99c8378478d937a628072246199c21215af5e67ecba122d0e5c42",
+    "task11a_selected_300": "3dee85518c4247eec09bbec08ff8d18fbcf28ceb79136c7d3ba5b6607cd0e6b2"
+  },
+  "task11a_status": "awaiting_annotation"
+}

@@ -1,0 +1,218 @@
+[
+  {
+    "annotation_id": "ann_e7105c42bb7aed93f57e6c0a",
+    "length": "short",
+    "difficult": true,
+    "duplicate_group_id": "dup_e7105c42bb7aed93f57e6c0a"
+  },
+  {
+    "annotation_id": "ann_c64d22868c1f6890ff10ea07",
+    "length": "short",
+    "difficult": true,
+    "duplicate_group_id": "dup_c64d22868c1f6890ff10ea07"
+  },
+  {
+    "annotation_id": "ann_ee30055db533fa2408f15b4e",
+    "length": "short",
+    "difficult": true,
+    "duplicate_group_id": "dup_ee30055db533fa2408f15b4e"
+  },
+  {
+    "annotation_id": "ann_82f222fe70058c0ff8d7e0b0",
+    "length": "short",
+    "difficult": true,
+    "duplicate_group_id": "dup_82f222fe70058c0ff8d7e0b0"
+  },
+  {
+    "annotation_id": "ann_a7bd1951ff5d5d814fae8744",
+    "length": "short",
+    "difficult": true,
+    "duplicate_group_id": "dup_a7bd1951ff5d5d814fae8744"
+  },
+  {
+    "annotation_id": "ann_f57b9042ed41036afd797e68",
+    "length": "short",
+    "difficult": true,
+    "duplicate_group_id": "dup_f57b9042ed41036afd797e68"
+  },
+  {
+    "annotation_id": "ann_e84b0029cfca18ed1970e7f4",
+    "length": "short",
+    "difficult": false,
+    "duplicate_group_id": "dup_e84b0029cfca18ed1970e7f4"
+  },
+  {
+    "annotation_id": "ann_860a189c81a455bf15e0c8b2",
+    "length": "short",
+    "difficult": false,
+    "duplicate_group_id": "dup_0c903fbb13818b967bb0ff8a"
+  },
+  {
+    "annotation_id": "ann_a7e01b7b6612f094f0c47058",
+    "length": "short",
+    "difficult": false,
+    "duplicate_group_id": "dup_a7e01b7b6612f094f0c47058"
+  },
+  {
+    "annotation_id": "ann_9d95b17abf6f798e0b4cdbc8",
+    "length": "short",
+    "difficult": false,
+    "duplicate_group_id": "dup_9d95b17abf6f798e0b4cdbc8"
+  },
+  {
+    "annotation_id": "ann_f4abb3f191711dba5cd0e699",
+    "length": "short",
+    "difficult": false,
+    "duplicate_group_id": "dup_f4abb3f191711dba5cd0e699"
+  },
+  {
+    "annotation_id": "ann_2575396037f7989b0ec72897",
+    "length": "short",
+    "difficult": false,
+    "duplicate_group_id": "dup_2575396037f7989b0ec72897"
+  },
+  {
+    "annotation_id": "ann_c0c917bf2fe82a395e8fd8c5",
+    "length": "medium",
+    "difficult": true,
+    "duplicate_group_id": "dup_c0c917bf2fe82a395e8fd8c5"
+  },
+  {
+    "annotation_id": "ann_ca187caf60f7d9b4fdfa19d8",
+    "length": "medium",
+    "difficult": true,
+    "duplicate_group_id": "dup_ca187caf60f7d9b4fdfa19d8"
+  },
+  {
+    "annotation_id": "ann_a5f17318a698891e33453287",
+    "length": "medium",
+    "difficult": true,
+    "duplicate_group_id": "dup_a5f17318a698891e33453287"
+  },
+  {
+    "annotation_id": "ann_da44017ce6351a8dc8d74f92",
+    "length": "medium",
+    "difficult": true,
+    "duplicate_group_id": "dup_da44017ce6351a8dc8d74f92"
+  },
+  {
+    "annotation_id": "ann_6785767c9d6830aee153f1cf",
+    "length": "medium",
+    "difficult": true,
+    "duplicate_group_id": "dup_6785767c9d6830aee153f1cf"
+  },
+  {
+    "annotation_id": "ann_005ef5cc2837a98452de8bb6",
+    "length": "medium",
+    "difficult": true,
+    "duplicate_group_id": "dup_005ef5cc2837a98452de8bb6"
+  },
+  {
+    "annotation_id": "ann_f4392da0440ab671414adc02",
+    "length": "medium",
+    "difficult": false,
+    "duplicate_group_id": "dup_f4392da0440ab671414adc02"
+  },
+  {
+    "annotation_id": "ann_d585da4f487cb2bc8abf0499",
+    "length": "medium",
+    "difficult": false,
+    "duplicate_group_id": "dup_d585da4f487cb2bc8abf0499"
+  },
+  {
+    "annotation_id": "ann_ffcb942782fcccb8980e0690",
+    "length": "medium",
+    "difficult": false,
+    "duplicate_group_id": "dup_ffcb942782fcccb8980e0690"
+  },
+  {
+    "annotation_id": "ann_1f95b767b7916e486e2fe746",
+    "length": "medium",
+    "difficult": false,
+    "duplicate_group_id": "dup_1f95b767b7916e486e2fe746"
+  },
+  {
+    "annotation_id": "ann_4d6d5dd2354fd4c52590efcf",
+    "length": "medium",
+    "difficult": false,
+    "duplicate_group_id": "dup_4d6d5dd2354fd4c52590efcf"
+  },
+  {
+    "annotation_id": "ann_1d703026182fb646264900df",
+    "length": "medium",
+    "difficult": false,
+    "duplicate_group_id": "dup_1d703026182fb646264900df"
+  },
+  {
+    "annotation_id": "ann_7398dc98f0122eabd834377f",
+    "length": "long",
+    "difficult": true,
+    "duplicate_group_id": "dup_7398dc98f0122eabd834377f"
+  },
+  {
+    "annotation_id": "ann_eb2d7baf021c726ceb7fe8d7",
+    "length": "long",
+    "difficult": true,
+    "duplicate_group_id": "dup_eb2d7baf021c726ceb7fe8d7"
+  },
+  {
+    "annotation_id": "ann_dfa9738e599991b8ea632c39",
+    "length": "long",
+    "difficult": true,
+    "duplicate_group_id": "dup_dfa9738e599991b8ea632c39"
+  },
+  {
+    "annotation_id": "ann_985ea2f9c38d246fcfcecf55",
+    "length": "long",
+    "difficult": true,
+    "duplicate_group_id": "dup_985ea2f9c38d246fcfcecf55"
+  },
+  {
+    "annotation_id": "ann_e386fd210e4c3f9b821a0534",
+    "length": "long",
+    "difficult": true,
+    "duplicate_group_id": "dup_e386fd210e4c3f9b821a0534"
+  },
+  {
+    "annotation_id": "ann_a32e69b558667f3bafc109f9",
+    "length": "long",
+    "difficult": true,
+    "duplicate_group_id": "dup_a32e69b558667f3bafc109f9"
+  },
+  {
+    "annotation_id": "ann_59791e36576d84888c05dc6f",
+    "length": "long",
+    "difficult": false,
+    "duplicate_group_id": "dup_59791e36576d84888c05dc6f"
+  },
+  {
+    "annotation_id": "ann_2c849fbc8b482a1dd926868e",
+    "length": "long",
+    "difficult": false,
+    "duplicate_group_id": "dup_2c849fbc8b482a1dd926868e"
+  },
+  {
+    "annotation_id": "ann_25927ac04fabc2f0d74db041",
+    "length": "long",
+    "difficult": false,
+    "duplicate_group_id": "dup_25927ac04fabc2f0d74db041"
+  },
+  {
+    "annotation_id": "ann_c2e531a318b909231838a0fd",
+    "length": "long",
+    "difficult": false,
+    "duplicate_group_id": "dup_c2e531a318b909231838a0fd"
+  },
+  {
+    "annotation_id": "ann_615d83d6d3c37f9fbf233ed7",
+    "length": "long",
+    "difficult": false,
+    "duplicate_group_id": "dup_615d83d6d3c37f9fbf233ed7"
+  },
+  {
+    "annotation_id": "ann_693705f0afa59ab2ac319f25",
+    "length": "long",
+    "difficult": false,
+    "duplicate_group_id": "dup_693705f0afa59ab2ac319f25"
+  }
+]

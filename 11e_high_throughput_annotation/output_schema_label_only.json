@@ -1,0 +1,5 @@
+{
+  "type": "string",
+  "enum": ["P", "N", "U", "X", "E"],
+  "description": "One bare code, with surrounding whitespace allowed. Codes map to Positive, Negative, Neutral, Uncertain, and Exclude. Export confidence, mixed_sentiment, reason and needs_human_review as null."
+}

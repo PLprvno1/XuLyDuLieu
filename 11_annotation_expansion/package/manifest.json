@@ -1,0 +1,60 @@
+{
+  "status": "awaiting_annotation",
+  "guideline_version": "1.1",
+  "annotator_id": "A",
+  "seed": 20261123,
+  "quotas": {
+    "A": 150,
+    "B": 100,
+    "C": 50
+  },
+  "source_rows": 21605,
+  "gold_rows": 200,
+  "gold_outcomes": {
+    "Positive": 108,
+    "Neutral": 4,
+    "Negative": 87,
+    "uncertain": 1,
+    "exclude": 0
+  },
+  "gold_manifest": "10_single_annotator_qa/gold_pilot_v1_revisions/0009-finalized-1f3ab39972fb/gold_pilot_v1_manifest.json",
+  "sample_rows": 300,
+  "sampling": {
+    "eligible_rows": 21028,
+    "eligible_groups": 19714,
+    "excluded_rows": {
+      "gold_identity_group_or_text": 254,
+      "prior_ai_pilot_group": 323
+    },
+    "distinct_places_by_group": {
+      "A": 125,
+      "B": 81,
+      "C": 47
+    },
+    "distinct_places": 195
+  },
+  "input_sha256": {
+    "08_annotation/sampling_manifest.json": "4bab8cb9711542f4e97b4dad2e4146ca3d40f25d023ab522fff425cb8ff91ef8",
+    "08_annotation/annotation_guidelines_v1.1.md": "e410404418ba84adc7b00c2243b31072021ee6cdeb6a4f31ec92c6778ab18bf6",
+    "02_cleaning/clean_basic.csv": "9c18a9296cd021a41c48e757f1ea2688938fb2d70183c154c2b79f4c3bc1e32f",
+    "03_teencode/clean_teencode.csv": "332783ad4b5139104cedfefeb0f4b40be1579be15260d3748c934b3adce195d2",
+    "08_annotation/duplicate_groups.csv": "a5c1b54bb0fea7dee856eaa59e60b1bc49209ea96bcbd83add17899218032638",
+    "08_annotation/sampling_audit.csv": "6fcb4ed89022190f004f2b8ed1defc997e6065fd5343687fce32bc772e6e677f",
+    "08_annotation/near_duplicate_links.csv": "6e774a07ed948b67de9d3b9a4fd24ad9afddfec78258fc3a4038c173ff9305b9",
+    "10_single_annotator_qa/gold_pilot_v1_revisions/0009-finalized-1f3ab39972fb/gold_pilot_v1_manifest.json": "f3e84f18771ecb6f1f176fa9cf5ffa613980bacfcf8428e869b977d4c7b42118",
+    "10_single_annotator_qa/gold_pilot_v1_revisions/0009-finalized-1f3ab39972fb/gold_pilot_v1.csv": "ec58f9ef9dfb35dbe381e290336610a7bf291c316d03f4b6d6bbdf20927d36a0",
+    "08_annotation/pilot_annotation_master.csv": "92e38f0ad2c0cc979d2af07edb4e4c6b4644aa6cd0d76bc0ce7983315c0634f7"
+  },
+  "a_probability": "150 / eligible_groups / eligible_members_in_group",
+  "b_c_probability": "purposive; no probability weights",
+  "blind_template_sha256": "30c952289ac5d116deaa9184f880c8d637bb7a30cdaa18787fefb8cdbac731bc",
+  "output_sha256": {
+    "selected_300.csv": "3dee85518c4247eec09bbec08ff8d18fbcf28ceb79136c7d3ba5b6607cd0e6b2",
+    "blind/annotator_A_blind.csv": "30c952289ac5d116deaa9184f880c8d637bb7a30cdaa18787fefb8cdbac731bc",
+    "blind/manifest.json": "0a8f1813fe327ceafcec125764463aecaf7b088f2ff5dec0637bab142c04a358",
+    "blind/annotation_guidelines_v1.1.md": "e410404418ba84adc7b00c2243b31072021ee6cdeb6a4f31ec92c6778ab18bf6",
+    "duplicate_audit.json": "23e2c356cbdc1d34a7a9d35f4d547a26b5f6129b7da90117b087bca66446d50d",
+    "gold_training_review.csv": "c8e8354abce145a4635b12754ee84e878b7e0c3f8899500e52d3ea4f5d33cd05",
+    "sampling_method.md": "e0fc167d731a617b4676fa30771f9816dc8135d8cdbfb7c9a46ad3d1ffd68b97"
+  }
+}

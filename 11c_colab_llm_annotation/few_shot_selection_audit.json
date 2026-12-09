@@ -1,0 +1,79 @@
+{
+  "examples": [
+    {
+      "annotation_id": "ann_8d6b03ff2e5f6fbe60aed7f4",
+      "confidence": "high",
+      "mixed_sentiment": "false",
+      "selection_reason": "Deterministically selected from finalized high-confidence Gold by Task 11B source logic.",
+      "sentiment": "Positive",
+      "text_sha256": {
+        "clean_comment_basic": "9eeb0006633023692b3dcc37c22cccc4f384abaa0eafd9914d830529f3814c0d",
+        "clean_comment_teencode": "9eeb0006633023692b3dcc37c22cccc4f384abaa0eafd9914d830529f3814c0d",
+        "raw_comment": "9eeb0006633023692b3dcc37c22cccc4f384abaa0eafd9914d830529f3814c0d"
+      }
+    },
+    {
+      "annotation_id": "ann_0952f9e7c50f350b681f8822",
+      "confidence": "high",
+      "mixed_sentiment": "false",
+      "selection_reason": "Deterministically selected from finalized high-confidence Gold by Task 11B source logic.",
+      "sentiment": "Positive",
+      "text_sha256": {
+        "clean_comment_basic": "0312735abdeb5e831b76e530e18d733dcc71c9b8f91ac6dd22cc9ed77a377ff2",
+        "clean_comment_teencode": "0312735abdeb5e831b76e530e18d733dcc71c9b8f91ac6dd22cc9ed77a377ff2",
+        "raw_comment": "0312735abdeb5e831b76e530e18d733dcc71c9b8f91ac6dd22cc9ed77a377ff2"
+      }
+    },
+    {
+      "annotation_id": "ann_53b9c577a30dd79ef09ec035",
+      "confidence": "high",
+      "mixed_sentiment": "false",
+      "selection_reason": "Neutral non-name example; finalized, high confidence; text gives a comparative observation without explicit polarity.",
+      "sentiment": "Neutral",
+      "text_sha256": {
+        "clean_comment_basic": "b6788e67378ce4d9b3272f174ee0f7622440177457922cd88a089dc3e8557cac",
+        "clean_comment_teencode": "b6788e67378ce4d9b3272f174ee0f7622440177457922cd88a089dc3e8557cac",
+        "raw_comment": "b6788e67378ce4d9b3272f174ee0f7622440177457922cd88a089dc3e8557cac"
+      }
+    },
+    {
+      "annotation_id": "ann_05beb0de75f8fb52f2c9808f",
+      "confidence": "high",
+      "mixed_sentiment": "false",
+      "selection_reason": "Neutral non-name example; finalized, high confidence; product request without an explicit evaluation of an existing service.",
+      "sentiment": "Neutral",
+      "text_sha256": {
+        "clean_comment_basic": "72497b3082a7597183776dd7e535620acbe8e4228673ea47c8bea7d8703d73e7",
+        "clean_comment_teencode": "72497b3082a7597183776dd7e535620acbe8e4228673ea47c8bea7d8703d73e7",
+        "raw_comment": "72497b3082a7597183776dd7e535620acbe8e4228673ea47c8bea7d8703d73e7"
+      }
+    },
+    {
+      "annotation_id": "ann_cbc31654e2ea298aea23f2f7",
+      "confidence": "high",
+      "mixed_sentiment": "false",
+      "selection_reason": "Deterministically selected from finalized high-confidence Gold by Task 11B source logic.",
+      "sentiment": "Negative",
+      "text_sha256": {
+        "clean_comment_basic": "82f02a9c4310cd6cf1770219c2539cfccf52d8823075fc7c247eb5a8c8d429c8",
+        "clean_comment_teencode": "92a59a8685bd8fce001dd01fa40b71ee0f8d1eff2eac0df0f153a906fae5d58d",
+        "raw_comment": "82f02a9c4310cd6cf1770219c2539cfccf52d8823075fc7c247eb5a8c8d429c8"
+      }
+    },
+    {
+      "annotation_id": "ann_63c4a02a28217613cce5d83a",
+      "confidence": "high",
+      "mixed_sentiment": "false",
+      "selection_reason": "Deterministically selected from finalized high-confidence Gold by Task 11B source logic.",
+      "sentiment": "Negative",
+      "text_sha256": {
+        "clean_comment_basic": "d839687c854427f049dd6efd5e59bbe73dd031c7dd405793e2d0585ed796da0d",
+        "clean_comment_teencode": "d839687c854427f049dd6efd5e59bbe73dd031c7dd405793e2d0585ed796da0d",
+        "raw_comment": "d839687c854427f049dd6efd5e59bbe73dd031c7dd405793e2d0585ed796da0d"
+      }
+    }
+  ],
+  "gold_manifest": "10_single_annotator_qa/gold_pilot_v1_revisions/0009-finalized-1f3ab39972fb/gold_pilot_v1_manifest.json",
+  "guideline_version": "1.1",
+  "neutral_caveat": "Neutral Gold is sparse (4 of 200). The store-name-only example ann_5c347ff1d811ee7229a11791 was excluded. The two selected examples are limited illustrations, not proof of a general Neutral rule."
+}
